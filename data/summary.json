@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 18:00",
+ "generated": "2026-11-30 18:00",
  "total_polls_all": 432,
  "polls_in_window": 148,
  "scenario": "H113",
@@ -26,27 +26,7 @@
   "Gabriel Attal",
   "Teddy Riner"
  ],
- "entrants_detail": [
-  {
-   "institut": "Harris Interactive",
-   "debut": "2026-11-18",
-   "fin": "2026-11-19",
-   "echantillon": 2378,
-   "valeurs": {
-    "Gabriel Attal": [
-     4
-    ],
-    "Dominique de Villepin": [
-     1,
-     2
-    ],
-    "Teddy Riner": [
-     4,
-     4
-    ]
-   }
-  }
- ],
+ "entrants_detail": [],
  "noyau_total": 97.4,
  "imports": 0,
  "window": 90,
@@ -514,25 +494,25 @@
  "imports_total": 0,
  "series": [
   {
-   "date": "2026-10-04",
+   "date": "2026-10-05",
    "weeks_ago": 8,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-10-11",
+   "date": "2026-10-12",
    "weeks_ago": 7,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-10-18",
+   "date": "2026-10-19",
    "weeks_ago": 6,
    "polls": 2,
    "rows": {}
   },
   {
-   "date": "2026-10-25",
+   "date": "2026-10-26",
    "weeks_ago": 5,
    "polls": 4,
    "rows": {
@@ -550,7 +530,7 @@
    }
   },
   {
-   "date": "2026-11-01",
+   "date": "2026-11-02",
    "weeks_ago": 4,
    "polls": 5,
    "rows": {
@@ -568,7 +548,7 @@
    }
   },
   {
-   "date": "2026-11-08",
+   "date": "2026-11-09",
    "weeks_ago": 3,
    "polls": 6,
    "rows": {
@@ -586,25 +566,25 @@
    }
   },
   {
-   "date": "2026-11-15",
+   "date": "2026-11-16",
    "weeks_ago": 2,
-   "polls": 9,
+   "polls": 11,
    "rows": {
-    "Marine Le Pen": 32.9,
-    "Jean-Luc Mélenchon": 17.6,
-    "Édouard Philippe": 13.0,
-    "Raphaël Glucksmann": 11.8,
-    "David Lisnard": 8.1,
-    "Bruno Retailleau": 4.9,
-    "Éric Zemmour": 3.5,
+    "Marine Le Pen": 33.1,
+    "Jean-Luc Mélenchon": 17.9,
+    "Édouard Philippe": 12.9,
+    "Raphaël Glucksmann": 11.5,
+    "David Lisnard": 8.4,
+    "Bruno Retailleau": 4.8,
+    "Éric Zemmour": 3.4,
     "Marine Tondelier": 2.5,
-    "Nicolas Dupont-Aignan": 1.8,
-    "Fabien Roussel": 1.7,
-    "Nathalie Arthaud": 0.7
+    "Fabien Roussel": 1.8,
+    "Nicolas Dupont-Aignan": 1.7,
+    "Nathalie Arthaud": 0.6
    }
   },
   {
-   "date": "2026-11-22",
+   "date": "2026-11-23",
    "weeks_ago": 1,
    "polls": 16,
    "rows": {
@@ -622,7 +602,7 @@
    }
   },
   {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "weeks_ago": 0,
    "polls": 16,
    "rows": {

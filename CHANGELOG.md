@@ -9,6 +9,14 @@ chiffre qu'on ne peut plus citer.
 
 ---
 
+## 1er décembre 2026
+
+**MÉTHODE — Karim Bouamrane entre dans les entrants tolérés.** Le questionnaire OpinionWay du 26 novembre (terrain 25-26, 1 020 personnes, 15 noms) est construit sur le noyau de 11 noms plus Gabriel Attal, Dominique de Villepin, Teddy Riner et Karim Bouamrane. Déclaré depuis le 1er juin 2026, ce dernier figurait sur 8 enquêtes de premier tour en 90 jours, dans des questionnaires de 13 à 15 noms ; un seul nom absent de `ENTRANTS_SCENARIO` suffisait à exclure l'unique enquête fraîche, et l'agrégation ne pouvait pas la reprendre d'elle-même. Natacha Polony reste dehors : ses questionnaires montent à 16 et 18 noms, et son ajout ne rendrait qu'une enquête de plus en ramenant le noyau à 96,3 %. La liste des entrants est désormais nommée dans la phrase de périmètre depuis la constante, pour qu'une phrase ne décrive jamais une règle qui n'est plus la sienne.
+
+**CONSÉQUENCE — La page repasse du 19 au 26 novembre, sans mouvement d'opinion.** Mesure après ajout : 7 enquêtes sur la liste exacte, **22 agrégées** sur 180 jours, dernière enquête au **26 novembre** au lieu du 19, sept instituts. Le noyau totalise **96,9 %** au lieu de 97,4 % — la différence est la part des entrants, qui ne sont pas moyennés. Effet sur les niveaux : David Lisnard 9,0 → 8,8, Jean-Luc Mélenchon 18,0 → 17,8, Marine Tondelier 2,6 → 2,5 ; les huit autres écarts sont de 0,1 point ou moins. Chez OpinionWay, les entrants valent Gabriel Attal 4 %, Dominique de Villepin 2 %, Teddy Riner 2 % et Karim Bouamrane 0,5 % — rendus enquête par enquête, comme les autres.
+
+---
+
 ## 26 novembre 2026
 
 **MÉTHODE — La liste retenue devient un noyau, les entrants déclarés sont admis.** Les instituts changeaient de questionnaire sans changer de sujet : Harris Interactive (terrain 18-19 novembre) teste trois listes à 13 et 14 noms, toutes construites sur H113 plus Gabriel Attal, Dominique de Villepin et Teddy Riner — trois candidats déclarés dans `data/candidats2027.json`. Exiger l'égalité exacte de signature laissait donc la page sur 7 enquêtes arrêtées au 17 novembre, et la liste de référence excluait deux déclarés. Une enquête entre désormais dans l'agrégation si elle contient **tous** les noms du noyau et n'ajoute que des noms de `ENTRANTS_SCENARIO` ; seuls les noms du noyau sont moyennés. Mesure : 7 enquêtes sur la liste exacte, **16 agrégées** sur 180 jours (9 avec un ou plusieurs entrants), dernière enquête au **19 novembre**, six instituts. Un questionnaire à 16-18 noms (Ruffin, Hollande, Polony…) reste dehors : sa dilution n'a plus la même ampleur.

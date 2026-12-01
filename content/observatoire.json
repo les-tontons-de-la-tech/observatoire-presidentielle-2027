@@ -1,7 +1,13 @@
 {
  "_lisez_moi": "Textes rédigés de l'observatoire. Ce fichier est éditorial : il ne contient aucun chiffre calculé. Les chiffres viennent des scripts (generate.py, backtest2022.py, candidats.py) et de data/*.json. Toute modification ici doit être accompagnée d'une entrée de changelog datée.",
- "maj": "2026-11-26",
+ "maj": "2026-12-01",
  "changelog": [
+  {
+   "date": "2026-12-01",
+   "nature": "chiffres",
+   "titre": "Karim Bouamrane entre dans les entrants tolérés, la page repasse du 19 au 26 novembre",
+   "texte": "Le questionnaire OpinionWay du 26 novembre (terrain 25-26, 1 020 personnes, 15 noms) est construit sur le noyau de 11 noms plus Gabriel Attal, Dominique de Villepin, Teddy Riner et Karim Bouamrane. Déclaré depuis le 1er juin 2026, ce dernier figurait sur 8 enquêtes de premier tour en 90 jours, dans des questionnaires de 13 à 15 noms : un seul nom absent de la liste des entrants tolérés suffisait à exclure l'unique enquête fraîche, et l'agrégation ne pouvait pas la reprendre d'elle-même. Il est donc admis, et Natacha Polony reste dehors — ses questionnaires montent à 16 et 18 noms, et son ajout ne rendrait qu'une enquête de plus en ramenant le noyau à 96,3 %. Résultat mesuré : 7 enquêtes sur la liste exacte, 22 agrégées sur 180 jours, dernière enquête au 26 novembre au lieu du 19. Le noyau totalise 96,9 % au lieu de 97,4 %, la différence étant la part des entrants, qui ne sont pas moyennés. Effet sur les niveaux : David Lisnard 9,0 → 8,8, Jean-Luc Mélenchon 18,0 → 17,8, Marine Tondelier 2,6 → 2,5 ; les huit autres écarts sont de 0,1 point ou moins. Chez OpinionWay, les entrants valent Gabriel Attal 4 %, Dominique de Villepin 2 %, Teddy Riner 2 % et Karim Bouamrane 0,5 %."
+  },
   {
    "date": "2026-11-26",
    "nature": "chiffres",

@@ -60,7 +60,13 @@ TODAY = date.today()
 # reste dehors, sa dilution n'ayant plus la même ampleur. Décision d'auteur du 26/11/2026, motivée
 # par le fait que Villepin (déclaré le 20/11) et Riner (le 09/11) n'apparaissaient plus dans aucune
 # liste testée deux fois, et que l'égalité exacte de signature figeait la page sur H113.
-ENTRANTS_SCENARIO = ("Gabriel Attal", "Dominique de Villepin", "Teddy Riner")
+# Décision d'auteur du 01/12/2026 : Karim Bouamrane (déclaré le 01/06/2026) entre dans la liste.
+# Il figurait sur 8 enquêtes de premier tour en 90 jours, jusqu'au 26/11, dans des questionnaires
+# de 13 à 15 noms ; son absence bloquait à elle seule l'unique enquête fraîche (OpinionWay 26/11,
+# 15 noms = noyau + Attal, Villepin, Riner, Bouamrane). Mesuré : 16 → 22 enquêtes agrégées,
+# dernière enquête du 19 → 26/11, somme du noyau 97,4 → 96,9 %, aucun niveau déplacé de plus de
+# 0,2 point. Natacha Polony reste dehors : ses questionnaires montent à 16-18 noms.
+ENTRANTS_SCENARIO = ("Gabriel Attal", "Dominique de Villepin", "Teddy Riner", "Karim Bouamrane")
 
 
 # ── Données structurées et mesure d'audience (17/09/2026) ────────────────────────────
@@ -1923,12 +1929,15 @@ def render_sondages(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous
     d_agg = agg["polls_aggregated"] - agg["polls_in_scenario"]
     if agg.get("core_mode"):
         entrants_n = agg["polls_aggregated"] - agg.get("polls_exact", agg["polls_aggregated"])
+        # Les entrants tolérés sont nommés depuis la constante : une liste recopiée dans la phrase
+        # se démode au premier ajout et la page se met à décrire une règle qui n'est plus la sienne.
+        entrants_lib = ", ".join(n.split()[-1] for n in ENTRANTS_SCENARIO)
         t_perim_p = m(
             f"Les {agg['polls_in_window']} enquêtes de {agg['window']} jours ne sont pas toutes "
             f"agrégées : la moyenne porte sur le <strong>noyau de {agg['scenario_size']} noms</strong> "
             f"— {agg['polls_aggregated']} enquêtes sur {agg['agg_window']} jours l'ont testé, dont "
             f"{agg.get('polls_exact', 0)} avec la liste exacte et {entrants_n} qui ajoutent un ou "
-            "plusieurs candidats déclarés (Attal, Villepin, Riner). Ces entrants ne sont pas moyennés : "
+            f"plusieurs candidats déclarés ({entrants_lib}). Ces entrants ne sont pas moyennés : "
             "leurs niveaux sont rendus enquête par enquête ci-dessous. Les autres questionnaires "
             "portent d'autres configurations : les moyenner avec celles-ci produirait un chiffre qui "
             "n'existe chez aucun institut.",
@@ -1936,7 +1945,7 @@ def render_sondages(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous
             f"aggregated: the average covers the <strong>{agg['scenario_size']}-name core</strong> — "
             f"{agg['polls_aggregated']} polls over {agg['agg_window']} days tested it, of which "
             f"{agg.get('polls_exact', 0)} with the exact list and {entrants_n} adding one or more "
-            "declared candidates (Attal, Villepin, Riner). Those entrants are not averaged: their "
+            f"declared candidates ({entrants_lib}). Those entrants are not averaged: their "
             "levels are given pollster by pollster below. The other questionnaires carry other "
             "configurations: averaging them with these would produce a figure that exists at no "
             "polling institute.")

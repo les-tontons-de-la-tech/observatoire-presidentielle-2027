@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-30 18:00",
+ "generated": "2026-12-01 18:00",
  "scenario": "H113",
  "window": 90,
- "polls_window": 148,
+ "polls_window": 146,
  "polls_scenario": 7,
  "polls_agg": 16,
  "agg_window": 180,
@@ -23,12 +23,12 @@
     32.0,
     32.6,
     32.9,
-    33.1,
+    32.9,
     32.6,
     32.6
    ],
    "mini8": 32.0,
-   "maxi8": 33.1,
+   "maxi8": 32.9,
    "polls7": 16
   },
   {
@@ -45,7 +45,7 @@
     null,
     16.9,
     17.1,
-    17.5,
+    17.6,
     17.9,
     18.0,
     18.0
@@ -68,8 +68,8 @@
     null,
     15.3,
     14.0,
-    13.6,
-    12.9,
+    13.0,
+    12.0,
     11.6,
     11.6
    ],
@@ -91,8 +91,8 @@
     null,
     12.8,
     12.1,
-    11.9,
-    11.5,
+    11.8,
+    11.1,
     11.1,
     11.1
    ],
@@ -114,8 +114,8 @@
     null,
     6.5,
     6.6,
-    7.1,
-    8.4,
+    8.1,
+    8.6,
     9.0,
     9.0
    ],
@@ -137,12 +137,12 @@
     null,
     5.6,
     5.3,
-    5.3,
-    4.8,
+    4.9,
+    5.1,
     5.0,
     5.0
    ],
-   "mini8": 4.8,
+   "mini8": 4.9,
    "maxi8": 5.6,
    "polls7": 16
   },
@@ -160,8 +160,8 @@
     null,
     3.8,
     4.0,
-    3.7,
-    3.4,
+    3.5,
+    3.3,
     3.3,
     3.3
    ],
@@ -184,12 +184,12 @@
     2.5,
     2.6,
     2.5,
-    2.5,
+    2.8,
     2.6,
     2.6
    ],
    "mini8": 2.5,
-   "maxi8": 2.6,
+   "maxi8": 2.8,
    "polls7": 16
   },
   {
@@ -207,7 +207,7 @@
     1.9,
     1.9,
     1.7,
-    1.8,
+    1.9,
     1.8,
     1.8
    ],
@@ -229,8 +229,8 @@
     null,
     1.8,
     1.7,
-    1.7,
-    1.7,
+    1.8,
+    1.8,
     1.7,
     1.7
    ],
@@ -253,7 +253,7 @@
     0.6,
     0.6,
     0.7,
-    0.6,
+    0.7,
     0.7,
     0.7
    ],
@@ -267,7 +267,7 @@
    "candidat": "Marine Le Pen",
    "parti": "Rassemblement National",
    "intentions": 34.1,
-   "n": 191,
+   "n": 192,
    "intention7": 34.1,
    "delta7": 0.0,
    "intention28": 34.6,
@@ -278,7 +278,7 @@
     34.7,
     34.5,
     34.6,
-    34.8,
+    34.5,
     34.3,
     34.1,
     34.1
@@ -288,7 +288,7 @@
    "candidat": "Jean-Luc Mélenchon",
    "parti": "La France Insoumise",
    "intentions": 17.4,
-   "n": 200,
+   "n": 201,
    "intention7": 17.4,
    "delta7": 0.0,
    "intention28": 16.8,
@@ -299,8 +299,8 @@
     16.5,
     16.7,
     16.8,
-    17.0,
-    17.3,
+    17.1,
+    17.4,
     17.4,
     17.4
    ]
@@ -308,29 +308,29 @@
   {
    "candidat": "Édouard Philippe",
    "parti": "Horizon",
-   "intentions": 14.1,
-   "n": 137,
+   "intentions": 14.0,
+   "n": 138,
    "intention7": 14.1,
-   "delta7": 0.0,
+   "delta7": -0.1,
    "intention28": 15.6,
-   "delta28": -1.5,
+   "delta28": -1.6,
    "serie": [
     17.4,
     17.2,
     16.0,
     15.8,
     15.6,
-    15.4,
-    14.6,
+    15.1,
+    14.3,
     14.1,
-    14.1
+    14.0
    ]
   },
   {
    "candidat": "Raphaël Glucksmann",
    "parti": "Place Publique",
    "intentions": 12.1,
-   "n": 162,
+   "n": 163,
    "intention7": 12.1,
    "delta7": 0.0,
    "intention28": 12.6,
@@ -341,8 +341,8 @@
     12.5,
     12.6,
     12.6,
-    12.7,
-    12.3,
+    12.5,
+    12.2,
     12.1,
     12.1
    ]
@@ -350,29 +350,29 @@
   {
    "candidat": "David Lisnard",
    "parti": "Nouvelle Énergie",
-   "intentions": 9.0,
-   "n": 55,
+   "intentions": 9.1,
+   "n": 56,
    "intention7": 9.0,
-   "delta7": 0.0,
+   "delta7": 0.1,
    "intention28": 6.5,
-   "delta28": 2.5,
+   "delta28": 2.6,
    "serie": [
     3.2,
     3.2,
     5.8,
     6.3,
     6.5,
-    7.3,
-    8.6,
+    8.1,
+    8.7,
     9.0,
-    9.0
+    9.1
    ]
   },
   {
    "candidat": "Gabriel Attal",
    "parti": "Renaissance",
    "intentions": 8.1,
-   "n": 113,
+   "n": 114,
    "intention7": 8.2,
    "delta7": -0.1,
    "intention28": 9.3,
@@ -383,8 +383,8 @@
     9.6,
     9.4,
     9.3,
-    9.3,
-    8.5,
+    9.1,
+    8.3,
     8.2,
     8.1
    ]
@@ -414,7 +414,7 @@
    "candidat": "Bruno Retailleau",
    "parti": "Les Républicains",
    "intentions": 6.9,
-   "n": 190,
+   "n": 191,
    "intention7": 7.0,
    "delta7": -0.1,
    "intention28": 7.7,
@@ -425,7 +425,7 @@
     7.9,
     7.8,
     7.7,
-    7.7,
+    7.5,
     7.1,
     7.0,
     6.9
@@ -453,31 +453,10 @@
    ]
   },
   {
-   "candidat": "Teddy Riner",
-   "parti": "",
-   "intentions": 3.9,
-   "n": 8,
-   "intention7": 3.9,
-   "delta7": 0.0,
-   "intention28": null,
-   "delta28": null,
-   "serie": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    3.7,
-    3.9,
-    3.9
-   ]
-  },
-  {
    "candidat": "Éric Zemmour",
    "parti": "Reconquête",
    "intentions": 3.8,
-   "n": 199,
+   "n": 200,
    "intention7": 3.8,
    "delta7": 0.0,
    "intention28": 4.0,
@@ -488,17 +467,38 @@
     3.9,
     4.0,
     4.0,
-    4.0,
+    3.9,
     3.8,
     3.8,
     3.8
    ]
   },
   {
+   "candidat": "Teddy Riner",
+   "parti": "",
+   "intentions": 3.7,
+   "n": 9,
+   "intention7": 3.9,
+   "delta7": -0.2,
+   "intention28": null,
+   "delta28": null,
+   "serie": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    3.6,
+    3.9,
+    3.7
+   ]
+  },
+  {
    "candidat": "Marine Tondelier",
    "parti": "Europe Écologie Les Verts",
    "intentions": 3.0,
-   "n": 181,
+   "n": 182,
    "intention7": 3.0,
    "delta7": 0.0,
    "intention28": 3.3,
@@ -509,8 +509,8 @@
     3.5,
     3.3,
     3.3,
-    3.2,
-    3.0,
+    3.1,
+    3.1,
     3.0,
     3.0
    ]

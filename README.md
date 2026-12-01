@@ -111,6 +111,15 @@ IC 95 % = max( 1,96 × σ_pondéré / √n_eff , 1 point )        n_eff = (Σw)�
   Un questionnaire à 16-18 noms (Ruffin, Hollande, Polony…) reste dehors : sa dilution n'a plus la
   même ampleur. La série hebdomadaire est recalculée avec la même règle, et son total de noyau passe
   de 99,7 % (22/10) à 97,4 % (26/11) — la dérive est celle de la dilution, pas d'un mouvement.
+- **Karim Bouamrane admis parmi les entrants (décision du 01/12/2026).** Le questionnaire OpinionWay
+  du 26 novembre (terrain 25-26, 1 020 personnes, 15 noms) est bâti sur le noyau plus Gabriel Attal,
+  Dominique de Villepin, Teddy Riner **et Karim Bouamrane** : déclaré depuis le 01/06/2026 et présent
+  sur 8 enquêtes de premier tour en 90 jours (questionnaires de 13 à 15 noms), il manquait seul à la
+  liste des entrants tolérés, et son absence excluait l'unique enquête fraîche. Mesure après ajout :
+  **22 enquêtes agrégées** (7 sur la liste exacte) et dernière enquête au **26/11** au lieu du 19 ;
+  noyau à **96,9 %** ; aucun niveau déplacé de plus de **0,2 point** (Lisnard 9,0 → 8,8, Mélenchon
+  18,0 → 17,8, Tondelier 2,6 → 2,5). Natacha Polony reste dehors : ses questionnaires montent à 16 et
+  18 noms, et son ajout ne rendrait qu'une enquête de plus en ramenant le noyau à 96,3 %.
 - **La ligne « hors scénario » lit la liste complète, pas le tableau tronqué.** `trend_movements`
   n'affiche que douze lignes ; Dominique de Villepin (2 %) en était coupé et n'apparaissait nulle
   part sur la page des sondages. Le rendu reçoit désormais la liste entière (`keep=None`) pour cette

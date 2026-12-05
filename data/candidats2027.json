@@ -1,5 +1,5 @@
 {
- "verifie_le": "2026-11-22",
+ "verifie_le": "2026-12-05",
  "scrutins": {
   "premier_tour": "2027-04-18",
   "second_tour": "2027-05-02",
@@ -157,13 +157,13 @@
    "nom": "Karim Bouamrane",
    "parti": "Parti socialiste",
    "famille": "gauche",
-   "statut": "declare",
+   "statut": "retire",
    "date_declaration": "2026-06-01",
    "precision": "mois",
-   "source": "https://x.com/karim_bouamrane/status/2064254272712130638",
-   "source_label": "X, juin 2026",
-   "commentaire": "maire de Saint-Ouen, « pour une France humaine et une France forte » — date à préciser.",
-   "commentaire_en": "mayor of Saint-Ouen, “for a humane and strong France” — date to be confirmed."
+   "source": "https://x.com/karim_bouamrane/status/2128421720751059150",
+   "source_label": "X, 03/12/2026",
+   "commentaire": "maire de Saint-Ouen ; candidat le 1er juin 2026 comme « le candidat qui fédère » la gauche non mélenchoniste, il annonce le 3 décembre 2026 sur BFMTV-RMC le retrait de sa candidature et son soutien à Raphaël Glucksmann, « le meilleur candidat pour incarner la social-démocratie », en assurant n'avoir « rien négocié ». Il appelle François Hollande, Bernard Cazeneuve, Christiane Taubira et Laurent Berger à le rejoindre et annonce sa présence au meeting de Raphaël Glucksmann le 6 décembre à Paris.",
+   "commentaire_en": "mayor of Saint-Ouen; a candidate on 1 June 2026 as the one “who federates” the non-Mélenchon left, he announced on 3 December 2026 on BFMTV-RMC the withdrawal of his candidacy and his support for Raphaël Glucksmann, “the best candidate to embody social democracy”, saying he had “negotiated nothing”. He calls on François Hollande, Bernard Cazeneuve, Christiane Taubira and Laurent Berger to join him, and says he will attend Raphaël Glucksmann's rally on 6 December in Paris."
   },
   {
    "nom": "Nathalie Arthaud",

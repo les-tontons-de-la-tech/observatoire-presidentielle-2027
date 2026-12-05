@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 18:00",
+ "generated": "2026-12-05 18:00",
  "total_polls_all": 455,
  "polls_in_window": 148,
  "scenario": "H121",
@@ -252,49 +252,49 @@
  "imports_total": 0,
  "series": [
   {
-   "date": "2026-10-09",
+   "date": "2026-10-10",
    "weeks_ago": 8,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-10-16",
+   "date": "2026-10-17",
    "weeks_ago": 7,
    "polls": 1,
    "rows": {}
   },
   {
-   "date": "2026-10-23",
+   "date": "2026-10-24",
    "weeks_ago": 6,
    "polls": 1,
    "rows": {}
   },
   {
-   "date": "2026-10-30",
+   "date": "2026-10-31",
    "weeks_ago": 5,
    "polls": 1,
    "rows": {}
   },
   {
-   "date": "2026-11-06",
+   "date": "2026-11-07",
    "weeks_ago": 4,
    "polls": 2,
    "rows": {}
   },
   {
-   "date": "2026-11-13",
+   "date": "2026-11-14",
    "weeks_ago": 3,
    "polls": 2,
    "rows": {}
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-21",
    "weeks_ago": 2,
    "polls": 2,
    "rows": {}
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "weeks_ago": 1,
    "polls": 3,
    "rows": {
@@ -310,7 +310,7 @@
    }
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "weeks_ago": 0,
    "polls": 3,
    "rows": {

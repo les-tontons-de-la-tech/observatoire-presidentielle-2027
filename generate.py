@@ -53,6 +53,18 @@ MIN_POLLS = 3          # nombre minimum de sondages pour être publié
 IC_FLOOR = 1.0         # plancher de l'intervalle (± points) : anti-fausse précision
 TODAY = date.today()
 
+# Langue de formatage des nombres pour le rendu en cours. `fr1u()` et `fr1()` écrivent la virgule
+# décimale française par défaut ; sur une page anglaise elles doivent écrire le point. Chaque
+# générateur de page appelle `format_langue(lang)` à l'entrée de son rendu (les modules qui
+# l'importent passent par `G.format_langue`) : sans cela, les pages anglaises publiaient « 32,4 % ».
+LANG_COURANT = "fr"
+
+
+def format_langue(lang):
+    """Fixe la langue de formatage des nombres pour le rendu en cours."""
+    global LANG_COURANT
+    LANG_COURANT = "en" if lang == "en" else "fr"
+
 # Candidats déclarés que les instituts ajoutent à la liste de référence sans qu'elle cesse d'être
 # comparable : ce sont eux qui font vivre le scénario (entrée dans les questionnaires d'octobre-
 # novembre 2026). Une enquête est admise dans l'agrégation si elle contient tout le noyau et
@@ -66,7 +78,34 @@ TODAY = date.today()
 # 15 noms = noyau + Attal, Villepin, Riner, Bouamrane). Mesuré : 16 → 22 enquêtes agrégées,
 # dernière enquête du 19 → 26/11, somme du noyau 97,4 → 96,9 %, aucun niveau déplacé de plus de
 # 0,2 point. Natacha Polony reste dehors : ses questionnaires montent à 16-18 noms.
-ENTRANTS_SCENARIO = ("Gabriel Attal", "Dominique de Villepin", "Teddy Riner", "Karim Bouamrane")
+# Décision d'auteur du 05/12/2026 : Natacha Polony (déclarée, 1 à 1,5 % dans les questionnaires
+# récents) entre dans la liste de tolérance. Elle figure sur 7 enquêtes de premier tour en 90 jours,
+# jusqu'au 30/11, dont la vague IFOP du 27-30/11 à 16 noms : sans elle, l'enquête la plus fraîche du
+# corpus restait exclue. Mesuré : 24 → 26 enquêtes agrégées, somme du noyau 96,5 → 95,7 % (sa part),
+# aucun niveau du noyau déplacé de plus de 0,2 point.
+ENTRANTS_SCENARIO = ("Gabriel Attal", "Dominique de Villepin", "Teddy Riner", "Karim Bouamrane",
+                     "Natacha Polony")
+
+# Bulletin de référence — verrou manuel (décision d'auteur du 05/12/2026).
+# Ce n'est pas une liste neuve : c'est celle qui était publiée du 26/11 au 01/12 (H113, 11 noms,
+# 22 enquêtes, 6 instituts, somme du noyau 96,9 %). Le 02/12, la règle automatique — « la liste testée
+# le plus récemment parmi celles qui comptent au moins MIN_POLLS enquêtes » — a basculé sur H121, une
+# liste de 9 noms que seuls deux instituts testaient encore (3 enquêtes, dernière du 26/11), quand six
+# instituts testaient toujours celle de 11 noms. La page a donc publié quatre jours un bulletin qui
+# plaçait Édouard Philippe à 17,6 %, un niveau qui n'existe que dans les questionnaires SANS David
+# Lisnard : dès qu'il y figure, Philippe tombe à 8-11 et Lisnard prend 9 à 16,5 (IFOP, 27-30/11).
+# Mesuré avec ces 11 noms : 3 → 26 enquêtes, 2 → 7 instituts, tête de série au 30/11, somme du noyau
+# 95,7 %, série hebdomadaire de nouveau calculable (Δ28 de −2,8 à +3,0). Niveaux contre le relevé du
+# 01/12 : écart maximal 1,0 point (Philippe 11,6 → 10,6 ; Lisnard 8,8 → 9,6), le reste ≤ 0,5 — c'est
+# un mouvement de quatre jours, pas un effet de questionnaire.
+# Pour lever le verrou : retirer `scenario_sign` et `scenario_label` de l'appel à aggregate() dans
+# main(), et remettre à jour le texte de méthode (t_meth_2) qui décrit la règle automatique.
+SCENARIO_FORCE = tuple(sorted((
+    "Fabien Roussel", "Jean-Luc Mélenchon", "Marine Le Pen", "Marine Tondelier",
+    "Nathalie Arthaud", "Nicolas Dupont-Aignan", "Raphaël Glucksmann", "Édouard Philippe",
+    "Éric Zemmour", "David Lisnard", "Bruno Retailleau")))
+SCENARIO_FORCE_LABEL = "H113"
+SCENARIO_FORCE_DATE = "05/12/2026"
 
 
 # ── Données structurées et mesure d'audience (17/09/2026) ────────────────────────────
@@ -1072,7 +1111,11 @@ def aggregate(polls, as_of=None, scenario_sign=None, scenario_label=None, weight
         ))
     rows.sort(key=lambda r: -r["intentions"])
 
-    inst = sorted({p.get("institut") for p, _, _ in scen_recent if p.get("institut")})
+    # Les instituts affichés sont ceux des enquêtes **agrégées** : la ligne suit « Période couverte »
+    # et « Agrégés », pas le décompte de la liste exacte. Lue depuis `scen_recent`, elle annonçait
+    # six instituts pour 26 enquêtes qui en venaient de sept (Harris agrégé via un questionnaire
+    # élargi), et le lecteur rapportait le chiffre au mauvais total.
+    inst = sorted({p.get("institut") for p, _, _ in scen_polls if p.get("institut")})
     return dict(
         generated=datetime.now().strftime("%Y-%m-%d %H:%M"),
         total_polls_all=len(polls),
@@ -1530,7 +1573,7 @@ if(unit==="d")el.textContent=dd;
 else if(unit==="h")el.textContent=pad(hh%24);
 else if(unit==="m")el.textContent=pad(m%60);
 else if(unit==="s")el.textContent=pad(s%60);
-else el.textContent="J-"+dd;});
+else el.textContent=(el.getAttribute("data-j")||"J-")+dd;});
 } tick(); setInterval(tick,1000);})();</script>"""
 
 
@@ -1546,18 +1589,20 @@ def frnum(x):
         return "—"
 
 
-def fr1u(x):
-    """Niveau (sans signe), une décimale, virgule française."""
+def fr1u(x, lang=None):
+    """Niveau (sans signe), une décimale : virgule en français, point en anglais."""
     if x is None:
         return "—"
-    return f"{x:.1f}".replace(".", ",")
+    s = f"{x:.1f}"
+    return s if (lang or LANG_COURANT) == "en" else s.replace(".", ",")
 
 
-def fr1(x):
-    """Une décimale, virgule française, signe typographique : pour les colonnes de tableau."""
+def fr1(x, lang=None):
+    """Une décimale, signe typographique, séparateur de la langue du rendu."""
     if x is None:
         return "—"
-    return (("+" if x > 0 else "−" if x < 0 else "") + f"{abs(x):.1f}").replace(".", ",")
+    s = ("+" if x > 0 else "−" if x < 0 else "") + f"{abs(x):.1f}"
+    return s if (lang or LANG_COURANT) == "en" else s.replace(".", ",")
 
 
 def dcell(d):
@@ -1567,7 +1612,7 @@ def dcell(d):
     if abs(d) < 1.0:
         return f'<span class="muted">{fr1(d)}</span>'
     arrow = "▲" if d > 0 else "▼"
-    return f'<span class="{"up" if d > 0 else "down"}">{arrow} {f"{abs(d):.1f}".replace(".", ",")}</span>'
+    return f'<span class="{"up" if d > 0 else "down"}">{arrow} {fr1u(abs(d))}</span>'
 
 
 def mov_table(movs, lang="fr"):
@@ -1589,8 +1634,8 @@ def mov_table(movs, lang="fr"):
         for m in movs)
     return ('<table style="margin-top:10px"><tr><th>' + tr("Candidat", "Candidate") + '</th>'
             '<th class="num">' + tr("Aujourd'hui", "Today") + '</th><th class="num">'
-            + tr("Il y a 7 j", "7 days ago") + '</th><th class="num">Δ 7 j</th>'
-            '<th class="num">' + tr("Il y a 28 j", "28 days ago") + '</th><th class="num">Δ 28 j</th>'
+            + tr("Il y a 7 j", "7 days ago") + '</th><th class="num">' + tr("Δ 7 j", "Δ 7 d") + '</th>'
+            '<th class="num">' + tr("Il y a 28 j", "28 days ago") + '</th><th class="num">' + tr("Δ 28 j", "Δ 28 d") + '</th>'
             '<th class="num">' + tr("8 sem. (min–max)", "8 wks (min–max)") + '</th><th>'
             + tr("8 semaines", "8 weeks") + '</th></tr>'
             + body + '</table>')
@@ -1736,11 +1781,11 @@ def mov_line(movs, lang="fr"):
             else "aucun écart supérieur à 1 point sur 7 ou 28 jours (tous dans la marge)")
 
 
-def fr(x, lang="fr"):
+def fr(x, lang=None):
     """Formatage du nombre : virgule décimale en français, point en anglais, sans ',0' inutile."""
     s = f"{x:.1f}" if isinstance(x, float) else str(x)
     s = s.rstrip("0").rstrip(".") if "." in s else s
-    return s if lang == "en" else s.replace(".", ",")
+    return s if (lang or LANG_COURANT) == "en" else s.replace(".", ",")
 
 
 # Noms que les instituts continuent de tester alors qu'ils ne seront pas candidats. Jordan Bardella
@@ -1818,13 +1863,14 @@ def trend_table(rows, lang="fr"):
         for m in rows)
     return ('<table style="margin-top:10px"><tr><th>' + tr("Candidat", "Candidate") + '</th>'
             '<th class="num">' + tr("Toutes listes", "All lists") + '</th><th class="num">'
-            + tr("Il y a 7 j", "7 days ago") + '</th><th class="num">Δ 7 j</th>'
-            '<th class="num">' + tr("Il y a 28 j", "28 days ago") + '</th><th class="num">Δ 28 j</th>'
+            + tr("Il y a 7 j", "7 days ago") + '</th><th class="num">' + tr("Δ 7 j", "Δ 7 d") + '</th>'
+            '<th class="num">' + tr("Il y a 28 j", "28 days ago") + '</th><th class="num">' + tr("Δ 28 j", "Δ 28 d") + '</th>'
             '<th class="num">' + tr("Sondages", "Polls") + '</th><th>'
             + tr("8 semaines", "8 weeks") + '</th></tr>' + body + '</table>')
 
 
 def render_sondages(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous=None):
+    format_langue(lang)
     movs = movs or []
     trends = trends or []
     trends_tous = trends_tous or trends
@@ -1976,13 +2022,13 @@ def render_sondages(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous
                f"Week-by-week trend — scenario {agg['scenario']} ({agg['scenario_size']} names)")
     t_evol_p = m("Série rétro-calculée : la méthode actuelle appliquée aux sondages publiés à chaque "
                  "échéance hebdomadaire — c'est ce que cette page aurait affiché, pas ce qu'elle "
-                 f"affichait. Le scénario est verrouillé sur {agg['scenario']} pour que les lignes restent "
-                 "comparables. Un nom absent de cette liste ne disparaît pas de la page : la ligne "
+                 f"affichait. Le scénario est verrouillé sur {agg['scenario']} depuis le {SCENARIO_FORCE_DATE} "
+                 "pour que les lignes restent comparables. Un nom absent de cette liste ne disparaît pas de la page : la ligne "
                  "« hors scénario » et le tableau « toutes listes » ci-dessous le suivent. Un écart "
                  "inférieur à 1 point reste dans la marge : nous ne le commentons pas.",
                  "Back-computed series: the current method applied to the polls published at each weekly "
                  "deadline — what this page would have shown, not what it did show. The scenario is "
-                 f"locked on {agg['scenario']} so that lines stay comparable. A name missing from this "
+                 f"locked on {agg['scenario']} since {SCENARIO_FORCE_DATE} so that lines stay comparable. A name missing from this "
                  "list does not vanish from the page: the “outside the scenario” line and the "
                  "“all lists” table below follow it. A gap below 1 point stays within the margin: "
                  "we do not comment on it.")
@@ -2000,21 +2046,29 @@ def render_sondages(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous
                  "<code>n_eff = (Σw)² / Σw²</code> — and it is floored at "
                  f"±{fr(agg['ic_floor'], lang)} point, because an interval computed from few polls would "
                  "give false precision.")
-    t_meth_2 = m("<strong>Deux fenêtres, pour une raison.</strong> Le <em>scénario</em> est choisi sur les "
-                 f"{agg['window']} derniers jours : la liste testée le plus récemment parmi celles qui "
-                 f"comptent au moins {agg['min_polls']} enquêtes — c'est elle qui doit être à jour, puisque "
-                 "les listes de candidats bougent. Les <em>moyennes</em> sont ensuite calculées sur tous les "
-                 f"sondages de ce même scénario dans les {agg['agg_window']} derniers jours "
+    t_meth_2 = m("<strong>Deux fenêtres, pour une raison.</strong> Le <em>scénario</em> de référence est "
+                 f"verrouillé depuis le {SCENARIO_FORCE_DATE} sur les {len(SCENARIO_FORCE)} noms de H113 : "
+                 "les neuf noms de base, plus David Lisnard et Bruno Retailleau. Motif mesuré : la règle "
+                 f"automatique — la liste testée le plus récemment parmi celles qui comptent au moins "
+                 f"{agg['min_polls']} enquêtes — avait basculé le 2 décembre sur une liste de neuf noms "
+                 "testée par deux instituts seulement, quand six instituts testaient celle de onze ; le "
+                 "bulletin publié plaçait alors Édouard Philippe à 17,6 %, un niveau qui n'existe que "
+                 "dans les questionnaires sans Lisnard. Les <em>moyennes</em> portent sur tous les "
+                 f"sondages de ce scénario dans les {agg['agg_window']} derniers jours "
                  f"({agg['polls_aggregated']} sondages), pondérés par la fraîcheur. Mélanger les scénarios "
                  f"produirait des chiffres faux ; n'utiliser que {agg['window']} jours produirait des "
                  "moyennes trop instables.",
-                 "<strong>Two windows, for one reason.</strong> The <em>scenario</em> is chosen over the last "
-                 f"{agg['window']} days: the most recently tested list among those with at least "
-                 f"{agg['min_polls']} surveys — it must be current, because candidate lists move. The "
-                 "<em>averages</em> are then computed over all polls of that same scenario within the last "
-                 f"{agg['agg_window']} days ({agg['polls_aggregated']} polls), weighted by recency. Mixing "
-                 f"scenarios would produce wrong figures; using only {agg['window']} days would produce "
-                 "averages far too unstable.")
+                 "<strong>Two windows, for one reason.</strong> The reference <em>scenario</em> has been "
+                 f"locked since {SCENARIO_FORCE_DATE} on the {len(SCENARIO_FORCE)} names of H113: the nine "
+                 "base names, plus David Lisnard and Bruno Retailleau. Measured reason: the automatic "
+                 f"rule — the most recently tested list among those with at least {agg['min_polls']} "
+                 "surveys — had switched on 2 December to a nine-name list tested by two pollsters only, "
+                 "while six pollsters tested the eleven-name one; the published bulletin then put Édouard "
+                 "Philippe at 17.6%, a level that exists only in questionnaires without Lisnard. The "
+                 f"<em>averages</em> cover all polls of that scenario within the last {agg['agg_window']} "
+                 f"days ({agg['polls_aggregated']} polls), weighted by recency. Mixing scenarios would "
+                 f"produce wrong figures; using only {agg['window']} days would produce averages far too "
+                 "unstable.")
     t_meth_3 = m("<strong>Ces deux réglages ont été mesurés, pas choisis.</strong> Un "
                  "<a href=\"/observatoire/backtest/\">rétro-test complet sur la campagne 2022</a> — la même "
                  "méthode rejouée face au résultat réel — a fixé la fenêtre de sélection à "
@@ -2118,9 +2172,9 @@ def render_sondages(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous
 <div class="topbar"><div class="wrap nav">
   <div class="brand"><a href="{lien('/', lang)}" style="text-decoration:none">{m("Présidentielle 2027", "2027 presidential election")}</a> <span>· {m("agrégation", "aggregate")}</span></div>
   <div class="navlinks"><a href="{lien('/', lang)}">{m("Accueil", "Home")}</a><a href="{lien_page('/candidats/', lang)}">{m("Les candidats", "Candidates")}</a><a href="{lien_page('/backtest/', lang)}">{m("Rétro-test 2022", "2022 backtest")}</a>{nav_workflow(lang)}{nav_lois(lang)}<a href="#tete">{m("Tête de course", "Front of the race")}</a>
-  <a href="#tableau">Tableau</a><a href="#evolution">Évolution</a>
-  <a href="#comparaison">Comparaison</a><a href="#methode">Méthode</a>
-  <a href="#a-lire">Citer un chiffre</a><a href="#limites">Limites</a></div>{barre_droite('/sondages/', lang)}
+  <a href="#tableau">{m("Tableau", "Table")}</a><a href="#evolution">{m("Évolution", "Trend")}</a>
+  <a href="#comparaison">{m("Comparaison", "Comparison")}</a><a href="#methode">{m("Méthode", "Method")}</a>
+  <a href="#a-lire">{m("Citer un chiffre", "Citing a figure")}</a><a href="#limites">{m("Limites", "Limits")}</a></div>{barre_droite('/sondages/', lang)}
 </div></div>
 
 <header class="wrap">
@@ -2152,7 +2206,7 @@ def render_sondages(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous
 <section id="perimetre" class="card">
   <span class="pill a">{t_perim}</span>
   <div class="mets">
-    <div class="met"><span>{t_tour1}</span><b>{frd("2027-04-18")} <span class="chrono" data-target="{f"{SCRUTIN_1}T20:00:00" if SCRUTIN_1 else ''}">—</span></b></div>
+    <div class="met"><span>{t_tour1}</span><b>{frd("2027-04-18")} <span class="chrono" data-j="{m("J-", "D-")}" data-target="{f"{SCRUTIN_1}T20:00:00" if SCRUTIN_1 else ''}">—</span></b></div>
     <div class="met"><span>{t_src}</span><b>{agg["total_polls_all"]}</b></div>
     <div class="met"><span>{t_all_lists_j}</span><b>{agg["polls_in_window"]}</b></div>
     <div class="met"><span>{t_scenario}</span><b>{agg["scenario"]} · {agg["scenario_size"]} {t_cand}</b></div>
@@ -2302,10 +2356,10 @@ def frd(s):
         return str(s)
 
 
-def fpc(x):
-    """Nombre à une décimale, virgule française, sans signe : 3.5 -> 3,5."""
+def fpc(x, lang=None):
+    """Nombre à une décimale, sans signe : 3.5 -> 3,5 (ou 3.5 en anglais)."""
     try:
-        return f"{float(x):.1f}".replace(".", ",")
+        return fr1u(float(x), lang)
     except Exception:
         return str(x)
 
@@ -2341,6 +2395,7 @@ def valeurs_textes(agg, rows):
 
 
 def render_landing(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous=None):
+    format_langue(lang)
     movs = movs or []
     trends = trends or []
     trends_tous = trends_tous or trends
@@ -2440,9 +2495,8 @@ def render_landing(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous=
       <a href="https://github.com/MieuxVoter/presidentielle2027">MieuxVoter/presidentielle2027</a>
       {m("(licence MIT) ; les enquêtes qu'elle n'a pas encore intégrées sont extraites par nos soins des notices officielles de la Commission des sondages. Jamais d'un chiffre repris de seconde main sans origine.", "(MIT licence); surveys it has not yet integrated are extracted by us from the official notices of the Commission des sondages. Never a figure taken second-hand without an origin.")}</p></div>
     <div class="card2"><h3>{m("Un scénario à la fois", "One scenario at a time")}</h3>
-      <p>{m("Un sondage ne vaut que pour la liste de candidats qu'il teste. Nous retenons la liste testée le plus récemment", "A poll is worth only for the candidate list it tests. We keep the most recently tested list")}
-      — {m("à condition qu'au moins", "provided at least")} {agg["min_polls"]} {m("enquêtes l'aient testée sur les", "surveys tested it over the last")}
-      {agg["window"]} {m("derniers jours", "days")} — {m("et nous ignorons les autres, plutôt que de moyenner des configurations différentes et de produire un chiffre qui n'existe nulle part.", "and we ignore the others, rather than averaging different configurations and producing a figure that exists nowhere.")}</p></div>
+      <p>{m("Un sondage ne vaut que pour la liste de candidats qu'il teste. Le bulletin de référence est verrouillé depuis le 5 décembre 2026 sur les onze noms de H113", "A poll is worth only for the candidate list it tests. The reference bulletin has been locked since 5 December 2026 on the eleven names of H113")}
+      — {m("parce que la règle qui retenait la liste testée le plus récemment venait de faire basculer la page sur un questionnaire de neuf noms que deux instituts testaient, quand six en testaient un de onze", "because the rule keeping the most recently tested list had just switched the page to a nine-name questionnaire tested by two pollsters, while six tested an eleven-name one")} — {m("et nous ignorons les autres configurations, plutôt que de les moyenner et de produire un chiffre qui n'existe nulle part.", "and we ignore the other configurations, rather than averaging them and producing a figure that exists nowhere.")}</p></div>
     <div class="card2"><h3>{m("Les limites avec les chiffres", "Limits alongside the figures")}</h3>
       <p>{m("Intervalle, amplitude observée, instituts, nombre de sondages, et la liste de ce que la méthode ne fait pas : tout est publié sur la même page que les résultats.", "Interval, observed spread, institutes, number of polls, and the list of what the method does not do: everything is published on the same page as the results.")}</p></div>
   </div>
@@ -2477,8 +2531,7 @@ def render_landing(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous=
   <h2>{m("La méthode, en clair", "The method, plainly")}</h2>
   <ol class="steps">
     <li><strong>{m("Collecte.", "Collection.")}</strong> {m("Nous lisons le flux public de la compilation MieuxVoter (CSV et JSON), premier tour uniquement. Quand une notice publiée par la Commission des sondages n'y figure pas encore, nous l'extrayons nous-mêmes et la fusionnons sans doublon — même institut, mêmes dates de terrain, même ensemble de candidats testés ; la compilation reste prioritaire, et l'apport disparaît d'elle-même dès qu'elle rattrape l'enquête.", "We read the public feed of the MieuxVoter compilation (CSV and JSON), first round only. When a notice published by the Commission des sondages is not yet there, we extract it ourselves and merge it without duplication — same institute, same fieldwork dates, same set of tested candidates; the compilation keeps priority, and our addition disappears by itself as soon as it catches up with the survey.")}</li>
-    <li><strong>{m("Choix du scénario.", "Choosing the scenario.")}</strong> {m("Le scénario retenu est la liste testée le plus récemment sur les", "The scenario used is the list tested most recently over the last")} {agg["window"]} {m("derniers jours, parmi celles qui comptent au moins", "days, among those with at least")} {agg["min_polls"]}
-    {m("enquêtes — les listes de candidats bougent encore, et une liste que plus aucun institut ne teste ne doit pas rester en tête.", "surveys — candidate lists are still moving, and a list no institute tests any more must not stay at the top.")}</li>
+    <li><strong>{m("Choix du scénario.", "Choosing the scenario.")}</strong> {m(f"Le scénario de référence est fixé à la main depuis le 5 décembre 2026 — onze noms, H113. La règle automatique retenait la liste testée le plus récemment parmi celles qui comptent au moins {agg['min_polls']} enquêtes sur {agg['window']} jours : elle avait laissé un questionnaire de neuf noms testé par deux instituts en chasser un de onze testé par six. Une bascule de bulletin est une décision datée, pas un effet de fraîcheur.", f"The reference scenario has been set by hand since 5 December 2026 — eleven names, H113. The automatic rule kept the most recently tested list among those with at least {agg['min_polls']} surveys over {agg['window']} days: it had let a nine-name questionnaire tested by two pollsters displace an eleven-name one tested by six. Switching the bulletin is a dated decision, not an effect of recency.")}</li>
     <li><strong>{m("Pondération.", "Weighting.")}</strong> {m("Chaque sondage pèse selon son âge (demi-vie de", "Each poll is weighted by its age (half-life of")}
     {agg["half_life"]} {m("jours) et la racine de son échantillon.", "days) and the square root of its sample.")}</li>
     <li><strong>{m("Incertitude.", "Uncertainty.")}</strong> {m("L'intervalle à 95 % de la moyenne est plancheré à", "The 95% interval on the average has a floor of")}
@@ -2486,9 +2539,9 @@ def render_landing(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous=
     <li><strong>{m("Publication.", "Publication.")}</strong> {m("Un candidat n'apparaît qu'à partir de", "A candidate appears only from")} {agg["min_polls"]} {m("sondages.", "polls.")}</li>
   </ol>
   <div class="excl small" style="margin-top:14px">
-    <code>poids w = exp(−ln2 × âge_jours / {agg["half_life"]}) × √(échantillon / 1000)</code><br>
-    <code>moyenne = Σ(w·x) / Σw</code> &nbsp;·&nbsp;
-    <code>IC 95 % = max( 1,96 × σ_pondéré / √n_eff , {fr(agg["ic_floor"], lang)} )</code> {m("avec", "with")}
+    <code>{m("poids", "weight")} w = exp(−ln2 × {m("âge_jours", "age_days")} / {agg["half_life"]}) × √({m("échantillon", "sample")} / 1000)</code><br>
+    <code>{m("moyenne", "mean")} = Σ(w·x) / Σw</code> &nbsp;·&nbsp;
+    <code>{m("IC 95 %", "95% CI")} = max( {m("1,96", "1.96")} × σ_{m("pondéré", "weighted")} / √n_eff , {fr(agg["ic_floor"], lang)} )</code> {m("avec", "with")}
     <code>n_eff = (Σw)² / Σw²</code>
   </div>
   <p class="small muted" style="margin-top:12px">{m("Le détail des calculs, les valeurs par candidat et les limites complètes sont sur la page", "The details of the calculations, the per-candidate values and the full limits are on the")}
@@ -2603,7 +2656,8 @@ def main():
         print(f"publication suspendue (scrutin du {sus}) : aucune donnée écrite.")
         return
     polls = fetch(force="--force" in os.sys.argv)
-    agg = aggregate(polls, core_mode=True)
+    agg = aggregate(polls, core_mode=True,
+                    scenario_sign=SCENARIO_FORCE, scenario_label=SCENARIO_FORCE_LABEL)
     if not agg:
         raise SystemExit("Aucun sondage exploitable dans la fenêtre.")
     series = weekly_series(polls, weeks=8, base=agg)

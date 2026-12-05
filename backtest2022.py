@@ -95,12 +95,15 @@ def load_polls(force=False):
 
 
 def _fr2(x):
-    return "—" if x is None else f"{x:.2f}".replace(".", ",")
+    return fr2(x)
 
 
 def fr2(x):
-    """Deux décimales, virgule française (les écarts de méthode se jouent à 0,05 point)."""
-    return "—" if x is None else f"{x:.2f}".replace(".", ",")
+    """Deux décimales, séparateur de la langue du rendu (les écarts se jouent à 0,05 point)."""
+    if x is None:
+        return "—"
+    s = f"{x:.2f}"
+    return s if G.LANG_COURANT == "en" else s.replace(".", ",")
 
 
 def metrics(agg, mode_label):
@@ -248,6 +251,7 @@ def render(bt, lang="fr"):
     Même convention que generate.py et candidats.py : `m(français, anglais)` choisit le texte,
     les métadonnées suivent `lang`, et les adresses passent par G.lien() / G.lien_page().
     """
+    G.format_langue(lang)
     from html import escape
     m = (lambda a, b: b) if lang == "en" else (lambda a, b: a)
     res = bt["resultat"]

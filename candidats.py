@@ -344,6 +344,7 @@ def statut_intro(code, lang="fr"):
 
 
 def render(d, lang="fr"):
+    G.format_langue(lang)
     m = (lambda a, b: b) if lang == "en" else (lambda a, b: a)
     # Date de régénération, comme sur l'accueil et l'agrégation. Elle vient du résumé de
     # l'agrégation, écrit par generate.py dans le même passage : les deux pages ne peuvent pas

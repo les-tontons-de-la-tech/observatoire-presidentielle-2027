@@ -76,7 +76,13 @@ def _sub(texte, valeurs=None):
 
 
 def _entree(e, valeurs=None, lang="fr"):
-    return (f'<div class="maj"><div class="maj-t"><span class="maj-n">{e["nature"]}</span>'
+    nature = {"chiffres": {"fr": "chiffres", "en": "figures"},
+              "texte": {"fr": "texte", "en": "text"},
+              "données": {"fr": "données", "en": "data"},
+              "présentation": {"fr": "présentation", "en": "layout"},
+              "nouveauté": {"fr": "nouveauté", "en": "new feature"},
+              }.get(e["nature"], {}).get(lang, e["nature"])
+    return (f'<div class="maj"><div class="maj-t"><span class="maj-n">{nature}</span>'
             f'<strong>{e["titre"]}</strong>'
             f'<span class="muted small" style="margin-left:auto;padding-left:1em">{frd(e["date"], lang)}</span></div>'
             f'<p class="small muted" style="margin:6px 0 0">{_sub(e["texte"], valeurs)}</p></div>')

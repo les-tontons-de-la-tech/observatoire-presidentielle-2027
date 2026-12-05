@@ -496,8 +496,11 @@ def load_polls(force=False):
 
 # ---------------------------------------------------------------- mesure
 def fr2(x):
-    """Deux décimales, virgule française (les écarts de méthode se jouent à 0,05 point)."""
-    return "—" if x is None else f"{x:.2f}".replace(".", ",")
+    """Deux décimales, séparateur de la langue du rendu (les écarts se jouent à 0,05 point)."""
+    if x is None:
+        return "—"
+    s = f"{x:.2f}"
+    return s if G.LANG_COURANT == "en" else s.replace(".", ",")
 
 
 def fr_date(iso):
@@ -698,10 +701,11 @@ def run(force=False):
 
 # ---------------------------------------------------------------- rendu
 def render(bt, lang="fr"):
+    G.format_langue(lang)
     m = (lambda a, b: b) if lang == "en" else (lambda a, b: a)
     from html import escape
     ecart = lambda x: ("—" if x is None else
-                       ("0,00" if abs(x) < 0.005 else (("+" if x > 0 else "−") + fr2(abs(x)))))
+                       (fr2(0.0) if abs(x) < 0.005 else (("+" if x > 0 else "−") + fr2(abs(x)))))
     gw, gh = bt["grille_fenetre"], bt["grille_house"]
     best = bt.get("meilleure") or {}
     r = bt["dernier"]["modes"]
@@ -861,13 +865,13 @@ def render(bt, lang="fr"):
 
     # Comparaison au même J−132 sur 2022 : le chiffre est relu du fichier 2022, jamais recopié
     if ref2022:
-        ref2022_txt = (str(ref2022["mae"]).replace(".", ",") + " point sur " + str(ref2022["n"])
+        ref2022_txt = (fr2(ref2022["mae"]) + " point sur " + str(ref2022["n"])
                        + " candidats, biais " + ecart(ref2022["biais"]))
-        ref2022_txt_en = (str(ref2022["mae"]).replace(".", ",") + " point on " + str(ref2022["n"])
+        ref2022_txt_en = (fr2(ref2022["mae"]) + " point on " + str(ref2022["n"])
                           + " candidates, bias " + ecart(ref2022["biais"]))
     else:
-        ref2022_txt = "3,83 point sur 12 candidats (référence 2022 non recalculée dans ce dépôt)"
-        ref2022_txt_en = "3,83 point on 12 candidates (2022 reference not recomputed in this repository)"
+        ref2022_txt = fr2(3.83) + " point sur 12 candidats (référence 2022 non recalculée dans ce dépôt)"
+        ref2022_txt_en = fr2(3.83) + " point on 12 candidates (2022 reference not recomputed in this repository)"
 
     # hiérarchie des fenêtres : la phrase suit les chiffres, elle ne les précède pas
     if gain_fenetre is not None and gain_fenetre >= 0:

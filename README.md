@@ -92,11 +92,21 @@ moyenne = Σ(w·x) / Σw
 IC 95 % = max( 1,96 × σ_pondéré / √n_eff , 1 point )        n_eff = (Σw)² / Σw²
 ```
 
-- **Sélection du scénario** : fenêtre de **90 jours** (mesurée sur 2022 : couverture complète des
-  échéances, erreur moyenne 3,11 pt contre 3,19 pt à 60 jours) ; la liste retenue est celle **testée
-  le plus récemment** parmi celles qui comptent au moins 3 enquêtes — une liste que plus aucun
-  institut ne teste ne reste pas en tête ; **agrégation** : 180 jours du même scénario ;
-  **publication** : au moins 3 sondages.
+- **Bulletin de référence verrouillé (décision d'auteur du 05/12/2026).** La règle automatique — la
+  liste **testée le plus récemment** parmi celles qui comptent au moins 3 enquêtes sur 90 jours — a
+  fait passer la page de H113 (11 noms, 22 enquêtes agrégées, 6 instituts) à H121 (9 noms, 3 enquêtes,
+  2 instituts) le 02/12/2026. Le bulletin publié plaçait alors Édouard Philippe à 17,6 %, un niveau
+  qui n'existe que dans les questionnaires **sans** David Lisnard : dès qu'il y figure, Philippe tombe
+  à 8-10 et Lisnard prend 15 à 16,5 (IFOP, 27-30/11). Le scénario est donc **fixé à la main** sur les
+  11 noms de H113 (`SCENARIO_FORCE`), passés à `aggregate()` via `scenario_sign` : une bascule de
+  bulletin est une décision d'auteur datée, pas un effet de fraîcheur. Mesure : **26 enquêtes
+  agrégées** (3 avant), **7 instituts** (2), dernière enquête au **30/11** (26/11), noyau à
+  **95,7 %** ; la série hebdomadaire redevient calculable (elle affichait 0,0 sur sept jours et « — »
+  sur 28). Contre le relevé du 01/12 : Philippe 11,6 → 10,6, Lisnard 8,8 → 9,6, Marine Le Pen
+  32,6 → 32,4, tout autre écart ≤ 0,5 point — mouvement de quatre jours, pas effet de questionnaire.
+  **Agrégation** : 180 jours du même scénario ; **publication** : au moins 3 sondages.
+  Pour revenir à la sélection automatique, retirer `scenario_sign` et `scenario_label` de l'appel à
+  `aggregate()` dans `main()` et remettre à jour le texte de méthode (`t_meth_2`).
 - **Noyau et entrants déclarés** (`core_mode`, depuis le 26/11/2026). Les instituts testent rarement
   deux fois la même liste au nom près : exiger l'égalité exacte de signature figeait la page sur
   H113 (11 noms), alors que les questionnaires de novembre ajoutaient Gabriel Attal, Dominique de
@@ -118,8 +128,12 @@ IC 95 % = max( 1,96 × σ_pondéré / √n_eff , 1 point )        n_eff = (Σw)�
   liste des entrants tolérés, et son absence excluait l'unique enquête fraîche. Mesure après ajout :
   **22 enquêtes agrégées** (7 sur la liste exacte) et dernière enquête au **26/11** au lieu du 19 ;
   noyau à **96,9 %** ; aucun niveau déplacé de plus de **0,2 point** (Lisnard 9,0 → 8,8, Mélenchon
-  18,0 → 17,8, Tondelier 2,6 → 2,5). Natacha Polony reste dehors : ses questionnaires montent à 16 et
+  18,0 → 17,8, Tondelier 2,6 → 2,5). Natacha Polony reste alors dehors : ses questionnaires montent à 16 et
   18 noms, et son ajout ne rendrait qu'une enquête de plus en ramenant le noyau à 96,3 %.
+- **Natacha Polony admise parmi les entrants (décision du 05/12/2026).** Elle figure sur 7 enquêtes de
+  premier tour en 90 jours, jusqu'au 30/11, dans des questionnaires de 11 à 18 noms — dont la vague
+  IFOP du 27-30/11 à 16 noms, la plus fraîche du corpus. Mesure après ajout : 24 → **26 enquêtes
+  agrégées**, noyau de 96,5 à **95,7 %** (sa part), niveaux du noyau déplacés de 0,1 point au plus.
 - **La ligne « hors scénario » lit la liste complète, pas le tableau tronqué.** `trend_movements`
   n'affiche que douze lignes ; Dominique de Villepin (2 %) en était coupé et n'apparaissait nulle
   part sur la page des sondages. Le rendu reçoit désormais la liste entière (`keep=None`) pour cette

@@ -1,7 +1,25 @@
 {
   "_lisez_moi": "Textes rédigés de l'observatoire. Ce fichier est éditorial : il ne contient aucun chiffre calculé. Les chiffres viennent des scripts (generate.py, backtest2022.py, candidats.py) et de data/*.json. Toute modification ici doit être accompagnée d'une entrée de changelog datée.",
-  "maj": "2026-09-17",
+  "maj": "2026-12-05",
   "changelog": [
+    {
+      "date": "2026-12-05",
+      "nature": "chiffres",
+      "titre": "The reference bulletin is locked on the 11 names of H113, and the page moves from 26 to 30 November",
+      "texte": "On 2 December the automatic rule — the most recently tested list among those with at least three polls — had moved the page from H113 (eleven names, 22 aggregated polls, six pollsters) to H121 (nine names, 3 polls, two pollsters). The published bulletin then put Édouard Philippe at 17.6%, a level that exists only in questionnaires without David Lisnard: as soon as he is on the ballot, Philippe falls to 8-10 and Lisnard takes 15 to 16.5 (IFOP, fieldwork 27-30 November). The reference bulletin is therefore locked by hand on the eleven names of H113 — the nine base names plus David Lisnard and Bruno Retailleau — and Natacha Polony joins the tolerated entrants. Measured result: 3 → 26 aggregated polls, 2 → 7 pollsters, latest poll from 26 to 30 November, the core totals 95.7%. Against the 1 December reading: Édouard Philippe 11.6 → 10.6, David Lisnard 8.8 → 9.6, Marine Le Pen 32.6 → 32.4, no other gap above 0.5 point — a four-day movement, not a questionnaire effect. The 7- and 28-day columns are computable again: they showed 0.0 over seven days and “—” over 28, for lack of polls in the scenario."
+    },
+    {
+      "date": "2026-12-01",
+      "nature": "chiffres",
+      "titre": "Karim Bouamrane joins the tolerated entrants, and the page moves from 19 to 26 November",
+      "texte": "The OpinionWay questionnaire of 26 November (fieldwork 25-26, 1,020 people, 15 names) is built on the 11-name core plus Gabriel Attal, Dominique de Villepin, Teddy Riner and Karim Bouamrane. Declared since 1 June 2026, the latter appeared in 8 first-round polls over 90 days, in questionnaires of 13 to 15 names: a single name missing from the tolerated-entrants list was enough to exclude the only fresh poll, and the aggregation could not pick it up by itself. He is therefore admitted, and Natacha Polony stays out — her questionnaires go up to 16 and 18 names, and adding her would yield only one more poll while bringing the core down to 96.3%. Measured result: 7 polls on the exact list, 22 aggregated over 180 days, latest poll on 26 November instead of 19. The core totals 96.9% instead of 97.4%, the difference being the entrants' share, which is not averaged. Effect on the levels: David Lisnard 9.0 → 8.8, Jean-Luc Mélenchon 18.0 → 17.8, Marine Tondelier 2.6 → 2.5; the other eight gaps are 0.1 point or less. At OpinionWay, the entrants are worth Gabriel Attal 4%, Dominique de Villepin 2%, Teddy Riner 2% and Karim Bouamrane 0.5%."
+    },
+    {
+      "date": "2026-11-26",
+      "nature": "chiffres",
+      "titre": "The average now covers an 11-name core, and the page moves from 17 to 19 November",
+      "texte": "The reference list was frozen on exact equality of tested names: Harris Interactive (fieldwork 18-19 November) publishes three tables of 13 and 14 names, all built on H113 plus Gabriel Attal, Dominique de Villepin and Teddy Riner — three declared candidates. The page therefore stayed on seven polls ending 17 November, with a list that excluded two of the declared candidates. The retained list becomes a core: a poll enters the average if it contains all its names and adds only declared entrants, and only the core names are averaged. Measured result: 7 polls on the exact list, 16 aggregated (9 of them with one or more entrants), latest poll on 19 November, six pollsters. The core totals 97.4% — the difference is the entrants' share, which is not averaged and whose levels are given pollster by pollster. Effect on the levels: Édouard Philippe 12.8 → 11.6, Bruno Retailleau 5.4 → 5.0, Raphaël Glucksmann 11.5 → 11.1, Marine Le Pen 32.8 → 32.6; the other six gaps are 0.2 point or less. A 16-18-name questionnaire stays out of the aggregation: its dilution is no longer comparable, and two pollsters do not agree on the same list — Marine Tondelier is worth 5 at YouGov and 1 at Harris two days apart. The “outside the scenario” line read a table truncated at twelve lines: Dominique de Villepin, at 2%, appeared nowhere. It now reads the full list."
+    },
     {
       "date": "2026-11-16",
       "nature": "chiffres",

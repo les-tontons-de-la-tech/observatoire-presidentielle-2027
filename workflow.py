@@ -328,6 +328,7 @@ def page(lang="fr"):
     Le français reste la référence : chaque fragment anglais est la traduction de
     la phrase française écrite ici. Le schéma suit la langue de la page.
     """
+    G.format_langue(lang)
     # Deux formes, et pas une : lien() attend un chemin relatif à la racine de
     # l'observatoire (« /workflow/ ») et préfixe lui-même la base de la langue, alors que
     # les tables de métadonnées sont indexées par l'adresse complète. Les confondre a

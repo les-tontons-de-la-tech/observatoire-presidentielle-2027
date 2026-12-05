@@ -1,7 +1,13 @@
 {
  "_lisez_moi": "Textes rédigés de l'observatoire. Ce fichier est éditorial : il ne contient aucun chiffre calculé. Les chiffres viennent des scripts (generate.py, backtest2022.py, candidats.py) et de data/*.json. Toute modification ici doit être accompagnée d'une entrée de changelog datée.",
- "maj": "2026-12-01",
+ "maj": "2026-12-05",
  "changelog": [
+  {
+   "date": "2026-12-05",
+   "nature": "chiffres",
+   "titre": "Le bulletin de référence est verrouillé sur les 11 noms de H113, la page repasse du 26 au 30 novembre",
+   "texte": "Le 2 décembre, la règle automatique — la liste testée le plus récemment parmi celles qui comptent au moins trois enquêtes — avait fait passer la page de H113 (onze noms, 22 enquêtes agrégées, six instituts) à H121 (neuf noms, 3 enquêtes, deux instituts). Le bulletin publié plaçait alors Édouard Philippe à 17,6 %, un niveau qui n'existe que dans les questionnaires sans David Lisnard : dès qu'il y figure, Philippe tombe à 8-10 et Lisnard prend 15 à 16,5 (IFOP, terrain 27-30 novembre). Le bulletin de référence est donc verrouillé à la main sur les onze noms de H113 — les neuf noms de base, plus David Lisnard et Bruno Retailleau — et Natacha Polony entre dans les entrants tolérés. Résultat mesuré : 3 → 26 enquêtes agrégées, 2 → 7 instituts, dernière enquête du 26 au 30 novembre, le noyau totalise 95,7 %. Contre le relevé du 1er décembre : Édouard Philippe 11,6 → 10,6, David Lisnard 8,8 → 9,6, Marine Le Pen 32,6 → 32,4, aucun autre écart au-delà de 0,5 point — c'est un mouvement de quatre jours, pas un effet de questionnaire. Les colonnes 7 et 28 jours redeviennent calculables : elles affichaient 0,0 sur sept jours et « — » sur 28, faute d'enquêtes dans le scénario."
+  },
   {
    "date": "2026-12-01",
    "nature": "chiffres",

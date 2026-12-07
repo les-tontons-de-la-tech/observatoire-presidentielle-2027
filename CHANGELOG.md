@@ -9,6 +9,16 @@ chiffre qu'on ne peut plus citer.
 
 ---
 
+## 7 décembre 2026
+
+**MESURE D'AUDIENCE — Les 334 pages de la veille législative étaient hors mesure, elles sont désormais suivies.** La page publique `/observatoire/lois/` est produite par `veille_votes.py`, qui n'appelait jamais `G.matomo()` : l'appel se trouvait dans `veille_lois.py`, l'ancien générateur, ce qui faisait croire à un défaut de rendu alors que le mauvais fichier était simplement inspecté. Un appel `{V.G.matomo()}` a été ajouté à l'en-tête commun de `veille_votes.py`, donc à l'arbre entier — 263 textes, 10 362 scrutins, 334 pages HTML, 33 Mo — et non à la seule page d'index. L'écart est total, pas partiel : aucune page de cet arbre ne portait de marqueur avant le correctif.
+
+**EFFET MESURÉ —** 330 pages sur 334 portent le marqueur après régénération, compté en occurrences de `_paq` et non en lignes. Non-régression du texte extrait, balises de script et de style retirées : **1 212 678 mots avant comme après**, l'unique différence étant le bloc de mesure. Empreinte du fichier local comparée à celle de la page servie pour écarter un simple retard de déploiement : identiques.
+
+**RESTE À TRANCHER —** Les 4 pages sans marqueur ne sont pas un reste de la correction : ce sont des répertoires orphelins d'anciens slugs, doublons de fiches texte dont le titre a changé depuis (par exemple `…visant-a-creer-un-corps-de-fonctionnaires-de-categorie-b-pour` à côté de `…creant-un-corps-de-fonctionnaires-de-categorie-b-pour-les-acc`). Ils répondent 200 en production. Leur suppression est destructrice et demande l'accord de l'auteur ; un renvoi 301 relève de l'infrastructure. Second point : la page anglaise `/en/observatoire/lois/` vient toujours de `veille_lois.py` et décrit l'ancien corpus, le numérique seulement — elle ne traduit plus la page française, qui couvre huit thèmes.
+
+---
+
 ## 5 décembre 2026
 
 **MÉTHODE — Le bulletin de référence est verrouillé sur les onze noms de H113.** Le 2 décembre, la règle automatique — la liste testée le plus récemment parmi celles qui comptent au moins trois enquêtes sur 90 jours — a fait passer la page de H113 (onze noms, 22 enquêtes agrégées, six instituts, noyau à 96,9 %) à H121 (neuf noms, 3 enquêtes, deux instituts seulement). Le bulletin publié plaçait alors Édouard Philippe à 17,6 %, un niveau qui n'existe que dans les questionnaires sans David Lisnard : dès qu'il figure au questionnaire, Philippe tombe à 8-10 et Lisnard prend 15 à 16,5 (IFOP, terrain 27-30 novembre, 1 820 personnes). Le scénario est désormais fixé à la main (`SCENARIO_FORCE`, transmis à `aggregate()` par `scenario_sign`), et Natacha Polony entre dans les entrants tolérés : elle figure sur 7 enquêtes de premier tour en 90 jours, jusqu'au 30 novembre, dont la vague IFOP à 16 noms — la plus fraîche du corpus.

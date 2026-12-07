@@ -358,6 +358,13 @@ politique publique identifiable : ils sont réunis sur une page dédiée plutôt
 stock ancien de scrutins non lus se résorbe de 400 par jour ; seuls les scrutins récents sont garantis
 lus le jour même.
 
+**Mesure d'audience.** Les 334 pages de la veille législative portent le même dictionnaire Matomo que
+les autres pages de l'observatoire, injecté par `G.matomo()` depuis l'en-tête commun de
+`veille_votes.py` (correctif du 7 décembre 2026 : l'appel vivait dans `veille_lois.py`, l'ancien
+générateur, et l'arbre entier échappait donc à la mesure). Le contrôle se fait en comptant les
+occurrences de `_paq` dans le HTML **servi**, page par page, jamais en supposant qu'un gabarit suffit :
+un générateur qui contient l'appel ne dit rien de la page que la production sert.
+
 ## Vérifications faites (14/09/2026)
 
 - Routes : `/observatoire/`, `/observatoire/sondages/`, `/observatoire/candidats/`,

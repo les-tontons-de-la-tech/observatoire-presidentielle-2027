@@ -219,6 +219,7 @@ def page(titre, h1, lede, corps, chemin, fil=""):
 <meta property="og:description" content="{esc(lede)[:200]}">
 <meta property="og:image" content="{SITE_URL}/images/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+{V.G.matomo()}
 <script>try{{var c=localStorage.getItem("theme");if(c==="dark"||(!c&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)){{document.documentElement.setAttribute("data-theme","dark")}}}}catch(e){{}}</script>
 <style>{V.CSS}</style>
 </head><body>

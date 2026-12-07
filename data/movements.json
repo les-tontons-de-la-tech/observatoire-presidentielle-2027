@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 18:00",
+ "generated": "2026-12-07 18:00",
  "scenario": "H113",
  "window": 90,
  "polls_window": 148,
@@ -12,8 +12,8 @@
    "candidat": "Marine Le Pen",
    "parti": "Rassemblement National",
    "intentions": 32.4,
-   "intention7": 32.3,
-   "delta7": 0.1,
+   "intention7": 32.4,
+   "delta7": 0.0,
    "intention28": 33.3,
    "delta28": -0.9,
    "serie": [
@@ -22,21 +22,21 @@
     32.8,
     33.2,
     33.3,
-    32.6,
+    32.8,
     32.5,
-    32.3,
+    32.4,
     32.4
    ],
-   "mini8": 32.3,
+   "mini8": 32.4,
    "maxi8": 33.3,
-   "polls7": 24
+   "polls7": 26
   },
   {
    "candidat": "Jean-Luc Mélenchon",
    "parti": "La France Insoumise",
    "intentions": 17.9,
-   "intention7": 18.0,
-   "delta7": -0.1,
+   "intention7": 17.9,
+   "delta7": 0.0,
    "intention28": 17.2,
    "delta28": 0.7,
    "serie": [
@@ -45,21 +45,21 @@
     16.6,
     16.8,
     17.2,
-    17.4,
+    17.7,
     17.8,
-    18.0,
+    17.9,
     17.9
    ],
    "mini8": 16.3,
-   "maxi8": 18.0,
-   "polls7": 24
+   "maxi8": 17.9,
+   "polls7": 26
   },
   {
    "candidat": "Raphaël Glucksmann",
    "parti": "Place Publique",
    "intentions": 10.6,
-   "intention7": 10.8,
-   "delta7": -0.2,
+   "intention7": 10.6,
+   "delta7": 0.0,
    "intention28": 12.0,
    "delta28": -1.4,
    "serie": [
@@ -68,21 +68,21 @@
     12.6,
     12.2,
     12.0,
-    11.5,
+    11.3,
     11.0,
-    10.8,
+    10.6,
     10.6
    ],
    "mini8": 10.6,
    "maxi8": 12.6,
-   "polls7": 24
+   "polls7": 26
   },
   {
    "candidat": "Édouard Philippe",
    "parti": "Horizon",
    "intentions": 10.6,
-   "intention7": 10.9,
-   "delta7": -0.3,
+   "intention7": 10.6,
+   "delta7": 0.0,
    "intention28": 13.4,
    "delta28": -2.8,
    "serie": [
@@ -93,19 +93,19 @@
     13.4,
     12.5,
     11.4,
-    10.9,
+    10.6,
     10.6
    ],
    "mini8": 10.6,
    "maxi8": 15.0,
-   "polls7": 24
+   "polls7": 26
   },
   {
    "candidat": "David Lisnard",
    "parti": "Nouvelle Énergie",
    "intentions": 9.6,
-   "intention7": 9.0,
-   "delta7": 0.6,
+   "intention7": 9.6,
+   "delta7": 0.0,
    "intention28": 6.6,
    "delta28": 3.0,
    "serie": [
@@ -114,21 +114,21 @@
     6.0,
     6.2,
     6.6,
-    7.9,
+    8.2,
     8.7,
-    9.0,
+    9.6,
     9.6
    ],
    "mini8": 5.2,
    "maxi8": 9.6,
-   "polls7": 24
+   "polls7": 26
   },
   {
    "candidat": "Bruno Retailleau",
    "parti": "Les Républicains",
    "intentions": 4.8,
-   "intention7": 4.9,
-   "delta7": -0.1,
+   "intention7": 4.8,
+   "delta7": 0.0,
    "intention28": 5.5,
    "delta28": -0.7,
    "serie": [
@@ -137,21 +137,21 @@
     5.8,
     5.5,
     5.5,
-    4.9,
+    4.8,
     5.0,
-    4.9,
+    4.8,
     4.8
    ],
    "mini8": 4.8,
    "maxi8": 6.6,
-   "polls7": 24
+   "polls7": 26
   },
   {
    "candidat": "Éric Zemmour",
    "parti": "Reconquête",
    "intentions": 3.1,
-   "intention7": 3.2,
-   "delta7": -0.1,
+   "intention7": 3.1,
+   "delta7": 0.0,
    "intention28": 3.8,
    "delta28": -0.7,
    "serie": [
@@ -160,21 +160,21 @@
     3.9,
     4.0,
     3.8,
-    3.5,
     3.3,
-    3.2,
+    3.3,
+    3.1,
     3.1
    ],
    "mini8": 3.1,
    "maxi8": 4.0,
-   "polls7": 24
+   "polls7": 26
   },
   {
    "candidat": "Marine Tondelier",
    "parti": "Europe Écologie Les Verts",
    "intentions": 2.5,
-   "intention7": 2.6,
-   "delta7": -0.1,
+   "intention7": 2.5,
+   "delta7": 0.0,
    "intention28": 2.4,
    "delta28": 0.1,
    "serie": [
@@ -185,12 +185,12 @@
     2.4,
     2.5,
     2.6,
-    2.6,
+    2.5,
     2.5
    ],
    "mini8": 2.3,
    "maxi8": 2.6,
-   "polls7": 24
+   "polls7": 26
   },
   {
    "candidat": "Fabien Roussel",
@@ -213,7 +213,7 @@
    ],
    "mini8": 1.4,
    "maxi8": 1.8,
-   "polls7": 24
+   "polls7": 26
   },
   {
    "candidat": "Nicolas Dupont-Aignan",
@@ -229,14 +229,14 @@
     1.7,
     1.6,
     1.6,
-    1.8,
+    1.7,
     1.7,
     1.8,
     1.8
    ],
    "mini8": 1.6,
    "maxi8": 2.1,
-   "polls7": 24
+   "polls7": 26
   },
   {
    "candidat": "Nathalie Arthaud",
@@ -252,14 +252,14 @@
     0.7,
     0.6,
     0.7,
-    0.7,
+    0.6,
     0.7,
     0.7,
     0.7
    ],
    "mini8": 0.6,
    "maxi8": 0.7,
-   "polls7": 24
+   "polls7": 26
   }
  ],
  "trends": [
@@ -268,19 +268,19 @@
    "parti": "Rassemblement National",
    "intentions": 34.1,
    "n": 204,
-   "intention7": 33.9,
-   "delta7": 0.2,
+   "intention7": 34.1,
+   "delta7": 0.0,
    "intention28": 34.8,
    "delta28": -0.7,
    "serie": [
     34.6,
-    34.5,
+    34.7,
     34.5,
     34.6,
     34.8,
     34.3,
     34.1,
-    33.9,
+    34.1,
     34.1
    ]
   },
@@ -289,8 +289,8 @@
    "parti": "La France Insoumise",
    "intentions": 17.8,
    "n": 213,
-   "intention7": 17.7,
-   "delta7": 0.1,
+   "intention7": 17.8,
+   "delta7": 0.0,
    "intention28": 17.0,
    "delta28": 0.8,
    "serie": [
@@ -299,9 +299,9 @@
     16.7,
     16.8,
     17.0,
-    17.1,
+    17.3,
     17.4,
-    17.7,
+    17.8,
     17.8
    ]
   },
@@ -310,19 +310,19 @@
    "parti": "Horizon",
    "intentions": 13.5,
    "n": 146,
-   "intention7": 13.7,
-   "delta7": -0.2,
+   "intention7": 13.5,
+   "delta7": 0.0,
    "intention28": 15.4,
    "delta28": -1.9,
    "serie": [
     17.2,
-    16.4,
+    16.0,
     15.8,
     15.6,
     15.4,
-    14.8,
+    14.6,
     14.1,
-    13.7,
+    13.5,
     13.5
    ]
   },
@@ -337,11 +337,11 @@
    "delta28": -0.6,
    "serie": [
     11.0,
-    12.3,
+    12.5,
     12.6,
     12.6,
     12.7,
-    12.5,
+    12.3,
     12.1,
     12.1,
     12.1
@@ -352,19 +352,19 @@
    "parti": "Nouvelle Énergie",
    "intentions": 10.5,
    "n": 64,
-   "intention7": 9.6,
-   "delta7": 0.9,
+   "intention7": 10.5,
+   "delta7": 0.0,
    "intention28": 7.3,
    "delta28": 3.2,
    "serie": [
     3.2,
-    5.6,
+    5.8,
     6.3,
     6.5,
     7.3,
-    8.3,
+    8.6,
     9.0,
-    9.6,
+    10.5,
     10.5
    ]
   },
@@ -373,19 +373,19 @@
    "parti": "Renaissance",
    "intentions": 7.7,
    "n": 119,
-   "intention7": 7.8,
-   "delta7": -0.1,
+   "intention7": 7.7,
+   "delta7": 0.0,
    "intention28": 9.3,
    "delta28": -1.6,
    "serie": [
     10.8,
-    10.1,
+    9.6,
     9.4,
     9.3,
     9.3,
-    8.7,
+    8.5,
     8.2,
-    7.8,
+    7.7,
     7.7
    ]
   },
@@ -400,7 +400,7 @@
    "delta28": 0.0,
    "serie": [
     7.4,
-    7.5,
+    7.8,
     7.6,
     7.6,
     7.6,
@@ -415,19 +415,19 @@
    "parti": "Les Républicains",
    "intentions": 6.8,
    "n": 196,
-   "intention7": 6.9,
-   "delta7": -0.1,
+   "intention7": 6.8,
+   "delta7": 0.0,
    "intention28": 7.7,
    "delta28": -0.9,
    "serie": [
     8.2,
-    8.1,
+    7.9,
     7.8,
     7.7,
     7.7,
-    7.3,
+    7.1,
     7.0,
-    6.9,
+    6.8,
     6.8
    ]
   },
@@ -463,11 +463,11 @@
    "delta28": -0.3,
    "serie": [
     4.1,
-    4.0,
-    4.0,
-    4.0,
-    4.0,
     3.9,
+    4.0,
+    4.0,
+    4.0,
+    3.8,
     3.8,
     3.7,
     3.7
@@ -478,8 +478,8 @@
    "parti": "",
    "intentions": 3.3,
    "n": 11,
-   "intention7": 3.5,
-   "delta7": -0.2,
+   "intention7": 3.3,
+   "delta7": 0.0,
    "intention28": null,
    "delta28": null,
    "serie": [
@@ -488,9 +488,9 @@
     null,
     null,
     null,
-    3.5,
+    3.7,
     3.9,
-    3.5,
+    3.3,
     3.3
    ]
   },
@@ -505,11 +505,11 @@
    "delta28": -0.3,
    "serie": [
     3.8,
-    3.6,
+    3.5,
     3.3,
     3.3,
     3.2,
-    3.1,
+    3.0,
     3.0,
     2.9,
     2.9

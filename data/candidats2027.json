@@ -1,5 +1,5 @@
 {
- "verifie_le": "2026-12-05",
+ "verifie_le": "2026-12-13",
  "scrutins": {
   "premier_tour": "2027-04-18",
   "second_tour": "2027-05-02",
@@ -349,13 +349,13 @@
    "nom": "Marine Tondelier",
    "parti": "Les Écologistes",
    "famille": "gauche",
-   "statut": "conditionnel",
+   "statut": "retire",
    "date_declaration": "2025-10-22",
    "precision": "jour",
-   "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi",
-   "source_label": "Public Sénat, 01/12/2026",
-   "commentaire": "secrétaire nationale des Écologistes, désignée par son parti le 8 décembre 2025 avec 86 % des voix ; elle annonce le 30 novembre 2026 un accord de coalition « gouvernementale, programmatique et législative » avec La France insoumise : les Écologistes ne présenteront pas de candidat et feront campagne pour Jean-Luc Mélenchon. Le 2 décembre sur franceinfo, elle déclare souscrire « à chaque mot » de l'accord sur l'Otan, l'Ukraine et l'Europe et vouloir « faire campagne pour que Jean-Luc Mélenchon gagne ». Son propre retrait n'est toutefois pas encore acquis : l'accord est soumis au vote des adhérents du 10 au 13 décembre ; s'il est approuvé, elle retirera sa candidature. Créditée de 1 à 3 % selon les instituts (relevé Public Sénat, 1er décembre 2026).",
-   "commentaire_en": "national secretary of Les Écologistes, designated by her party on 8 December 2025 with 86 % of the vote; on 30 November 2026 she announced a “governmental, programmatic and legislative” coalition agreement with La France insoumise: the Greens will field no candidate and will campaign for Jean-Luc Mélenchon. On 2 December on franceinfo she said she endorsed “every word” of the agreement on NATO, Ukraine and Europe and wanted to “campaign for Jean-Luc Mélenchon to win”. Her own withdrawal is not yet settled: the agreement is subject to a members' vote from 10 to 13 December; if approved, she will withdraw her candidacy. Polling between 1 and 3 % according to the institutes (Public Sénat tally, 1 December 2026)."
+   "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+   "source_label": "Public Sénat, 13/12/2026",
+   "commentaire": "secrétaire nationale des Écologistes ; elle annonce le 30 novembre 2026 un accord de coalition « gouvernementale, programmatique et législative » avec La France insoumise, qui prévoit qu'elle renonce à se présenter au profit de Jean-Luc Mélenchon ; l'accord est approuvé par 67 % des votants au vote électronique des adhérents, ouvert du 10 au 13 décembre 2026 (participation 75 %), et son retrait devient effectif le 13 décembre. Elle affirme que « ce n'est pas une fusion » et que les Écologistes « ne disparaissent pas de cette campagne présidentielle » ; 95 circonscriptions leur sont réservées aux législatives, un Premier ministre issu de LFI et des ministres écologistes entreraient au gouvernement en cas de victoire.",
+   "commentaire_en": "national secretary of Les Écologistes; on 30 November 2026 she announced a “governmental, programmatic and legislative” coalition agreement with La France insoumise under which she gives up her candidacy in favour of Jean-Luc Mélenchon; the agreement was approved by 67 % of voters in the members' electronic ballot, open from 10 to 13 December 2026 (turnout 75 %), and her withdrawal took effect on 13 December. She says “it is not a merger” and that the Greens “are not disappearing from this presidential campaign”; 95 constituencies are reserved for them at the legislative elections, with a prime minister from LFI and Green ministers joining the government if the coalition wins."
   },
   {
    "nom": "François Ruffin",

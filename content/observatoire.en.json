@@ -1,7 +1,13 @@
 {
   "_lisez_moi": "Textes rédigés de l'observatoire. Ce fichier est éditorial : il ne contient aucun chiffre calculé. Les chiffres viennent des scripts (generate.py, backtest2022.py, candidats.py) et de data/*.json. Toute modification ici doit être accompagnée d'une entrée de changelog datée.",
-  "maj": "2026-12-05",
+  "maj": "2026-12-18",
   "changelog": [
+    {
+      "date": "2026-12-18",
+      "nature": "chiffres",
+      "titre": "The reference bulletin moves to the 14 names of H170: Tondelier out, Attal, Villepin, Riner and Polony enter the average",
+      "texte": "The published reference still averaged a withdrawn candidate: Marine Tondelier stood down on 30 November 2026 in favour of Jean-Luc Mélenchon, and still weighed 2.3% of the bulletin. No poll had tested the H113 list after 11 December; the four IFOP tables of 14-16 December are either 14 names without Tondelier (H170) or reduced lists of 8-10 names. The entrants, all declared, weighed 5.2% of the bulletin (core sum 94.8%): above 5%, they belong to the averaged core. The scenario is therefore locked on the fourteen names of H170 — H113's eleven minus Tondelier, plus Gabriel Attal, Dominique de Villepin, Teddy Riner and Natacha Polony — with Tondelier alone as tolerance; Karim Bouamrane, who withdrew on 3 December, leaves the list. Measured result: 4 aggregated polls (Ipsos BVA 3/12, IFOP 9/12, ELABE 11/12, IFOP 16/12), 3 pollsters, fieldwork from 3 to 16 December, core sum 98.4%. The weekly series restarts on 3 December: the 28-day column stays empty until the scenario has a month of history. The shift in the levels (Édouard Philippe 9.4 → 6.9; David Lisnard 11.3 → 15.0; Bruno Retailleau 4.2 → 2.6) is not a questionnaire effect: on the same three polls of 3 to 11 December, H113 gives Philippe 7.1 and Lisnard 14.7. The gap comes from the inertia of the published aggregate, which still mixed 32 polls back to 10 September."
+    },
     {
       "date": "2026-12-05",
       "nature": "chiffres",

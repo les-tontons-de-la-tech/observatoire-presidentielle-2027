@@ -9,6 +9,14 @@ chiffre qu'on ne peut plus citer.
 
 ---
 
+## 18 décembre 2026
+
+**MÉTHODE — Le bulletin de référence passe aux 14 noms de H170 : Tondelier sort, Attal, Villepin, Riner et Polony entrent dans la moyenne.** La référence publiée moyennait une candidate retirée : Marine Tondelier a renoncé le 30 novembre 2026 au profit de Jean-Luc Mélenchon, et pesait encore 2,3 % du bulletin. Ses entrants, tous déclarés (Gabriel Attal, Dominique de Villepin, Teddy Riner, Natacha Polony), pesaient 5,2 % (somme du noyau 94,8 %) : au-delà de 5 %, ils relèvent du noyau moyenné. Plus aucune enquête ne testait la liste H113 après le 11 décembre : les quatre tables IFOP du 14-16 décembre sont à 14 noms sans Tondelier (H170) ou réduites à 8-10 noms. `SCENARIO_FORCE` porte désormais les quatorze noms de H170 — les onze de H113 moins Tondelier, plus Attal, Villepin, Riner et Polony — et `ENTRANTS_SCENARIO` est réduit à Marine Tondelier seule (ELABE et IFOP la testaient encore le 11/12, à 1,5 %) ; Karim Bouamrane en sort, retiré le 3 décembre. Mesure : **4 enquêtes agrégées** (Ipsos BVA 3/12, IFOP 9/12, ELABE 11/12, IFOP 16/12), **3 instituts**, terrain du **3 au 16 décembre**, somme du noyau **98,4 %**. Coût assumé : la série hebdomadaire repart au 3 décembre, la colonne 28 jours reste vide tant que le scénario n'a pas un mois d'historique, J-14 ne porte qu'une enquête. Déplacement des niveaux (Édouard Philippe 9,4 → 6,9 ; David Lisnard 11,3 → 15,0 ; Bruno Retailleau 4,2 → 2,6) : ce n'est pas un effet de questionnaire — sur les trois mêmes enquêtes du 3 au 11 décembre, H113 donne Philippe 7,1 et Lisnard 14,7 — mais l'inertie de l'agrégat publié, qui mêlait encore 32 enquêtes depuis le 10 septembre.
+
+**CONTRÔLES —** le verrou porte un tuple trié (`polls_exact` = 1, `polls_in_scenario` = 1), les textes de méthode FR/EN, le README et le journal disent la nouvelle liste ; les générateurs et les tests du dépôt sont relancés avant publication.
+
+---
+
 ## 7 décembre 2026
 
 **MESURE D'AUDIENCE — Les 334 pages de la veille législative étaient hors mesure, elles sont désormais suivies.** La page publique `/observatoire/lois/` est produite par `veille_votes.py`, qui n'appelait jamais `G.matomo()` : l'appel se trouvait dans `veille_lois.py`, l'ancien générateur, ce qui faisait croire à un défaut de rendu alors que le mauvais fichier était simplement inspecté. Un appel `{V.G.matomo()}` a été ajouté à l'en-tête commun de `veille_votes.py`, donc à l'arbre entier — 263 textes, 10 362 scrutins, 334 pages HTML, 33 Mo — et non à la seule page d'index. L'écart est total, pas partiel : aucune page de cet arbre ne portait de marqueur avant le correctif.

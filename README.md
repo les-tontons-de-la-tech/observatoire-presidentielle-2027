@@ -92,14 +92,30 @@ moyenne = Σ(w·x) / Σw
 IC 95 % = max( 1,96 × σ_pondéré / √n_eff , 1 point )        n_eff = (Σw)² / Σw²
 ```
 
-- **Bulletin de référence verrouillé (décision d'auteur du 05/12/2026).** La règle automatique — la
+- **Bulletin de référence verrouillé sur H170 (décision d'auteur du 18/12/2026).** La liste publiée
+  (H113, 11 noms) moyennait une candidate retirée — Marine Tondelier a renoncé le 30/11/2026 au profit
+  de Jean-Luc Mélenchon — qui pesait encore 2,3 % du bulletin. Ses entrants, tous déclarés (Attal,
+  Villepin, Riner, Polony), pesaient 5,2 % (somme du noyau 94,8 %) : au-delà de 5 %, ils relèvent du
+  noyau moyenné. Plus aucune enquête ne testait H113 après le 11/12 : les quatre tables IFOP du
+  14-16/12 sont à 14 noms sans Tondelier (`H170`) ou réduites à 8-10 noms. `SCENARIO_FORCE` porte
+  désormais les **14 noms de H170** — les onze de H113 moins Tondelier, plus Gabriel Attal, Dominique
+  de Villepin, Teddy Riner et Natacha Polony ; `ENTRANTS_SCENARIO` est réduit à **Marine Tondelier**
+  seule (ELABE et IFOP la testaient encore le 11/12, à 1,5 %) et Karim Bouamrane en sort (retiré le
+  03/12). Mesure : **4 enquêtes agrégées** (Ipsos BVA 3/12, IFOP 9/12, ELABE 11/12, IFOP 16/12),
+  **3 instituts**, terrain du **3 au 16/12**, noyau à **98,4 %**. La série hebdomadaire repart au
+  3/12 : Δ28 « — » pendant un mois, J-14 à une enquête. Déplacement des niveaux (Philippe 9,4 → 6,9 ;
+  Lisnard 11,3 → 15,0 ; Retailleau 4,2 → 2,6) : ce n'est **pas** un effet de questionnaire — sur les
+  trois mêmes enquêtes du 3 au 11/12, H113 donne Philippe 7,1 et Lisnard 14,7 — mais l'inertie de
+  l'agrégat publié, qui mêlait encore 32 enquêtes depuis le 10/09.
+- **Bulletin de référence verrouillé (décision d'auteur du 05/12/2026, remplacée le 18/12/2026 par
+  H170).** La règle automatique — la
   liste **testée le plus récemment** parmi celles qui comptent au moins 3 enquêtes sur 90 jours — a
   fait passer la page de H113 (11 noms, 22 enquêtes agrégées, 6 instituts) à H121 (9 noms, 3 enquêtes,
   2 instituts) le 02/12/2026. Le bulletin publié plaçait alors Édouard Philippe à 17,6 %, un niveau
   qui n'existe que dans les questionnaires **sans** David Lisnard : dès qu'il y figure, Philippe tombe
-  à 8-10 et Lisnard prend 15 à 16,5 (IFOP, 27-30/11). Le scénario est donc **fixé à la main** sur les
-  11 noms de H113 (`SCENARIO_FORCE`), passés à `aggregate()` via `scenario_sign` : une bascule de
-  bulletin est une décision d'auteur datée, pas un effet de fraîcheur. Mesure : **26 enquêtes
+  à 8-10 et Lisnard prend 15 à 16,5 (IFOP, 27-30/11). Le scénario avait donc été **fixé à la main**
+  sur les 11 noms de H113 (`SCENARIO_FORCE`), passés à `aggregate()` via `scenario_sign` : une bascule
+  de bulletin est une décision d'auteur datée, pas un effet de fraîcheur. Mesure : **26 enquêtes
   agrégées** (3 avant), **7 instituts** (2), dernière enquête au **30/11** (26/11), noyau à
   **95,7 %** ; la série hebdomadaire redevient calculable (elle affichait 0,0 sur sept jours et « — »
   sur 28). Contre le relevé du 01/12 : Philippe 11,6 → 10,6, Lisnard 8,8 → 9,6, Marine Le Pen

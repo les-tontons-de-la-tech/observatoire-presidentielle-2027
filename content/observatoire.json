@@ -1,7 +1,13 @@
 {
  "_lisez_moi": "Textes rédigés de l'observatoire. Ce fichier est éditorial : il ne contient aucun chiffre calculé. Les chiffres viennent des scripts (generate.py, backtest2022.py, candidats.py) et de data/*.json. Toute modification ici doit être accompagnée d'une entrée de changelog datée.",
- "maj": "2026-12-05",
+ "maj": "2026-12-18",
  "changelog": [
+  {
+   "date": "2026-12-18",
+   "nature": "chiffres",
+   "titre": "Le bulletin de référence passe aux 14 noms de H170 : Tondelier sort, Attal, Villepin, Riner et Polony entrent dans la moyenne",
+   "texte": "La référence publiée moyennait une candidate retirée : Marine Tondelier a renoncé le 30 novembre 2026 au profit de Jean-Luc Mélenchon, et pesait encore 2,3 % du bulletin. Plus aucune enquête ne testait la liste H113 après le 11 décembre ; les quatre tables IFOP du 14-16 décembre sont à 14 noms sans Tondelier (H170) ou réduites à 8-10 noms. Les entrants, tous déclarés, pesaient 5,2 % du bulletin (somme du noyau 94,8 %) : au-delà de 5 %, ils relèvent du noyau moyenné. Le scénario est donc verrouillé sur les quatorze noms de H170 — les onze de H113 moins Tondelier, plus Gabriel Attal, Dominique de Villepin, Teddy Riner et Natacha Polony — avec Tondelier seule en tolérance ; Karim Bouamrane, retiré le 3 décembre, en sort. Résultat mesuré : 4 enquêtes agrégées (Ipsos BVA 3/12, IFOP 9/12, ELABE 11/12, IFOP 16/12), 3 instituts, terrain du 3 au 16 décembre, somme du noyau 98,4 %. La série hebdomadaire repart au 3 décembre : la colonne 28 jours reste vide tant que le scénario n'a pas un mois d'historique. Le déplacement des niveaux (Édouard Philippe 9,4 → 6,9 ; David Lisnard 11,3 → 15,0 ; Bruno Retailleau 4,2 → 2,6) n'est pas un effet de questionnaire : sur les trois mêmes enquêtes du 3 au 11 décembre, H113 donne Philippe 7,1 et Lisnard 14,7. L'écart vient de l'inertie de l'agrégat publié, qui mêlait encore 32 enquêtes depuis le 10 septembre."
+  },
   {
    "date": "2026-12-05",
    "nature": "chiffres",

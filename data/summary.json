@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 18:00",
+ "generated": "2026-12-20 18:00",
  "total_polls_all": 497,
  "polls_in_window": 153,
  "scenario": "H170",
@@ -33,17 +33,6 @@
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1506,
-   "valeurs": {
-    "Marine Tondelier": [
-     1.5
-    ]
-   }
-  },
-  {
-   "institut": "IFOP",
-   "debut": "2026-12-07",
-   "fin": "2026-12-09",
-   "echantillon": 2020,
    "valeurs": {
     "Marine Tondelier": [
      1.5
@@ -393,49 +382,49 @@
  "imports_total": 0,
  "series": [
   {
-   "date": "2026-10-24",
+   "date": "2026-10-25",
    "weeks_ago": 8,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-10-31",
+   "date": "2026-11-01",
    "weeks_ago": 7,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-07",
+   "date": "2026-11-08",
    "weeks_ago": 6,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-14",
+   "date": "2026-11-15",
    "weeks_ago": 5,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-21",
+   "date": "2026-11-22",
    "weeks_ago": 4,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "weeks_ago": 3,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "weeks_ago": 2,
    "polls": 1,
    "rows": {}
   },
   {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "weeks_ago": 1,
    "polls": 3,
    "rows": {
@@ -456,7 +445,7 @@
    }
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "weeks_ago": 0,
    "polls": 4,
    "rows": {

@@ -1,5 +1,5 @@
 {
- "verifie_le": "2026-12-13",
+ "verifie_le": "2026-12-21",
  "scrutins": {
   "premier_tour": "2027-04-18",
   "second_tour": "2027-05-02",
@@ -52,10 +52,10 @@
    "statut": "declare",
    "date_declaration": "2026-05-22",
    "precision": "jour",
-   "source": "https://lcp.fr/actualites/presidentielle-2027-gabriel-attal-officialise-sa-candidature-436721",
-   "source_label": "LCP, 22/05/2026",
-   "commentaire": "officialisée autour de cinq priorités (école, salaires, frontières, IA) ; premier meeting la semaine suivante.",
-   "commentaire_en": "made official around five priorities (schools, wages, borders, AI); first rally the following week."
+   "source": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
+   "source_label": "LCP, 14/12/2026",
+   "commentaire": "candidature officialisée le 22 mai 2026 autour de cinq priorités (école, salaires, frontières, IA). Dans un entretien au Figaro du 14 décembre 2026, il juge que la primaire de la droite et du centre n'aura pas lieu — « Les egos ont tué la primaire » —, accuse Édouard Philippe de l'avoir « torpillée », maintient sa candidature pour « gagner cette élection » et considère caduc l'accord de ralliement conclu avec Édouard Philippe pour février vers le candidat le mieux placé.",
+   "commentaire_en": "candidacy made official on 22 May 2026 around five priorities (schools, wages, borders, AI). In an interview with Le Figaro published on 14 December 2026, he judges that the primary of the right and centre will not take place — “Egos killed the primary” —, accuses Édouard Philippe of having “torpedoed” it, maintains his candidacy in order to “win this election” and considers the rallying agreement with Édouard Philippe for February to the best-placed candidate void."
   },
   {
    "nom": "Bruno Retailleau",
@@ -114,8 +114,8 @@
    "precision": "jour",
    "source": "https://lcp.fr/actualites/ce-soir-je-suis-candidate-a-l-election-presidentielle-annonce-marine-le-pen-438886",
    "source_label": "LCP, 07/07/2026",
-   "commentaire": "lancée dès septembre 2023 sur TF1, confirmée après la décision de la cour d'appel de Paris.",
-   "commentaire_en": "launched in September 2023 on TF1, confirmed after the Paris appeal court's ruling."
+   "commentaire": "lancée dès septembre 2023 sur TF1, confirmée après la décision de la cour d'appel de Paris. Le 16 décembre 2026, la Cour de cassation a rejeté les questions prioritaires de constitutionnalité qu'elle avait soulevées dans l'affaire des assistants parlementaires d'eurodéputés du RN ; son pourvoi contre l'arrêt de la cour d'appel sera examiné le 4 mars 2027, pour une décision attendue début avril, avant le dépôt des candidatures (LCP, 16/12/2026).",
+   "commentaire_en": "launched in September 2023 on TF1, confirmed after the Paris appeal court's ruling. On 16 December 2026, the Court of Cassation rejected the priority preliminary rulings on constitutionality she had raised in the case of the RN's European parliamentary assistants; her appeal against the appeal court's ruling will be heard on 4 March 2027, with a decision expected about a month later, a few days before candidacies are filed (LCP, 16/12/2026)."
   },
   {
    "nom": "Jean-Luc Mélenchon",
@@ -361,13 +361,13 @@
    "nom": "François Ruffin",
    "parti": "Debout",
    "famille": "gauche",
-   "statut": "conditionnel",
+   "statut": "retire",
    "date_declaration": "",
    "precision": "",
-   "source": "https://lcp.fr/actualites/presidentielle-2027-s-il-n-y-a-pas-de-primaire-moi-j-y-vais-annonce-francois-ruffin",
-   "source_label": "LCP, 2026",
-   "commentaire": "« s'il n'y a pas de primaire, moi j'y vais » : candidat si la primaire n'a pas lieu.",
-   "commentaire_en": "“if there is no primary, I'm in”: a candidate if the primary does not happen."
+   "source": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-francois-ruffin-retire-sa-candidature-et-souhaite-bonne-campagne-aux-candidats-de-gauche-encore-en-lice-2477334.html",
+   "source_label": "TF1 Info, 21/11/2026",
+   "commentaire": "« S'il n'y a pas de primaire, moi j'y vais » : il conditionnait sa candidature à l'absence de primaire de la gauche non mélenchoniste (France Inter, 12 mai 2026). Le 21 novembre 2026, il annonce par communiqué le retrait de sa candidature, prenant « acte de l'impasse » de sa campagne faute d'avoir imposé une « grande primaire » de toute la gauche ; il n'apporte son soutien à aucun candidat et souhaite « bon courage et bonne campagne » aux « candidats de gauche encore en lice ». Il indique que « le combat continue » avec son mouvement Debout !.",
+   "commentaire_en": "“If there is no primary, I'm in”: he made his candidacy conditional on the absence of a primary for the non-Mélenchon left (France Inter, 12 May 2026). On 21 November 2026 he announced in a statement the withdrawal of his candidacy, acknowledging “the dead end” of his campaign after failing to impose a “great primary” of the whole left; he endorses no candidate and wishes “good courage and a good campaign” to the “left-wing candidates still in the race”. He says “the fight goes on” with his movement Debout!."
   },
   {
    "nom": "Clémentine Autain",
@@ -412,22 +412,22 @@
    "statut": "suspens",
    "date_declaration": "",
    "precision": "",
-   "source": "https://lcp.fr/actualites/presidentielle-francois-hollande-propose-la-retraite-a-63-ans-et-dira-en-decembre-s-il",
-   "source_label": "LCP, 2026",
-   "commentaire": "dira « en décembre » ; refuse de passer par une primaire.",
-   "commentaire_en": "will speak “in December”; refuses to go through a primary."
+   "source": "https://lcp.fr/actualites/il-faut-qu-il-y-ait-un-rassemblement-large-francois-hollande-fixe-ses-conditions-pour",
+   "source_label": "LCP, 17/12/2026",
+   "commentaire": "il a déclaré le 16 décembre 2026 sur BFMTV qu'il n'était « pas candidat à l'élection présidentielle » aujourd'hui et qu'il se prononcerait sur sa propre candidature « à la fin du mois de janvier ». Il pose ses conditions pour soutenir Raphaël Glucksmann : un « rassemblement large » dans « l'espace central » — « entre Jean-Luc Mélenchon et David Lisnard, et peut-être Édouard Philippe » — et une dynamique qui le place au second tour, « plus de 20 % » selon lui. Refuse de passer par une primaire.",
+   "commentaire_en": "on 16 December 2026 he said on BFMTV that he was not “a candidate in the presidential election” at present and would decide on his own candidacy “at the end of January”. He set out his conditions for supporting Raphaël Glucksmann: a “broad rally” in the “central space” — “between Jean-Luc Mélenchon and David Lisnard, and perhaps Édouard Philippe” — and a momentum putting him in the second round, “more than 20 %” in his view. He refuses to go through a primary."
   },
   {
    "nom": "Bernard Cazeneuve",
    "parti": "La Convention",
    "famille": "gauche",
-   "statut": "suspens",
-   "date_declaration": "",
-   "precision": "",
-   "source": "https://www.leparisien.fr/elections/presidentielle/cest-par-un-contrat-qui-me-lie-aux-francais-que-je-presente-ma-candidature-bernard-cazeneuve-devoile-sa-lettre-pour-2027-16-07-2026-IZIQSDYXKBBT5MZBHIDBXGXFYE.php",
-   "source_label": "Le Parisien, 16/07/2026",
-   "commentaire": "a présenté son projet présidentiel, sans passer par la primaire.",
-   "commentaire_en": "presented his presidential project, without going through the primary."
+   "statut": "soutien",
+   "date_declaration": "2026-12-18",
+   "precision": "jour",
+   "source": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+   "source_label": "LCP, 18/12/2026",
+   "commentaire": "ancien Premier ministre de François Hollande et ancien ministre de l'Intérieur, fondateur de La Convention ; il avait présenté en juillet 2026 son projet présidentiel sans passer par la primaire. Le 18 décembre 2026, lors d'une conférence de presse commune à Paris avec Raphaël Glucksmann, il a annoncé son soutien à la candidature de ce dernier : « Il n'y aura pas de possibilité de vaincre les dégagismes s'il n'y a pas de large rassemblement. J'appelle donc à ce rassemblement ». Il rappelle avoir quitté le Parti socialiste en 2022 après l'accord de celui-ci avec La France insoumise et dit vouloir apporter son « aide » au candidat, selon des modalités que celui-ci fixera.",
+   "commentaire_en": "former prime minister under François Hollande and former interior minister, founder of La Convention; he had presented his presidential project in July 2026 without going through the primary. On 18 December 2026, at a joint press conference in Paris with Raphaël Glucksmann, he announced his support for the latter's candidacy: “There will be no possibility of defeating the anti-system extremes without a broad rally. I therefore call for such a rally”. He recalls leaving the Socialist Party in 2022 after its agreement with La France insoumise, and says he wants to bring his “help” to the candidate, in ways the latter will decide."
   },
   {
    "nom": "Bruno Le Maire",

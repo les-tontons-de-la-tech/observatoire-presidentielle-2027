@@ -524,6 +524,66 @@
    "source_label": "TF1 Info, 09/11/2026",
    "commentaire": "Annonce dans une vidéo publiée sur X le 9 novembre 2026 : « je suis candidat à l'élection présidentielle de 2027 ». Judoka, 37 ans, cinq titres olympiques. Se présente hors parti, avec un mouvement baptisé « La France qu'on veut » ; programme annoncé pour « les prochaines semaines », aucune structure de financement connue. Positionnement : refuse le choix entre « les deux extrêmes ». Aucun sondage publié depuis l'annonce ne le teste dans un champ de premier tour complet ; les mesures antérieures allaient de 3 % d'intentions de vote (Vérian pour L'Hémicycle, décembre 2025) à 10 % de potentiel électoral (Toluna Harris Interactive, 2026).",
    "commentaire_en": "Announcement in a video published on X on 9 November 2026: “I am a candidate in the 2027 presidential election”. Judoka, 37, five Olympic titles. Running outside any party, with a movement named “La France qu'on veut”; a programme announced for “the coming weeks”, no known financing structure. Positioning: refuses the choice between “the two extremes”. No poll published since the announcement tests him in a full first-round field; earlier measures ranged from 3 % of voting intentions (Vérian for L'Hémicycle, December 2025) to 10 % of electoral potential (Toluna Harris Interactive, 2026)."
+  },
+  {
+   "nom": "Jordan Bardella",
+   "parti": "Rassemblement national",
+   "famille": "extreme-droite",
+   "statut": "retire",
+   "date_declaration": "",
+   "precision": "",
+   "source": "https://www.france24.com/fr/france/20260708-jordan-bardella-se-r%C3%A9jouit-marine-le-pen-pr%C3%A9sidentielle-2027-extreme-droite-rassemblement-national-campagne",
+   "source_label": "France 24, 08/07/2026",
+   "commentaire": "président du Rassemblement national ; candidat putatif tant que l'inéligibilité de Marine Le Pen n'était pas tranchée, il ne se présente pas après l'arrêt de la cour d'appel de Paris du 7 juillet 2026 et l'annonce de la candidature de Marine Le Pen le soir même sur TF1. Le 8 juillet 2026, à La Flèche, il déclare : « Je me réjouis que Marine puisse porter nos couleurs » et prend la place de premier soutien de sa campagne (France 24, 08/07/2026).",
+   "commentaire_en": "president of the Rassemblement national; a putative candidate as long as Marine Le Pen's ineligibility remained unresolved, he does not run after the Paris appeal court's ruling of 7 July 2026 and Marine Le Pen's announcement of her candidacy that evening on TF1. On 8 July 2026, in La Flèche, he declared: “I am glad that Marine can carry our colours” and became the first supporter of her campaign (France 24, 08/07/2026)."
+  },
+  {
+   "nom": "François Bayrou",
+   "parti": "Mouvement démocrate",
+   "famille": "centre",
+   "statut": "retire",
+   "date_declaration": "",
+   "precision": "",
+   "source": "https://www.bfmtv.com/politique/francois-bayrou-assure-qu-il-n-est-pas-candidat-a-la-presidentielle-de-2027-mais-veut-apporter-son-aide-son-jugement-et-son-soutien_AN-202603060357.html",
+   "source_label": "BFM TV, 06/03/2026",
+   "commentaire": "ancien Premier ministre (décembre 2024 - septembre 2025), président du MoDem ; le 6 mars 2026, dans un entretien à RTL, il déclare : « Je ne suis pas candidat à l'élection présidentielle, mais j'ai tout à fait l'intention d'apporter mon aide, mon jugement et mon soutien à la réponse que la France doit trouver aux questions qui sont devant elle » (BFM TV, 06/03/2026). Il confirme sa non-candidature le 10 juin 2026 dans Paris Match : « Je ne suis pas candidat. Pour plusieurs raisons. La première, c'est qu'ils le sont tous ».",
+   "commentaire_en": "former prime minister (December 2024 - September 2025), president of the MoDem; on 6 March 2026, in an interview with RTL, he declared: “I am not a candidate in the presidential election, but I fully intend to bring my help, my judgment and my support to the answer that France must find to the questions before it” (BFM TV, 06/03/2026). He confirmed his non-candidacy on 10 June 2026 in Paris Match: “I am not a candidate. For several reasons. The first is that they all are.”"
+  },
+  {
+   "nom": "Laurent Wauquiez",
+   "parti": "Les Républicains",
+   "famille": "droite",
+   "statut": "retire",
+   "date_declaration": "",
+   "precision": "",
+   "source": "https://www.huffingtonpost.fr/politique/article/presidentielle-2027-tout-proche-de-lacher-bruno-retailleau-laurent-wauquiez-fait-un-pas-vers-edouard-philippe_281723.html",
+   "source_label": "Le HuffPost, 01/07/2026",
+   "commentaire": "député de Haute-Loire, président du groupe Droite républicaine à l'Assemblée nationale ; le 1er juillet 2026, dans un entretien au Figaro, il indique qu'il ne sera pas candidat à l'élection présidentielle, appelle Bruno Retailleau à « savoir se retirer » et estime qu'Édouard Philippe « peut incarner l'ordre et le sérieux permettant de redresser la France », lui apportant de fait son soutien (Le HuffPost et Le Progrès, 01/07/2026).",
+   "commentaire_en": "deputy for Haute-Loire, president of the Droite républicaine group in the National Assembly; on 1 July 2026, in an interview with Le Figaro, he said he would not be a candidate in the presidential election, called on Bruno Retailleau to “know how to withdraw” and said Édouard Philippe “can embody the order and seriousness needed to put France back on its feet”, effectively backing him (Le HuffPost and Le Progrès, 01/07/2026)."
+  },
+  {
+   "nom": "Sandrine Rousseau",
+   "parti": "Les Écologistes",
+   "famille": "gauche",
+   "statut": "retire",
+   "date_declaration": "",
+   "precision": "",
+   "source": "https://www.huffingtonpost.fr/politique/article/sandrine-rousseau-appelle-les-ecologistes-a-stopper-le-delire-de-la-candidature-de-marine-tondelier_280436.html",
+   "source_label": "Le HuffPost, 30/06/2026",
+   "commentaire": "députée de Paris, elle n'est pas candidate ; le 30 juin 2026, sur Sud Radio, elle appelle les militants écologistes à ne pas voter pour la candidature de Marine Tondelier — « Il y a trop de candidatures à gauche » — et à négocier avec La France insoumise, estimant que « Jean-Luc Mélenchon est le mieux placé à gauche » ; elle n'apporte pas de soutien personnel à LFI à ce stade (Le HuffPost, 30/06/2026 ; Valeurs actuelles, 01/07/2026).",
+   "commentaire_en": "deputy for Paris, she is not a candidate; on 30 June 2026, on Sud Radio, she called on Green party members not to vote for Marine Tondelier's candidacy — “There are too many candidacies on the left” — and to negotiate with La France insoumise, judging that “Jean-Luc Mélenchon is best placed on the left”; she did not personally back LFI at that stage (Le HuffPost, 30/06/2026; Valeurs actuelles, 01/07/2026)."
+  },
+  {
+   "nom": "Philippe Poutou",
+   "parti": "Nouveau Parti anticapitaliste",
+   "famille": "extreme-gauche",
+   "statut": "retire",
+   "date_declaration": "",
+   "precision": "",
+   "source": "https://www.lavoixdunord.fr/1574346/article/2025-04-10/philippe-poutou-arrete-la-politique-et-va-bientot-ouvrir-une-librairie",
+   "source_label": "La Voix du Nord, 10/04/2025",
+   "commentaire": "figure du Nouveau Parti anticapitaliste, candidat du NPA en 2012, 2017 et 2022 ; il annonce le 10 avril 2025 qu'il ne sera pas candidat à l'élection présidentielle de 2027 et qu'il ne sera bientôt plus porte-parole du NPA, ouvrant une librairie à Bordeaux (La Voix du Nord, 10/04/2025). Le NPA confirme le 28 juin 2026 qu'il ne présentera pas de candidat et se range derrière Jean-Luc Mélenchon (LCP, 29/06/2026).",
+   "commentaire_en": "leading figure of the Nouveau Parti anticapitaliste, the NPA's candidate in 2012, 2017 and 2022; on 10 April 2025 he announced that he would not be a candidate in the 2027 presidential election and would soon no longer be the NPA's spokesperson, as he opened a bookshop in Bordeaux (La Voix du Nord, 10/04/2025). On 28 June 2026 the NPA confirmed it would not put up a candidate and would back Jean-Luc Mélenchon (LCP, 29/06/2026)."
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21 18:00",
- "total_polls_all": 497,
- "polls_in_window": 147,
+ "generated": "2026-12-22 18:00",
+ "total_polls_all": 510,
+ "polls_in_window": 156,
  "scenario": "H170",
  "scenario_sign": [
   "Bruno Retailleau",
@@ -27,19 +27,7 @@
  "entrants_inclus": [
   "Marine Tondelier"
  ],
- "entrants_detail": [
-  {
-   "institut": "ELABE",
-   "debut": "2026-12-10",
-   "fin": "2026-12-11",
-   "echantillon": 1506,
-   "valeurs": {
-    "Marine Tondelier": [
-     1.5
-    ]
-   }
-  }
- ],
+ "entrants_detail": [],
  "noyau_total": 98.4,
  "imports": 0,
  "window": 90,
@@ -361,70 +349,70 @@
  "all_lists": {
   "Nathalie Arthaud": 0.7,
   "Jean-Luc Mélenchon": 18.1,
-  "Fabien Roussel": 2.2,
-  "Raphaël Glucksmann": 12.4,
-  "Marine Tondelier": 2.8,
-  "Gabriel Attal": 6.8,
-  "Édouard Philippe": 12.1,
-  "Bruno Retailleau": 6.3,
-  "Nicolas Dupont-Aignan": 2.1,
+  "Fabien Roussel": 2.1,
+  "Marine Tondelier": 2.7,
+  "Raphaël Glucksmann": 12.1,
+  "Gabriel Attal": 6.6,
+  "Édouard Philippe": 11.6,
+  "Bruno Retailleau": 5.9,
+  "Nicolas Dupont-Aignan": 1.9,
+  "Marine Le Pen": 33.3,
   "Éric Zemmour": 3.6,
-  "Marine Le Pen": 33.5,
   "François Hollande": 7.7,
-  "David Lisnard": 13.7,
-  "Dominique de Villepin": 2.5,
+  "David Lisnard": 14.3,
+  "Dominique de Villepin": 2.4,
   "François Ruffin": 2.4,
   "Olivier Faure": 4.6,
   "Karim Bouamrane": 0.5,
   "Natacha Polony": 1.2,
-  "Teddy Riner": 2.3
+  "Teddy Riner": 1.9
  },
  "imports_total": 0,
  "series": [
   {
-   "date": "2026-10-26",
+   "date": "2026-10-27",
    "weeks_ago": 8,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-02",
+   "date": "2026-11-03",
    "weeks_ago": 7,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-09",
+   "date": "2026-11-10",
    "weeks_ago": 6,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-16",
+   "date": "2026-11-17",
    "weeks_ago": 5,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-23",
+   "date": "2026-11-24",
    "weeks_ago": 4,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "weeks_ago": 3,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "weeks_ago": 2,
    "polls": 1,
    "rows": {}
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "weeks_ago": 1,
    "polls": 3,
    "rows": {
@@ -445,7 +433,7 @@
    }
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "weeks_ago": 0,
    "polls": 4,
    "rows": {

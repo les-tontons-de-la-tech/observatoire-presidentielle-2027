@@ -1,7 +1,13 @@
 {
  "_lisez_moi": "Textes rédigés de l'observatoire. Ce fichier est éditorial : il ne contient aucun chiffre calculé. Les chiffres viennent des scripts (generate.py, backtest2022.py, candidats.py) et de data/*.json. Toute modification ici doit être accompagnée d'une entrée de changelog datée.",
- "maj": "2026-12-18",
+ "maj": "2026-12-23",
  "changelog": [
+  {
+   "date": "2026-12-23",
+   "nature": "chiffres",
+   "titre": "Le bulletin de référence passe aux 13 noms de H150 : Tondelier sort de la tolérance, Polony n'est plus moyennée",
+   "texte": "Marine Tondelier, retirée le 30 novembre 2026, ne se présente plus : elle sort de la liste de tolérance. Le verrou précédent ne tenait que par elle — trois de ses quatre enquêtes (Ipsos BVA 3/12, IFOP 9/12, ELABE 11/12) étaient des tables à quinze noms qui la contenaient, et sans elle H170 retombait à une seule enquête. Harris Interactive teste depuis le 3 décembre une liste de treize noms sans Natacha Polony : le scénario est verrouillé sur ces treize noms (H150, les quatorze de H170 moins Polony), Polony restant seule en tolérance — sans elle la liste exacte ne compte que deux enquêtes Harris, sous le seuil de trois ; tolérée, elle n'est pas moyennée (1 % chez IFOP le 16 décembre). Résultat mesuré : 3 enquêtes agrégées (Harris 3/12, IFOP 16/12, Harris 17/12), 2 instituts, terrain du 3 au 17 décembre, somme du noyau 99,6 %. Coût assumé : deux enquêtes Harris sur trois, amplitude de 2 points sur Mélenchon et Zemmour, série hebdomadaire réduite à un point — les colonnes 7 et 28 jours restent vides faute de trois enquêtes par échéance. Déplacement des niveaux (David Lisnard 15,0 → 16,7 ; Gabriel Attal 3,0 → 4,2 ; Édouard Philippe 6,9 → 6,0 ; Marine Le Pen 30,3 → 31,2) : c'est la perte des tables ELABE et Ipsos, pas un mouvement d'opinion. La famille à dix noms (5 enquêtes, 3 instituts, 98,2 %) est écartée : questionnaires réduits, sans Attal ni Retailleau (Le Pen 32,6, Lisnard 18,1, Philippe 8,2) — dilution, pas mouvement."
+  },
   {
    "date": "2026-12-18",
    "nature": "chiffres",

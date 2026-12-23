@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23 18:00",
+ "generated": "2026-12-23 18:44",
  "total_polls_all": 510,
  "polls_in_window": 156,
- "scenario": "H170",
+ "scenario": "H150",
  "scenario_sign": [
   "Bruno Retailleau",
   "David Lisnard",
@@ -11,7 +11,6 @@
   "Gabriel Attal",
   "Jean-Luc Mélenchon",
   "Marine Le Pen",
-  "Natacha Polony",
   "Nathalie Arthaud",
   "Nicolas Dupont-Aignan",
   "Raphaël Glucksmann",
@@ -19,16 +18,28 @@
   "Édouard Philippe",
   "Éric Zemmour"
  ],
- "scenario_size": 14,
- "polls_in_scenario": 1,
- "polls_aggregated": 4,
+ "scenario_size": 13,
+ "polls_in_scenario": 2,
+ "polls_aggregated": 3,
  "core_mode": true,
- "polls_exact": 1,
+ "polls_exact": 2,
  "entrants_inclus": [
-  "Marine Tondelier"
+  "Natacha Polony"
  ],
- "entrants_detail": [],
- "noyau_total": 98.4,
+ "entrants_detail": [
+  {
+   "institut": "IFOP",
+   "debut": "2026-12-14",
+   "fin": "2026-12-16",
+   "echantillon": 1703,
+   "valeurs": {
+    "Natacha Polony": [
+     1
+    ]
+   }
+  }
+ ],
+ "noyau_total": 99.6,
  "imports": 0,
  "window": 90,
  "agg_window": 180,
@@ -39,13 +50,23 @@
  "scenario_window": 90,
  "house_correction": true,
  "first": "2026-12-03",
- "last": "2026-12-16",
+ "last": "2026-12-17",
  "instituts": [
-  "ELABE",
-  "IFOP",
-  "Ipsos BVA"
+  "Harris Interactive",
+  "IFOP"
  ],
  "polls_detail": [
+  {
+   "institut": "Harris Interactive",
+   "commanditaire": "M6, RTL, L'Express",
+   "debut": "2026-12-15",
+   "fin": "2026-12-17",
+   "echantillon": 2388,
+   "population": "représentatif de la population française âgée de 18 ans et plus",
+   "marge": 2.47,
+   "fichier": "10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+   "importe": false
+  },
   {
    "institut": "IFOP",
    "commanditaire": "LCI, Le Figaro, Sud Radio",
@@ -58,291 +79,238 @@
    "importe": false
   },
   {
-   "institut": "ELABE",
-   "commanditaire": "BFMTV, La Tribune Dimanche",
-   "debut": "2026-12-10",
-   "fin": "2026-12-11",
-   "echantillon": 1506,
-   "population": "représentatif des résidents de France hexagonale âgés de 18 ans et plus",
-   "marge": 2.38,
-   "fichier": "10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
-   "importe": false
-  },
-  {
-   "institut": "IFOP",
-   "commanditaire": "LCI, Sud Radio",
-   "debut": "2026-12-07",
-   "fin": "2026-12-09",
-   "echantillon": 2020,
-   "population": "représentatif de la population française âgée de 18 ans et plus",
-   "marge": 2.62,
-   "fichier": "10423-pres-iv-ifop-lci-10-decembre.pdf",
-   "importe": false
-  },
-  {
-   "institut": "Ipsos BVA",
-   "commanditaire": "CEVIPOF, Le Monde, Fondation Jean Jaurès, Institut Montaigne",
-   "debut": "2026-11-26",
+   "institut": "Harris Interactive",
+   "commanditaire": "M6, RTL, L'Express",
+   "debut": "2026-12-02",
    "fin": "2026-12-03",
-   "echantillon": 12490,
+   "echantillon": 2435,
    "population": "représentatif de la population française âgée de 18 ans et plus",
-   "marge": 0.92,
-   "fichier": "10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
+   "marge": 2.41,
+   "fichier": "10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
    "importe": false
   }
  ],
- "total_intentions": 98.4,
+ "total_intentions": 99.6,
  "rows": [
   {
    "candidat": "Marine Le Pen",
    "parti": "Rassemblement National",
-   "intentions": 30.3,
-   "bas": 29.3,
-   "haut": 31.3,
-   "mini": 29.8,
-   "maxi": 31.1,
-   "amplitude": 1.2,
-   "n": 4,
-   "neff": 3.5,
-   "dernier": "2026-12-16",
+   "intentions": 31.2,
+   "bas": 30.2,
+   "haut": 32.2,
+   "mini": 31.1,
+   "maxi": 31.4,
+   "amplitude": 0.3,
+   "n": 3,
+   "neff": 2.9,
+   "dernier": "2026-12-17",
    "instituts": [
-    "ELABE",
-    "IFOP",
-    "Ipsos BVA"
+    "Harris Interactive",
+    "IFOP"
    ]
   },
   {
    "candidat": "Jean-Luc Mélenchon",
    "parti": "La France Insoumise",
-   "intentions": 17.8,
-   "bas": 16.8,
-   "haut": 18.8,
-   "mini": 17.3,
-   "maxi": 18.6,
-   "amplitude": 1.4,
-   "n": 4,
-   "neff": 3.5,
-   "dernier": "2026-12-16",
+   "intentions": 18.5,
+   "bas": 17.5,
+   "haut": 19.5,
+   "mini": 17.2,
+   "maxi": 19.2,
+   "amplitude": 2.0,
+   "n": 3,
+   "neff": 2.9,
+   "dernier": "2026-12-17",
    "instituts": [
-    "ELABE",
-    "IFOP",
-    "Ipsos BVA"
+    "Harris Interactive",
+    "IFOP"
    ]
   },
   {
    "candidat": "David Lisnard",
    "parti": "Nouvelle Énergie",
-   "intentions": 15.0,
-   "bas": 14.0,
-   "haut": 16.0,
-   "mini": 14.1,
-   "maxi": 16.1,
-   "amplitude": 2.0,
-   "n": 4,
-   "neff": 3.5,
-   "dernier": "2026-12-16",
+   "intentions": 16.7,
+   "bas": 15.7,
+   "haut": 17.7,
+   "mini": 16.1,
+   "maxi": 17.1,
+   "amplitude": 1.0,
+   "n": 3,
+   "neff": 2.9,
+   "dernier": "2026-12-17",
    "instituts": [
-    "ELABE",
-    "IFOP",
-    "Ipsos BVA"
+    "Harris Interactive",
+    "IFOP"
    ]
   },
   {
    "candidat": "Raphaël Glucksmann",
    "parti": "Place Publique",
-   "intentions": 11.0,
-   "bas": 10.0,
-   "haut": 12.0,
-   "mini": 10.1,
-   "maxi": 11.6,
-   "amplitude": 1.5,
-   "n": 4,
-   "neff": 3.5,
-   "dernier": "2026-12-16",
+   "intentions": 10.6,
+   "bas": 9.6,
+   "haut": 11.6,
+   "mini": 10.3,
+   "maxi": 11.2,
+   "amplitude": 0.9,
+   "n": 3,
+   "neff": 2.9,
+   "dernier": "2026-12-17",
    "instituts": [
-    "ELABE",
-    "IFOP",
-    "Ipsos BVA"
+    "Harris Interactive",
+    "IFOP"
    ]
   },
   {
    "candidat": "Édouard Philippe",
    "parti": "Horizon",
-   "intentions": 6.9,
-   "bas": 5.9,
-   "haut": 7.9,
-   "mini": 6.2,
-   "maxi": 7.3,
-   "amplitude": 1.1,
-   "n": 4,
-   "neff": 3.5,
-   "dernier": "2026-12-16",
+   "intentions": 6.0,
+   "bas": 5.0,
+   "haut": 7.0,
+   "mini": 6.0,
+   "maxi": 6.0,
+   "amplitude": 0.0,
+   "n": 3,
+   "neff": 2.9,
+   "dernier": "2026-12-17",
    "instituts": [
-    "ELABE",
-    "IFOP",
-    "Ipsos BVA"
+    "Harris Interactive",
+    "IFOP"
    ]
   },
   {
    "candidat": "Gabriel Attal",
    "parti": "Renaissance",
-   "intentions": 3.0,
-   "bas": 2.0,
-   "haut": 4.0,
-   "mini": 3.0,
-   "maxi": 3.0,
-   "amplitude": 0.0,
-   "n": 4,
-   "neff": 3.5,
-   "dernier": "2026-12-16",
+   "intentions": 4.2,
+   "bas": 3.2,
+   "haut": 5.2,
+   "mini": 3.4,
+   "maxi": 4.6,
+   "amplitude": 1.2,
+   "n": 3,
+   "neff": 2.9,
+   "dernier": "2026-12-17",
    "instituts": [
-    "ELABE",
-    "IFOP",
-    "Ipsos BVA"
+    "Harris Interactive",
+    "IFOP"
    ]
   },
   {
    "candidat": "Éric Zemmour",
    "parti": "Reconquête",
-   "intentions": 2.9,
-   "bas": 1.9,
-   "haut": 3.9,
-   "mini": 2.6,
-   "maxi": 3.1,
-   "amplitude": 0.5,
-   "n": 4,
-   "neff": 3.5,
-   "dernier": "2026-12-16",
+   "intentions": 3.3,
+   "bas": 2.3,
+   "haut": 4.3,
+   "mini": 2.7,
+   "maxi": 4.7,
+   "amplitude": 2.0,
+   "n": 3,
+   "neff": 2.9,
+   "dernier": "2026-12-17",
    "instituts": [
-    "ELABE",
-    "IFOP",
-    "Ipsos BVA"
+    "Harris Interactive",
+    "IFOP"
    ]
   },
   {
    "candidat": "Bruno Retailleau",
    "parti": "Les Républicains",
-   "intentions": 2.6,
-   "bas": 1.6,
-   "haut": 3.6,
-   "mini": 2.1,
-   "maxi": 2.8,
-   "amplitude": 0.7,
-   "n": 4,
-   "neff": 3.5,
-   "dernier": "2026-12-16",
+   "intentions": 3.1,
+   "bas": 2.1,
+   "haut": 4.1,
+   "mini": 2.7,
+   "maxi": 3.8,
+   "amplitude": 1.1,
+   "n": 3,
+   "neff": 2.9,
+   "dernier": "2026-12-17",
    "instituts": [
-    "ELABE",
-    "IFOP",
-    "Ipsos BVA"
+    "Harris Interactive",
+    "IFOP"
    ]
   },
   {
    "candidat": "Dominique de Villepin",
    "parti": "La France humaniste",
-   "intentions": 2.0,
-   "bas": 1.0,
-   "haut": 3.0,
-   "mini": 1.7,
-   "maxi": 2.3,
-   "amplitude": 0.6,
-   "n": 4,
-   "neff": 3.5,
-   "dernier": "2026-12-16",
+   "intentions": 1.8,
+   "bas": 0.8,
+   "haut": 2.8,
+   "mini": 1.6,
+   "maxi": 1.9,
+   "amplitude": 0.3,
+   "n": 3,
+   "neff": 2.9,
+   "dernier": "2026-12-17",
    "instituts": [
-    "ELABE",
-    "IFOP",
-    "Ipsos BVA"
+    "Harris Interactive",
+    "IFOP"
    ]
   },
   {
    "candidat": "Fabien Roussel",
    "parti": "Parti Communiste Français",
-   "intentions": 1.9,
-   "bas": 0.9,
-   "haut": 2.9,
-   "mini": 1.6,
-   "maxi": 2.0,
-   "amplitude": 0.3,
-   "n": 4,
-   "neff": 3.5,
-   "dernier": "2026-12-16",
+   "intentions": 1.4,
+   "bas": 0.4,
+   "haut": 2.4,
+   "mini": 1.2,
+   "maxi": 1.8,
+   "amplitude": 0.6,
+   "n": 3,
+   "neff": 2.9,
+   "dernier": "2026-12-17",
    "instituts": [
-    "ELABE",
-    "IFOP",
-    "Ipsos BVA"
+    "Harris Interactive",
+    "IFOP"
    ]
   },
   {
    "candidat": "Nicolas Dupont-Aignan",
    "parti": "Debout la France",
-   "intentions": 1.9,
-   "bas": 0.9,
-   "haut": 2.9,
-   "mini": 1.4,
-   "maxi": 2.7,
-   "amplitude": 1.3,
-   "n": 4,
-   "neff": 3.5,
-   "dernier": "2026-12-16",
+   "intentions": 1.0,
+   "bas": 0.0,
+   "haut": 2.0,
+   "mini": 1.0,
+   "maxi": 1.0,
+   "amplitude": 0.0,
+   "n": 3,
+   "neff": 2.9,
+   "dernier": "2026-12-17",
    "instituts": [
-    "ELABE",
-    "IFOP",
-    "Ipsos BVA"
+    "Harris Interactive",
+    "IFOP"
    ]
   },
   {
    "candidat": "Teddy Riner",
    "parti": "",
-   "intentions": 1.4,
-   "bas": 0.4,
-   "haut": 2.4,
-   "mini": 1.1,
-   "maxi": 1.6,
-   "amplitude": 0.5,
-   "n": 4,
-   "neff": 3.5,
-   "dernier": "2026-12-16",
-   "instituts": [
-    "ELABE",
-    "IFOP",
-    "Ipsos BVA"
-   ]
-  },
-  {
-   "candidat": "Natacha Polony",
-   "parti": "",
-   "intentions": 1.1,
-   "bas": 0.1,
-   "haut": 2.1,
+   "intentions": 1.0,
+   "bas": 0.0,
+   "haut": 2.0,
    "mini": 1.0,
-   "maxi": 1.4,
-   "amplitude": 0.3,
-   "n": 4,
-   "neff": 3.5,
-   "dernier": "2026-12-16",
+   "maxi": 1.0,
+   "amplitude": 0.0,
+   "n": 3,
+   "neff": 2.9,
+   "dernier": "2026-12-17",
    "instituts": [
-    "ELABE",
-    "IFOP",
-    "Ipsos BVA"
+    "Harris Interactive",
+    "IFOP"
    ]
   },
   {
    "candidat": "Nathalie Arthaud",
    "parti": "Lutte Ouvrière",
-   "intentions": 0.5,
+   "intentions": 0.8,
    "bas": 0.0,
-   "haut": 1.5,
-   "mini": 0.1,
-   "maxi": 0.8,
-   "amplitude": 0.7,
-   "n": 4,
-   "neff": 3.5,
-   "dernier": "2026-12-16",
+   "haut": 1.8,
+   "mini": 0.6,
+   "maxi": 0.9,
+   "amplitude": 0.3,
+   "n": 3,
+   "neff": 2.9,
+   "dernier": "2026-12-17",
    "instituts": [
-    "ELABE",
-    "IFOP",
-    "Ipsos BVA"
+    "Harris Interactive",
+    "IFOP"
    ]
   }
  ],
@@ -408,49 +376,33 @@
   {
    "date": "2026-12-09",
    "weeks_ago": 2,
-   "polls": 2,
+   "polls": 1,
    "rows": {}
   },
   {
    "date": "2026-12-16",
    "weeks_ago": 1,
-   "polls": 4,
-   "rows": {
-    "Marine Le Pen": 30.3,
-    "Jean-Luc Mélenchon": 17.8,
-    "David Lisnard": 15.0,
-    "Raphaël Glucksmann": 11.0,
-    "Édouard Philippe": 6.9,
-    "Gabriel Attal": 3.0,
-    "Éric Zemmour": 2.9,
-    "Bruno Retailleau": 2.6,
-    "Dominique de Villepin": 2.0,
-    "Fabien Roussel": 1.9,
-    "Nicolas Dupont-Aignan": 1.9,
-    "Teddy Riner": 1.4,
-    "Natacha Polony": 1.1,
-    "Nathalie Arthaud": 0.5
-   }
+   "polls": 2,
+   "rows": {}
   },
   {
    "date": "2026-12-23",
    "weeks_ago": 0,
-   "polls": 4,
+   "polls": 3,
    "rows": {
-    "Marine Le Pen": 30.3,
-    "Jean-Luc Mélenchon": 17.8,
-    "David Lisnard": 15.0,
-    "Raphaël Glucksmann": 11.0,
-    "Édouard Philippe": 6.9,
-    "Gabriel Attal": 3.0,
-    "Éric Zemmour": 2.9,
-    "Bruno Retailleau": 2.6,
-    "Dominique de Villepin": 2.0,
-    "Fabien Roussel": 1.9,
-    "Nicolas Dupont-Aignan": 1.9,
-    "Teddy Riner": 1.4,
-    "Natacha Polony": 1.1,
-    "Nathalie Arthaud": 0.5
+    "Marine Le Pen": 31.2,
+    "Jean-Luc Mélenchon": 18.5,
+    "David Lisnard": 16.7,
+    "Raphaël Glucksmann": 10.6,
+    "Édouard Philippe": 6.0,
+    "Gabriel Attal": 4.2,
+    "Éric Zemmour": 3.3,
+    "Bruno Retailleau": 3.1,
+    "Dominique de Villepin": 1.8,
+    "Fabien Roussel": 1.4,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Teddy Riner": 1.0,
+    "Nathalie Arthaud": 0.8
    }
   }
  ]

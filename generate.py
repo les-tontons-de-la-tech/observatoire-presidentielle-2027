@@ -83,26 +83,31 @@ def format_langue(lang):
 # jusqu'au 30/11, dont la vague IFOP du 27-30/11 à 16 noms : sans elle, l'enquête la plus fraîche du
 # corpus restait exclue. Mesuré : 24 → 26 enquêtes agrégées, somme du noyau 96,5 → 95,7 % (sa part),
 # aucun niveau du noyau déplacé de plus de 0,2 point.
-# Décision d'auteur du 18/12/2026 : la liste de tolérance est réduite à Marine Tondelier seule.
-# Retirée le 30/11/2026 au profit de Jean-Luc Mélenchon, elle est encore testée par ELABE et IFOP le
-# 11/12, à 1,5 % : la garder en tolérance conserve ces deux enquêtes. Les quatre autres entrants
-# (Attal, Villepin, Riner, Polony) entrent dans le noyau moyenné — ils pèsent 7,5 % à eux quatre.
-# Karim Bouamrane sort : retiré le 03/12/2026, rallié à Raphaël Glucksmann.
-ENTRANTS_SCENARIO = ("Marine Tondelier",)
+# Décision d'auteur du 23/12/2026 : la tolérance est réduite à Natacha Polony seule.
+# Marine Tondelier, retirée le 30/11/2026, ne se présente plus : une retirée n'a rien à faire dans
+# une liste de tolérance. Conséquence mesurée : le verrou H170 ne tenait que par elle — trois de
+# ses quatre enquêtes (Ipsos BVA 3/12, IFOP 9/12, ELABE 11/12) sont des tables à 15 noms qui la
+# contiennent, et sans elle H170 retombait à une seule enquête (IFOP 16/12). Le noyau passe donc aux
+# treize noms de H150, la liste que Harris Interactive teste depuis le 3/12 (H170 moins Polony).
+# Polony, déclarée le 14/10/2026, reste la seule tolérée : sans elle la liste exacte ne compte que
+# deux enquêtes Harris, sous le seuil de trois ; tolérée, elle n'est pas moyennée (1 % chez IFOP
+# le 16/12). Karim Bouamrane et Marine Tondelier sortent de la liste.
+ENTRANTS_SCENARIO = ("Natacha Polony",)
 
-# Bulletin de référence — verrou manuel (décision d'auteur du 18/12/2026).
-# Liste H170, celle que l'amont donne au questionnaire IFOP du 14-16/12 : les 11 noms de H113 moins
-# Marine Tondelier (retirée le 30/11/2026 au profit de Mélenchon), plus Gabriel Attal, Dominique de
-# Villepin, Teddy Riner et Natacha Polony — quatre candidats déclarés.
-# Motif mesuré : le bulletin publié moyennait une candidate retirée (2,3 %), et les entrants, tous
-# déclarés, pesaient 5,2 % (somme du noyau 94,8 %) — au-delà de 5 %, ils relèvent du noyau moyenné.
-# Plus aucune enquête ne testait H113 après le 11/12 : les quatre tables IFOP du 14-16/12 sont à
-# 14 noms sans Tondelier (H170) ou réduites à 8-10 noms. Sur les trois mêmes enquêtes du 3 au 11/12,
-# H113 donne pourtant Philippe 7,1 et Lisnard 14,7 : l'écart avec le relevé publié (9,4 et 11,3) est
-# l'inertie de l'agrégat, pas un effet de questionnaire.
-# Mesuré avec ces 14 noms et Tondelier seule en tolérance : 4 enquêtes (Ipsos BVA 3/12, IFOP 9/12,
-# ELABE 11/12, IFOP 16/12), 3 instituts, terrain du 3 au 16/12, somme du noyau 98,4 %.
-# Coût assumé : la série hebdomadaire repart au 3/12 (Δ28 « — » pendant un mois, J-14 à une enquête).
+# Bulletin de référence — verrou manuel (décision d'auteur du 23/12/2026).
+# Liste H150, celle qu'Harris Interactive teste depuis le 3/12/2026 : les quatorze noms de H170
+# (eux-mêmes les onze de H113 moins Tondelier, plus Attal, Villepin, Riner et Polony) moins
+# Natacha Polony.
+# Mesuré avec ces treize noms et Polony seule en tolérance : 3 enquêtes (Harris 3/12, IFOP 16/12,
+# Harris 17/12), 2 instituts, terrain du 3 au 17/12, somme du noyau 99,6 %.
+# Coût assumé : deux enquêtes Harris sur trois, amplitude de 2 points sur Mélenchon et Zemmour,
+# série hebdomadaire réduite à un point (Δ7 et Δ28 vides faute de trois enquêtes par échéance).
+# Alternatives écartées : la famille à 10 noms (5 enquêtes, 3 instituts, 98,2 %) repose sur des
+# questionnaires réduits, sans Attal ni Retailleau (Le Pen 32,6, Lisnard 18,1, Philippe 8,2) —
+# c'est la dilution, pas un mouvement ; garder H170 exigeait Tondelier.
+# Rappel du verrou précédent (18/12/2026, H170, 14 noms, Tondelier seule en tolérance) : 4 enquêtes
+# (Ipsos BVA 3/12, IFOP 9/12, ELABE 11/12, IFOP 16/12), 3 instituts, terrain du 3 au 16/12, somme du
+# noyau 98,4 %. Il moyennait une candidate retirée — d'où le changement.
 # Rappel du verrou précédent (05/12/2026, H113) : la règle automatique — « la liste testée le plus
 # récemment parmi celles qui comptent au moins MIN_POLLS enquêtes » — avait basculé le 02/12 sur H121,
 # neuf noms testés par deux instituts, quand six testaient les onze noms de H113 ; le bulletin
@@ -113,9 +118,9 @@ SCENARIO_FORCE = tuple(sorted((
     "Fabien Roussel", "Jean-Luc Mélenchon", "Marine Le Pen", "Gabriel Attal",
     "Nathalie Arthaud", "Nicolas Dupont-Aignan", "Raphaël Glucksmann", "Édouard Philippe",
     "Éric Zemmour", "David Lisnard", "Bruno Retailleau", "Dominique de Villepin",
-    "Teddy Riner", "Natacha Polony")))
-SCENARIO_FORCE_LABEL = "H170"
-SCENARIO_FORCE_DATE = "18/12/2026"
+    "Teddy Riner")))
+SCENARIO_FORCE_LABEL = "H150"
+SCENARIO_FORCE_DATE = "23/12/2026"
 
 
 # ── Données structurées et mesure d'audience (17/09/2026) ────────────────────────────
@@ -1988,12 +1993,15 @@ def render_sondages(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous
         # Les entrants tolérés sont nommés depuis la constante : une liste recopiée dans la phrase
         # se démode au premier ajout et la page se met à décrire une règle qui n'est plus la sienne.
         entrants_lib = ", ".join(n.split()[-1] for n in ENTRANTS_SCENARIO)
+        # Accord : « 1 qui ajoutent » se lisait sur la page au singulier.
+        t_ajout = ("qui ajoute un nom hors noyau" if entrants_n <= 1
+                   else "qui ajoutent un ou plusieurs noms hors noyau")
         t_perim_p = m(
             f"Les {agg['polls_in_window']} enquêtes de {agg['window']} jours ne sont pas toutes "
             f"agrégées : la moyenne porte sur le <strong>noyau de {agg['scenario_size']} noms</strong> "
             f"— {agg['polls_aggregated']} enquêtes sur {agg['agg_window']} jours l'ont testé, dont "
-            f"{agg.get('polls_exact', 0)} avec la liste exacte et {entrants_n} qui ajoutent un ou "
-            f"plusieurs noms hors noyau ({entrants_lib}). Ces entrants ne sont pas moyennés : "
+            f"{agg.get('polls_exact', 0)} avec la liste exacte et {entrants_n} {t_ajout} "
+            f"({entrants_lib}). Ces entrants ne sont pas moyennés : "
             "leurs niveaux sont rendus enquête par enquête ci-dessous. Les autres questionnaires "
             "portent d'autres configurations : les moyenner avec celles-ci produirait un chiffre qui "
             "n'existe chez aucun institut.",
@@ -2057,31 +2065,31 @@ def render_sondages(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous
                  f"±{fr(agg['ic_floor'], lang)} point, because an interval computed from few polls would "
                  "give false precision.")
     t_meth_2 = m("<strong>Deux fenêtres, pour une raison.</strong> Le <em>scénario</em> de référence est "
-                 f"verrouillé depuis le {SCENARIO_FORCE_DATE} sur les {len(SCENARIO_FORCE)} noms de H170 : "
-                 "les onze noms de H113, moins Marine Tondelier — retirée le 30 novembre 2026 au profit de "
-                 "Jean-Luc Mélenchon — plus Gabriel Attal, Dominique de Villepin, Teddy Riner et Natacha "
-                 "Polony, quatre candidats déclarés. Motif mesuré : la liste publiée moyennait une "
-                 "candidate retirée, et ces quatre entrants pesaient 5,2 % du bulletin (somme du noyau "
-                 "94,8 %) — au-delà de 5 %, ils relèvent du noyau moyenné ; plus aucune enquête ne "
-                 "testait l'ancienne liste après le 11 décembre. Les <em>moyennes</em> portent sur tous les "
+                 f"verrouillé depuis le {SCENARIO_FORCE_DATE} sur les {len(SCENARIO_FORCE)} noms de H150 : "
+                 "les quatorze noms de H170 moins Natacha Polony, laissée en tolérance. Motif mesuré : "
+                 "Marine Tondelier, retirée le 30 novembre 2026, ne se présente plus et sort de la "
+                 "tolérance ; or trois des quatre enquêtes qui portaient le bulletin H170 étaient des "
+                 "tables à quinze noms la contenant, et H170 retombait à une seule enquête. Harris "
+                 "Interactive teste depuis le 3 décembre une liste de treize noms sans Polony. Les "
+                 "<em>moyennes</em> portent sur tous les "
                  f"sondages de ce scénario dans les {agg['agg_window']} derniers jours "
                  f"({agg['polls_aggregated']} sondages), pondérés par la fraîcheur. La série hebdomadaire "
-                 "repart au 3 décembre 2026 : les colonnes 28 jours restent vides tant que le scénario n'a "
-                 "pas un mois d'historique. Mélanger les scénarios "
+                 "est recalculée avec la même règle : elle ne compte encore qu'un point, les colonnes 7 "
+                 "et 28 jours restant vides faute de trois enquêtes par échéance. Mélanger les scénarios "
                  f"produirait des chiffres faux ; n'utiliser que {agg['window']} jours produirait des "
                  "moyennes trop instables.",
                  "<strong>Two windows, for one reason.</strong> The reference <em>scenario</em> has been "
-                 f"locked since {SCENARIO_FORCE_DATE} on the {len(SCENARIO_FORCE)} names of H170: the eleven "
-                 "names of H113, minus Marine Tondelier — who withdrew on 30 November 2026 in favour of "
-                 "Jean-Luc Mélenchon — plus Gabriel Attal, Dominique de Villepin, Teddy Riner and Natacha "
-                 "Polony, four declared candidates. Measured reason: the published list still averaged a "
-                 "withdrawn candidate, and those four entrants weighed 5.2% of the bulletin (core sum "
-                 "94.8%) — above 5%, they belong to the averaged core; no poll had tested the former list "
-                 "after 11 December. The "
+                 f"locked since {SCENARIO_FORCE_DATE} on the {len(SCENARIO_FORCE)} names of H150: the "
+                 "fourteen names of H170 minus Natacha Polony, who stays as a tolerated entrant. "
+                 "Measured reason: Marine Tondelier withdrew on 30 November 2026 and would not appear "
+                 "on the ballot, so she leaves the tolerance; three of the four polls that carried the "
+                 "H170 bulletin were fifteen-name tables including her, and H170 fell back to a single "
+                 "poll. Harris Interactive has tested a thirteen-name list without Polony since "
+                 "3 December. The "
                  f"<em>averages</em> cover all polls of that scenario within the last {agg['agg_window']} "
-                 f"days ({agg['polls_aggregated']} polls), weighted by recency. The weekly series restarts "
-                 "on 3 December 2026: the 28-day columns stay empty until the scenario has a month of "
-                 "history. Mixing scenarios would "
+                 f"days ({agg['polls_aggregated']} polls), weighted by recency. The weekly series is "
+                 "recomputed with the same rule: it still holds a single point, the 7- and 28-day "
+                 "columns staying empty for lack of three polls per deadline. Mixing scenarios would "
                  f"produce wrong figures; using only {agg['window']} days would produce averages far too "
                  "unstable.")
     t_meth_3 = m("<strong>Ces deux réglages ont été mesurés, pas choisis.</strong> Un "
@@ -2510,8 +2518,8 @@ def render_landing(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous=
       <a href="https://github.com/MieuxVoter/presidentielle2027">MieuxVoter/presidentielle2027</a>
       {m("(licence MIT) ; les enquêtes qu'elle n'a pas encore intégrées sont extraites par nos soins des notices officielles de la Commission des sondages. Jamais d'un chiffre repris de seconde main sans origine.", "(MIT licence); surveys it has not yet integrated are extracted by us from the official notices of the Commission des sondages. Never a figure taken second-hand without an origin.")}</p></div>
     <div class="card2"><h3>{m("Un scénario à la fois", "One scenario at a time")}</h3>
-      <p>{m("Un sondage ne vaut que pour la liste de candidats qu'il teste. Le bulletin de référence est verrouillé depuis le 18 décembre 2026 sur les quatorze noms de H170", "A poll is worth only for the candidate list it tests. The reference bulletin has been locked since 18 December 2026 on the fourteen names of H170")}
-      — {m("parce que la liste publiée moyennait Marine Tondelier, retirée le 30 novembre, et laissait hors moyenne quatre candidats déclarés qui pesaient 5,2 % du bulletin", "because the published list still averaged Marine Tondelier, who withdrew on 30 November, and left out of the average four declared candidates who weighed 5.2% of the bulletin")} — {m("et nous ignorons les autres configurations, plutôt que de les moyenner et de produire un chiffre qui n'existe nulle part.", "and we ignore the other configurations, rather than averaging them and producing a figure that exists nowhere.")}</p></div>
+      <p>{m("Un sondage ne vaut que pour la liste de candidats qu'il teste. Le bulletin de référence est verrouillé depuis le 23 décembre 2026 sur les treize noms de H150 — les quatorze de H170 moins Natacha Polony", "A poll is worth only for the candidate list it tests. The reference bulletin has been locked since 23 December 2026 on the thirteen names of H150 — the fourteen of H170 minus Natacha Polony")}
+      — {m("parce que Marine Tondelier, retirée le 30 novembre, ne se présente plus, et que trois des quatre enquêtes du bulletin précédent étaient des tables à quinze noms qui la contenaient ; Polony reste tolérée, jamais moyennée", "because Marine Tondelier, who withdrew on 30 November, is no longer a candidate, and three of the four polls in the previous bulletin were fifteen-name tables containing her; Polony stays as a tolerated entrant, never averaged")} — {m("et nous ignorons les autres configurations, plutôt que de les moyenner et de produire un chiffre qui n'existe nulle part.", "and we ignore the other configurations, rather than averaging them and producing a figure that exists nowhere.")}</p></div>
     <div class="card2"><h3>{m("Les limites avec les chiffres", "Limits alongside the figures")}</h3>
       <p>{m("Intervalle, amplitude observée, instituts, nombre de sondages, et la liste de ce que la méthode ne fait pas : tout est publié sur la même page que les résultats.", "Interval, observed spread, institutes, number of polls, and the list of what the method does not do: everything is published on the same page as the results.")}</p></div>
   </div>
@@ -2546,7 +2554,7 @@ def render_landing(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous=
   <h2>{m("La méthode, en clair", "The method, plainly")}</h2>
   <ol class="steps">
     <li><strong>{m("Collecte.", "Collection.")}</strong> {m("Nous lisons le flux public de la compilation MieuxVoter (CSV et JSON), premier tour uniquement. Quand une notice publiée par la Commission des sondages n'y figure pas encore, nous l'extrayons nous-mêmes et la fusionnons sans doublon — même institut, mêmes dates de terrain, même ensemble de candidats testés ; la compilation reste prioritaire, et l'apport disparaît d'elle-même dès qu'elle rattrape l'enquête.", "We read the public feed of the MieuxVoter compilation (CSV and JSON), first round only. When a notice published by the Commission des sondages is not yet there, we extract it ourselves and merge it without duplication — same institute, same fieldwork dates, same set of tested candidates; the compilation keeps priority, and our addition disappears by itself as soon as it catches up with the survey.")}</li>
-    <li><strong>{m("Choix du scénario.", "Choosing the scenario.")}</strong> {m(f"Le scénario de référence est fixé à la main depuis le 18 décembre 2026 — quatorze noms, H170 : les onze de H113 moins Marine Tondelier, retirée le 30 novembre, plus Gabriel Attal, Dominique de Villepin, Teddy Riner et Natacha Polony. La règle automatique retenait la liste testée le plus récemment parmi celles qui comptent au moins {agg['min_polls']} enquêtes sur {agg['window']} jours : elle avait laissé, le 2 décembre, un questionnaire de neuf noms testé par deux instituts chasser celui de onze testé par six. Une bascule de bulletin est une décision datée, pas un effet de fraîcheur.", f"The reference scenario has been set by hand since 18 December 2026 — fourteen names, H170: H113's eleven minus Marine Tondelier, who withdrew on 30 November, plus Gabriel Attal, Dominique de Villepin, Teddy Riner and Natacha Polony. The automatic rule kept the most recently tested list among those with at least {agg['min_polls']} surveys over {agg['window']} days: on 2 December it had let a nine-name questionnaire tested by two pollsters displace an eleven-name one tested by six. Switching the bulletin is a dated decision, not an effect of recency.")}</li>
+    <li><strong>{m("Choix du scénario.", "Choosing the scenario.")}</strong> {m(f"Le scénario de référence est fixé à la main depuis le 23 décembre 2026 — treize noms, H150 : les quatorze de H170 moins Natacha Polony, laissée en tolérance. Marine Tondelier, retirée le 30 novembre, ne se présente plus : elle sort de la tolérance, et trois des quatre enquêtes du bulletin précédent étaient des tables à quinze noms qui la contenaient. La règle automatique retenait la liste testée le plus récemment parmi celles qui comptent au moins {agg['min_polls']} enquêtes sur {agg['window']} jours : elle avait laissé, le 2 décembre, un questionnaire de neuf noms testé par deux instituts chasser celui de onze testé par six. Une bascule de bulletin est une décision datée, pas un effet de fraîcheur.", f"The reference scenario has been set by hand since 23 December 2026 — thirteen names, H150: the fourteen of H170 minus Natacha Polony, who stays as a tolerated entrant. Marine Tondelier, who withdrew on 30 November, is no longer a candidate: she leaves the tolerance, and three of the four polls in the previous bulletin were fifteen-name tables containing her. The automatic rule kept the most recently tested list among those with at least {agg['min_polls']} surveys over {agg['window']} days: on 2 December it had let a nine-name questionnaire tested by two pollsters displace an eleven-name one tested by six. Switching the bulletin is a dated decision, not an effect of recency.")}</li>
     <li><strong>{m("Pondération.", "Weighting.")}</strong> {m("Chaque sondage pèse selon son âge (demi-vie de", "Each poll is weighted by its age (half-life of")}
     {agg["half_life"]} {m("jours) et la racine de son échantillon.", "days) and the square root of its sample.")}</li>
     <li><strong>{m("Incertitude.", "Uncertainty.")}</strong> {m("L'intervalle à 95 % de la moyenne est plancheré à", "The 95% interval on the average has a floor of")}

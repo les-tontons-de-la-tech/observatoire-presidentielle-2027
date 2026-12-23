@@ -92,23 +92,23 @@ moyenne = Σ(w·x) / Σw
 IC 95 % = max( 1,96 × σ_pondéré / √n_eff , 1 point )        n_eff = (Σw)² / Σw²
 ```
 
-- **Bulletin de référence verrouillé sur H170 (décision d'auteur du 18/12/2026).** La liste publiée
-  (H113, 11 noms) moyennait une candidate retirée — Marine Tondelier a renoncé le 30/11/2026 au profit
-  de Jean-Luc Mélenchon — qui pesait encore 2,3 % du bulletin. Ses entrants, tous déclarés (Attal,
-  Villepin, Riner, Polony), pesaient 5,2 % (somme du noyau 94,8 %) : au-delà de 5 %, ils relèvent du
-  noyau moyenné. Plus aucune enquête ne testait H113 après le 11/12 : les quatre tables IFOP du
-  14-16/12 sont à 14 noms sans Tondelier (`H170`) ou réduites à 8-10 noms. `SCENARIO_FORCE` porte
-  désormais les **14 noms de H170** — les onze de H113 moins Tondelier, plus Gabriel Attal, Dominique
-  de Villepin, Teddy Riner et Natacha Polony ; `ENTRANTS_SCENARIO` est réduit à **Marine Tondelier**
-  seule (ELABE et IFOP la testaient encore le 11/12, à 1,5 %) et Karim Bouamrane en sort (retiré le
-  03/12). Mesure : **4 enquêtes agrégées** (Ipsos BVA 3/12, IFOP 9/12, ELABE 11/12, IFOP 16/12),
-  **3 instituts**, terrain du **3 au 16/12**, noyau à **98,4 %**. La série hebdomadaire repart au
-  3/12 : Δ28 « — » pendant un mois, J-14 à une enquête. Déplacement des niveaux (Philippe 9,4 → 6,9 ;
-  Lisnard 11,3 → 15,0 ; Retailleau 4,2 → 2,6) : ce n'est **pas** un effet de questionnaire — sur les
-  trois mêmes enquêtes du 3 au 11/12, H113 donne Philippe 7,1 et Lisnard 14,7 — mais l'inertie de
-  l'agrégat publié, qui mêlait encore 32 enquêtes depuis le 10/09.
-- **Bulletin de référence verrouillé (décision d'auteur du 05/12/2026, remplacée le 18/12/2026 par
-  H170).** La règle automatique — la
+- **Bulletin de référence verrouillé sur H150 (décision d'auteur du 23/12/2026).** Marine Tondelier,
+  retirée le 30/11/2026, ne se présente plus : elle sort de la liste de tolérance. Conséquence
+  mesurée : le verrou précédent (H170, 14 noms) ne tenait que par elle — trois de ses quatre enquêtes
+  (Ipsos BVA 3/12, IFOP 9/12, ELABE 11/12) sont des tables à 15 noms qui la contiennent, et sans
+  elle H170 retombait à une seule enquête (IFOP 16/12). `SCENARIO_FORCE` porte désormais les
+  **13 noms de H150** — les quatorze de H170 moins Natacha Polony — et `ENTRANTS_SCENARIO` est
+  réduit à **Natacha Polony** seule : sans elle la liste exacte ne compte que deux enquêtes Harris,
+  sous le seuil de trois ; tolérée, elle n'est pas moyennée (1 % chez IFOP le 16/12). Mesure :
+  **3 enquêtes agrégées** (Harris 3/12, IFOP 16/12, Harris 17/12), **2 instituts**, terrain du
+  **3 au 17/12**, noyau à **99,6 %**. Coût assumé : deux enquêtes Harris sur trois, amplitude de
+  2 points sur Mélenchon et Zemmour, série hebdomadaire réduite à un point (Δ7 et Δ28 vides).
+  Déplacement des niveaux (Lisnard 15,0 → 16,7 ; Attal 3,0 → 4,2 ; Philippe 6,9 → 6,0) : c'est la
+  perte des tables ELABE et Ipsos, pas un mouvement d'opinion. Alternatives écartées : la famille à
+  10 noms (5 enquêtes, 3 instituts, 98,2 %) repose sur des questionnaires réduits, sans Attal ni
+  Retailleau (Le Pen 32,6 ; Lisnard 18,1 ; Philippe 8,2) — dilution, pas mouvement.
+- **Bulletin de référence verrouillé (décision d'auteur du 05/12/2026, remplacée le 23/12/2026 par
+  H150).** La règle automatique — la
   liste **testée le plus récemment** parmi celles qui comptent au moins 3 enquêtes sur 90 jours — a
   fait passer la page de H113 (11 noms, 22 enquêtes agrégées, 6 instituts) à H121 (9 noms, 3 enquêtes,
   2 instituts) le 02/12/2026. Le bulletin publié plaçait alors Édouard Philippe à 17,6 %, un niveau

@@ -1,7 +1,13 @@
 {
   "_lisez_moi": "Textes rédigés de l'observatoire. Ce fichier est éditorial : il ne contient aucun chiffre calculé. Les chiffres viennent des scripts (generate.py, backtest2022.py, candidats.py) et de data/*.json. Toute modification ici doit être accompagnée d'une entrée de changelog datée.",
-  "maj": "2026-12-18",
+  "maj": "2026-12-23",
   "changelog": [
+    {
+      "date": "2026-12-23",
+      "nature": "chiffres",
+      "titre": "The reference bulletin moves to the 13 names of H150: Tondelier leaves the tolerance, Polony is no longer averaged",
+      "texte": "Marine Tondelier, who withdrew on 30 November 2026, is no longer a candidate: she leaves the tolerated-entrants list. The previous lock depended on her alone — three of its four polls (Ipsos BVA 3/12, IFOP 9/12, ELABE 11/12) were fifteen-name tables containing her, and without her H170 fell back to a single poll. Harris Interactive has tested a thirteen-name list without Natacha Polony since 3 December; the scenario is locked on those thirteen names (H150, the fourteen of H170 minus Polony), with Polony as the only tolerated entrant — without her the exact list counts only two Harris polls, below the threshold of three; tolerated, she is not averaged (1% at IFOP on 16 December). Measured result: 3 aggregated polls (Harris 3/12, IFOP 16/12, Harris 17/12), 2 pollsters, fieldwork from 3 to 17 December, core sum 99.6%. Cost accepted: two Harris polls out of three, a spread of 2 points on Mélenchon and Zemmour, a weekly series reduced to one point — the 7- and 28-day columns stay empty for lack of three polls per deadline. Shift in the levels (David Lisnard 15.0 → 16.7; Gabriel Attal 3.0 → 4.2; Édouard Philippe 6.9 → 6.0; Marine Le Pen 30.3 → 31.2): this is the loss of the ELABE and Ipsos tables, not a movement of opinion. The ten-name family (5 polls, 3 pollsters, 98.2%) is rejected: reduced questionnaires, without Attal or Retailleau (Le Pen 32.6, Lisnard 18.1, Philippe 8.2) — dilution, not movement."
+    },
     {
       "date": "2026-12-18",
       "nature": "chiffres",

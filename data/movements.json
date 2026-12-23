@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-23 18:00",
- "scenario": "H170",
+ "generated": "2026-12-23 18:44",
+ "scenario": "H150",
  "window": 90,
  "polls_window": 156,
- "polls_scenario": 1,
- "polls_agg": 4,
+ "polls_scenario": 2,
+ "polls_agg": 3,
  "agg_window": 180,
- "last": "2026-12-16",
+ "last": "2026-12-17",
  "movs": [
   {
    "candidat": "Marine Le Pen",
    "parti": "Rassemblement National",
-   "intentions": 30.3,
-   "intention7": 30.3,
-   "delta7": 0.0,
+   "intentions": 31.2,
+   "intention7": null,
+   "delta7": null,
    "intention28": null,
    "delta28": null,
    "serie": [
@@ -24,19 +24,19 @@
     null,
     null,
     null,
-    30.3,
-    30.3
+    null,
+    31.2
    ],
-   "mini8": 30.3,
-   "maxi8": 30.3,
-   "polls7": 4
+   "mini8": 31.2,
+   "maxi8": 31.2,
+   "polls7": 2
   },
   {
    "candidat": "Jean-Luc Mélenchon",
    "parti": "La France Insoumise",
-   "intentions": 17.8,
-   "intention7": 17.8,
-   "delta7": 0.0,
+   "intentions": 18.5,
+   "intention7": null,
+   "delta7": null,
    "intention28": null,
    "delta28": null,
    "serie": [
@@ -47,19 +47,19 @@
     null,
     null,
     null,
-    17.8,
-    17.8
+    null,
+    18.5
    ],
-   "mini8": 17.8,
-   "maxi8": 17.8,
-   "polls7": 4
+   "mini8": 18.5,
+   "maxi8": 18.5,
+   "polls7": 2
   },
   {
    "candidat": "David Lisnard",
    "parti": "Nouvelle Énergie",
-   "intentions": 15.0,
-   "intention7": 15.0,
-   "delta7": 0.0,
+   "intentions": 16.7,
+   "intention7": null,
+   "delta7": null,
    "intention28": null,
    "delta28": null,
    "serie": [
@@ -70,19 +70,19 @@
     null,
     null,
     null,
-    15.0,
-    15.0
+    null,
+    16.7
    ],
-   "mini8": 15.0,
-   "maxi8": 15.0,
-   "polls7": 4
+   "mini8": 16.7,
+   "maxi8": 16.7,
+   "polls7": 2
   },
   {
    "candidat": "Raphaël Glucksmann",
    "parti": "Place Publique",
-   "intentions": 11.0,
-   "intention7": 11.0,
-   "delta7": 0.0,
+   "intentions": 10.6,
+   "intention7": null,
+   "delta7": null,
    "intention28": null,
    "delta28": null,
    "serie": [
@@ -93,19 +93,19 @@
     null,
     null,
     null,
-    11.0,
-    11.0
+    null,
+    10.6
    ],
-   "mini8": 11.0,
-   "maxi8": 11.0,
-   "polls7": 4
+   "mini8": 10.6,
+   "maxi8": 10.6,
+   "polls7": 2
   },
   {
    "candidat": "Édouard Philippe",
    "parti": "Horizon",
-   "intentions": 6.9,
-   "intention7": 6.9,
-   "delta7": 0.0,
+   "intentions": 6.0,
+   "intention7": null,
+   "delta7": null,
    "intention28": null,
    "delta28": null,
    "serie": [
@@ -116,19 +116,19 @@
     null,
     null,
     null,
-    6.9,
-    6.9
+    null,
+    6.0
    ],
-   "mini8": 6.9,
-   "maxi8": 6.9,
-   "polls7": 4
+   "mini8": 6.0,
+   "maxi8": 6.0,
+   "polls7": 2
   },
   {
    "candidat": "Gabriel Attal",
    "parti": "Renaissance",
-   "intentions": 3.0,
-   "intention7": 3.0,
-   "delta7": 0.0,
+   "intentions": 4.2,
+   "intention7": null,
+   "delta7": null,
    "intention28": null,
    "delta28": null,
    "serie": [
@@ -139,19 +139,19 @@
     null,
     null,
     null,
-    3.0,
-    3.0
+    null,
+    4.2
    ],
-   "mini8": 3.0,
-   "maxi8": 3.0,
-   "polls7": 4
+   "mini8": 4.2,
+   "maxi8": 4.2,
+   "polls7": 2
   },
   {
    "candidat": "Éric Zemmour",
    "parti": "Reconquête",
-   "intentions": 2.9,
-   "intention7": 2.9,
-   "delta7": 0.0,
+   "intentions": 3.3,
+   "intention7": null,
+   "delta7": null,
    "intention28": null,
    "delta28": null,
    "serie": [
@@ -162,19 +162,19 @@
     null,
     null,
     null,
-    2.9,
-    2.9
+    null,
+    3.3
    ],
-   "mini8": 2.9,
-   "maxi8": 2.9,
-   "polls7": 4
+   "mini8": 3.3,
+   "maxi8": 3.3,
+   "polls7": 2
   },
   {
    "candidat": "Bruno Retailleau",
    "parti": "Les Républicains",
-   "intentions": 2.6,
-   "intention7": 2.6,
-   "delta7": 0.0,
+   "intentions": 3.1,
+   "intention7": null,
+   "delta7": null,
    "intention28": null,
    "delta28": null,
    "serie": [
@@ -185,19 +185,19 @@
     null,
     null,
     null,
-    2.6,
-    2.6
+    null,
+    3.1
    ],
-   "mini8": 2.6,
-   "maxi8": 2.6,
-   "polls7": 4
+   "mini8": 3.1,
+   "maxi8": 3.1,
+   "polls7": 2
   },
   {
    "candidat": "Dominique de Villepin",
    "parti": "La France humaniste",
-   "intentions": 2.0,
-   "intention7": 2.0,
-   "delta7": 0.0,
+   "intentions": 1.8,
+   "intention7": null,
+   "delta7": null,
    "intention28": null,
    "delta28": null,
    "serie": [
@@ -208,65 +208,19 @@
     null,
     null,
     null,
-    2.0,
-    2.0
+    null,
+    1.8
    ],
-   "mini8": 2.0,
-   "maxi8": 2.0,
-   "polls7": 4
+   "mini8": 1.8,
+   "maxi8": 1.8,
+   "polls7": 2
   },
   {
    "candidat": "Fabien Roussel",
    "parti": "Parti Communiste Français",
-   "intentions": 1.9,
-   "intention7": 1.9,
-   "delta7": 0.0,
-   "intention28": null,
-   "delta28": null,
-   "serie": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    1.9,
-    1.9
-   ],
-   "mini8": 1.9,
-   "maxi8": 1.9,
-   "polls7": 4
-  },
-  {
-   "candidat": "Nicolas Dupont-Aignan",
-   "parti": "Debout la France",
-   "intentions": 1.9,
-   "intention7": 1.9,
-   "delta7": 0.0,
-   "intention28": null,
-   "delta28": null,
-   "serie": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    1.9,
-    1.9
-   ],
-   "mini8": 1.9,
-   "maxi8": 1.9,
-   "polls7": 4
-  },
-  {
-   "candidat": "Teddy Riner",
-   "parti": "",
    "intentions": 1.4,
-   "intention7": 1.4,
-   "delta7": 0.0,
+   "intention7": null,
+   "delta7": null,
    "intention28": null,
    "delta28": null,
    "serie": [
@@ -277,19 +231,19 @@
     null,
     null,
     null,
-    1.4,
+    null,
     1.4
    ],
    "mini8": 1.4,
    "maxi8": 1.4,
-   "polls7": 4
+   "polls7": 2
   },
   {
-   "candidat": "Natacha Polony",
-   "parti": "",
-   "intentions": 1.1,
-   "intention7": 1.1,
-   "delta7": 0.0,
+   "candidat": "Nicolas Dupont-Aignan",
+   "parti": "Debout la France",
+   "intentions": 1.0,
+   "intention7": null,
+   "delta7": null,
    "intention28": null,
    "delta28": null,
    "serie": [
@@ -300,19 +254,42 @@
     null,
     null,
     null,
-    1.1,
-    1.1
+    null,
+    1.0
    ],
-   "mini8": 1.1,
-   "maxi8": 1.1,
-   "polls7": 4
+   "mini8": 1.0,
+   "maxi8": 1.0,
+   "polls7": 2
+  },
+  {
+   "candidat": "Teddy Riner",
+   "parti": "",
+   "intentions": 1.0,
+   "intention7": null,
+   "delta7": null,
+   "intention28": null,
+   "delta28": null,
+   "serie": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    1.0
+   ],
+   "mini8": 1.0,
+   "maxi8": 1.0,
+   "polls7": 2
   },
   {
    "candidat": "Nathalie Arthaud",
    "parti": "Lutte Ouvrière",
-   "intentions": 0.5,
-   "intention7": 0.5,
-   "delta7": 0.0,
+   "intentions": 0.8,
+   "intention7": null,
+   "delta7": null,
    "intention28": null,
    "delta28": null,
    "serie": [
@@ -323,12 +300,12 @@
     null,
     null,
     null,
-    0.5,
-    0.5
+    null,
+    0.8
    ],
-   "mini8": 0.5,
-   "maxi8": 0.5,
-   "polls7": 4
+   "mini8": 0.8,
+   "maxi8": 0.8,
+   "polls7": 2
   }
  ],
  "trends": [

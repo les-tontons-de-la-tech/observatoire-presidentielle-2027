@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 18:00",
+ "generated": "2026-12-23 18:00",
  "total_polls_all": 510,
  "polls_in_window": 156,
  "scenario": "H170",
@@ -370,70 +370,70 @@
  "imports_total": 0,
  "series": [
   {
-   "date": "2026-10-27",
+   "date": "2026-10-28",
    "weeks_ago": 8,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-03",
+   "date": "2026-11-04",
    "weeks_ago": 7,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-10",
+   "date": "2026-11-11",
    "weeks_ago": 6,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-17",
+   "date": "2026-11-18",
    "weeks_ago": 5,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "weeks_ago": 4,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "weeks_ago": 3,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "weeks_ago": 2,
-   "polls": 1,
+   "polls": 2,
    "rows": {}
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "weeks_ago": 1,
-   "polls": 3,
+   "polls": 4,
    "rows": {
-    "Marine Le Pen": 30.0,
-    "Jean-Luc Mélenchon": 17.5,
-    "David Lisnard": 14.7,
-    "Raphaël Glucksmann": 10.9,
-    "Édouard Philippe": 7.1,
+    "Marine Le Pen": 30.3,
+    "Jean-Luc Mélenchon": 17.8,
+    "David Lisnard": 15.0,
+    "Raphaël Glucksmann": 11.0,
+    "Édouard Philippe": 6.9,
     "Gabriel Attal": 3.0,
-    "Éric Zemmour": 3.0,
+    "Éric Zemmour": 2.9,
     "Bruno Retailleau": 2.6,
-    "Dominique de Villepin": 2.1,
-    "Nicolas Dupont-Aignan": 2.1,
+    "Dominique de Villepin": 2.0,
     "Fabien Roussel": 1.9,
-    "Teddy Riner": 1.5,
+    "Nicolas Dupont-Aignan": 1.9,
+    "Teddy Riner": 1.4,
     "Natacha Polony": 1.1,
     "Nathalie Arthaud": 0.5
    }
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "weeks_ago": 0,
    "polls": 4,
    "rows": {

@@ -114,7 +114,7 @@ FRAGMENTS = [
     ("loi du 19 juillet 1977", "law of 19 July 1977"),
     ("veille et jour de chaque tour :", "eve and day of each round:"),
     ("avis de suspension, aucun chiffre", "blackout notice, no figures"),
-    ("1er tour 18/04/2027 · 2d tour 02/05/2027", "round 1 18/04/2027 · round 2 02/05/2027"),
+    ("1er tour 11/04/2027 · 2d tour 25/04/2027", "round 1 11/04/2027 · round 2 25/04/2027"),
 
     ("PAGES STATIQUES", "STATIC PAGES"),
 

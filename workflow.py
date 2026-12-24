@@ -294,7 +294,7 @@ SCHEMA = """
   <text x="912" y="804" text-anchor="middle" class="ss">loi du 19 juillet 1977</text>
   <text x="912" y="816" text-anchor="middle" class="nn">veille et jour de chaque tour :</text>
   <text x="912" y="827" text-anchor="middle" class="nn">avis de suspension, aucun chiffre</text>
-  <text x="912" y="838" text-anchor="middle" class="nn">1er tour 18/04/2027 · 2d tour 02/05/2027</text>
+  <text x="912" y="838" text-anchor="middle" class="nn">1er tour 11/04/2027 · 2d tour 25/04/2027</text>
 
   <path d="M147 770 L147 752 L118 752 L118 634" class="ar2" marker-end="url(#ah)"/>
   <line x1="265" y1="811" x2="295" y2="811" class="ar" marker-end="url(#ah)"/>

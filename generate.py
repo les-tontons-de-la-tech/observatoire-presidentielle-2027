@@ -32,10 +32,14 @@ HOUSE_CORRECTION = True  # correction des effets de maison par institut (rétro-
 AGG_WINDOW = 180       # fenêtre d'agrégation des sondages du scénario retenu
 # Dates des tours de scrutin (à renseigner dès leur fixation par décret) : la publication cesse
 # automatiquement la veille et le jour de chaque tour (art. 11 de la loi du 19 juillet 1977).
-SCRUTINS = [date(2027, 4, 18), date(2027, 5, 2)]   # 1er et 2d tour, dates officielles
-# Source : compte rendu du Conseil des ministres du 1er juillet 2026 (info.gouv.fr). Sert à deux
-# choses : le compte à rebours affiché, et la suspension légale de publication la veille et le jour
-# de chaque tour (art. 11 de la loi du 19 juillet 1977).
+SCRUTINS = [date(2027, 4, 11), date(2027, 4, 25)]   # 1er et 2d tour, dates officielles
+# Source : communiqué de la Présidence de la République du 23 décembre 2026 (relayé par info.gouv.fr),
+# qui avance le scrutin d'une semaine après une nouvelle consultation des forces politiques : le
+# premier tour passe du 18 avril au 11 avril, le second du 2 mai au 25 avril. En Guadeloupe,
+# Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et Polynésie
+# française, le vote a lieu le samedi précédent (10 et 24 avril). Sert à deux choses : le compte à
+# rebours affiché, et la suspension légale de publication la veille et le jour de chaque tour
+# (art. 11 de la loi du 19 juillet 1977).
 SCRUTIN_1 = SCRUTINS[0] if SCRUTINS else None
 
 
@@ -2229,7 +2233,7 @@ def render_sondages(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous
 <section id="perimetre" class="card">
   <span class="pill a">{t_perim}</span>
   <div class="mets">
-    <div class="met"><span>{t_tour1}</span><b>{frd("2027-04-18")} <span class="chrono" data-j="{m("J-", "D-")}" data-target="{f"{SCRUTIN_1}T20:00:00" if SCRUTIN_1 else ''}">—</span></b></div>
+    <div class="met"><span>{t_tour1}</span><b>{frd(SCRUTIN_1.isoformat()) if SCRUTIN_1 else "—"} <span class="chrono" data-j="{m("J-", "D-")}" data-target="{f"{SCRUTIN_1}T20:00:00" if SCRUTIN_1 else ''}">—</span></b></div>
     <div class="met"><span>{t_src}</span><b>{agg["total_polls_all"]}</b></div>
     <div class="met"><span>{t_all_lists_j}</span><b>{agg["polls_in_window"]}</b></div>
     <div class="met"><span>{t_scenario}</span><b>{agg["scenario"]} · {agg["scenario_size"]} {t_cand}</b></div>
@@ -2379,6 +2383,17 @@ def frd(s):
         return str(s)
 
 
+def frlong(d, lang="fr"):
+    """date(2027, 4, 11) -> 'dimanche 11 avril 2027' / 'Sunday 11 April 2027'."""
+    jours = (["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"] if lang == "fr"
+             else ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"])
+    mois = (["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre",
+             "octobre", "novembre", "décembre"] if lang == "fr"
+            else ["January", "February", "March", "April", "May", "June", "July", "August",
+                  "September", "October", "November", "December"])
+    return f"{jours[d.weekday()]} {d.day} {mois[d.month - 1]} {d.year}"
+
+
 def fpc(x, lang=None):
     """Nombre à une décimale, sans signe : 3.5 -> 3,5 (ou 3.5 en anglais)."""
     try:
@@ -2486,7 +2501,7 @@ def render_landing(agg, movs=None, trends=None, fc=None, lang="fr", trends_tous=
         <div class="chrono-unit"><span class="chrono-num" data-target="{f"{SCRUTIN_1}T20:00:00" if SCRUTIN_1 else ''}" data-unit="m">--</span><span class="chrono-lab">{m("minutes", "minutes")}</span></div>
         <div class="chrono-unit"><span class="chrono-num" data-target="{f"{SCRUTIN_1}T20:00:00" if SCRUTIN_1 else ''}" data-unit="s">--</span><span class="chrono-lab">{m("secondes", "seconds")}</span></div>
       </div>
-      <span class="chrono-glass-foot">{m("dimanche 18 avril 2027", "Sunday 18 April 2027")}</span>
+      <span class="chrono-glass-foot">{m(frlong(SCRUTIN_1, "fr"), frlong(SCRUTIN_1, "en")) if SCRUTIN_1 else ""}</span>
     </div>
   <p class="small muted">{m("Scénario retenu", "Scenario used")} : {agg["scenario"]}
   ({agg["scenario_size"]} {m("candidats", "candidates")}) · {n_cand} {m("candidats publiés", "candidates published")} · {m("source", "source")} : {agg["total_polls_all"]}

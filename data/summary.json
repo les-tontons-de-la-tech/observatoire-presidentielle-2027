@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23 18:44",
+ "generated": "2026-12-24 08:50",
  "total_polls_all": 510,
- "polls_in_window": 156,
+ "polls_in_window": 151,
  "scenario": "H150",
  "scenario_sign": [
   "Bruno Retailleau",
@@ -338,55 +338,69 @@
  "imports_total": 0,
  "series": [
   {
-   "date": "2026-10-28",
+   "date": "2026-10-29",
    "weeks_ago": 8,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-04",
+   "date": "2026-11-05",
    "weeks_ago": 7,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-11",
+   "date": "2026-11-12",
    "weeks_ago": 6,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-18",
+   "date": "2026-11-19",
    "weeks_ago": 5,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-25",
+   "date": "2026-11-26",
    "weeks_ago": 4,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "weeks_ago": 3,
-   "polls": 0,
+   "polls": 1,
    "rows": {}
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "weeks_ago": 2,
    "polls": 1,
    "rows": {}
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "weeks_ago": 1,
-   "polls": 2,
-   "rows": {}
+   "polls": 3,
+   "rows": {
+    "Marine Le Pen": 31.2,
+    "Jean-Luc Mélenchon": 18.5,
+    "David Lisnard": 16.7,
+    "Raphaël Glucksmann": 10.6,
+    "Édouard Philippe": 6.0,
+    "Gabriel Attal": 4.2,
+    "Éric Zemmour": 3.3,
+    "Bruno Retailleau": 3.1,
+    "Dominique de Villepin": 1.8,
+    "Fabien Roussel": 1.4,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Teddy Riner": 1.0,
+    "Nathalie Arthaud": 0.8
+   }
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "weeks_ago": 0,
    "polls": 3,
    "rows": {

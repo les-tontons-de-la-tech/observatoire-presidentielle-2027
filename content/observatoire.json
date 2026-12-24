@@ -1,7 +1,13 @@
 {
  "_lisez_moi": "Textes rédigés de l'observatoire. Ce fichier est éditorial : il ne contient aucun chiffre calculé. Les chiffres viennent des scripts (generate.py, backtest2022.py, candidats.py) et de data/*.json. Toute modification ici doit être accompagnée d'une entrée de changelog datée.",
- "maj": "2026-12-23",
+ "maj": "2026-12-24",
  "changelog": [
+  {
+   "date": "2026-12-24",
+   "nature": "chiffres",
+   "titre": "Scrutin avancé d'une semaine : premier tour le 11 avril 2027, second tour le 25 avril 2027",
+   "texte": "La Présidence de la République a annoncé le 23 décembre 2026, après une nouvelle consultation des forces politiques, que le premier tour aura lieu le dimanche 11 avril 2027 et le second tour le dimanche 25 avril 2027 — une semaine plus tôt que les dates arrêtées en Conseil des ministres le 1er juillet 2026 (18 avril et 2 mai). En Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et Polynésie française, le vote a lieu le samedi précédent, 10 et 24 avril. Suivent les nouvelles dates : le compte à rebours, la date du premier tour affichée sur l'agrégation, le schéma de publication et la suspension légale la veille et le jour de chaque tour (article 11 de la loi du 19 juillet 1977). Aucun sondage, aucun niveau et aucun agrégat ne change."
+  },
   {
    "date": "2026-12-23",
    "nature": "chiffres",

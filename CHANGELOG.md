@@ -9,6 +9,29 @@ chiffre qu'on ne peut plus citer.
 
 ---
 
+## 24 décembre 2026
+
+**CHIFFRES — Scrutin avancé d'une semaine : premier tour le 11 avril 2027, second tour le 25 avril
+2027.** La Présidence de la République a annoncé le 23 décembre 2026, après une nouvelle
+consultation des forces politiques, que le premier tour aura lieu le dimanche 11 avril 2027 et le
+second tour le dimanche 25 avril 2027 — une semaine plus tôt que les dates arrêtées en Conseil des
+ministres le 1er juillet 2026 (18 avril et 2 mai). En Guadeloupe, Martinique, Guyane,
+Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et Polynésie française, le vote a lieu le
+samedi précédent, 10 et 24 avril. Source : communiqué de la Présidence de la République relayé par
+info.gouv.fr (`https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles`).
+
+**SUIVI —** `SCRUTINS` porte les deux nouvelles dates ; le compte à rebours, la date du premier tour
+affichée sur l'agrégation, la date longue du chrono, le schéma de publication et la suspension
+légale la veille et le jour de chaque tour (article 11 de la loi du 19 juillet 1977) en dérivent.
+La date du premier tour n'est plus écrite en dur sur l'agrégation : elle est calculée depuis
+`SCRUTIN_1`. `data/candidats2027.json` (`scrutins`) porte les nouvelles dates et la source. Aucun
+sondage, aucun niveau et aucun agrégat ne change.
+
+**DÉFAUT CORRIGÉ —** la phrase d'accroche de la page « Les candidats » affichait l'année deux fois
+(« 18/04/2027 et 02/05/2027 2027 ») : le millésime écrit en dur suivait déjà une date complète.
+
+---
+
 ## 23 décembre 2026
 
 **MÉTHODE — Le bulletin de référence passe aux 13 noms de H150 : Tondelier sort de la tolérance, Polony n'est plus moyennée.** Marine Tondelier, retirée le 30 novembre 2026, ne se présente plus : elle sort de la liste de tolérance. Conséquence mesurée : le verrou précédent (H170, 14 noms) ne tenait que par elle — trois de ses quatre enquêtes (Ipsos BVA 3/12, IFOP 9/12, ELABE 11/12) étaient des tables à quinze noms qui la contenaient, et sans elle H170 retombait à une seule enquête (IFOP 16/12). Harris Interactive teste depuis le 3 décembre une liste de treize noms sans Natacha Polony. `SCENARIO_FORCE` porte désormais les treize noms de H150 — les quatorze de H170 moins Polony — et `ENTRANTS_SCENARIO` est réduit à Polony seule : sans elle la liste exacte ne compte que deux enquêtes Harris, sous le seuil de trois ; tolérée, elle n'est pas moyennée (1 % chez IFOP le 16/12). Mesure : **3 enquêtes agrégées** (Harris 3/12, IFOP 16/12, Harris 17/12), **2 instituts**, terrain du **3 au 17 décembre**, somme du noyau **99,6 %**. Déplacement des niveaux (David Lisnard 15,0 → 16,7 ; Gabriel Attal 3,0 → 4,2 ; Édouard Philippe 6,9 → 6,0 ; Marine Le Pen 30,3 → 31,2) : c'est la perte des tables ELABE et Ipsos, pas un mouvement d'opinion.

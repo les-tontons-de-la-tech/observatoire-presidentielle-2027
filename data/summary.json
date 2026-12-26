@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25 18:00",
- "total_polls_all": 510,
- "polls_in_window": 151,
+ "generated": "2026-12-26 18:00",
+ "total_polls_all": 526,
+ "polls_in_window": 158,
  "scenario": "H150",
  "scenario_sign": [
   "Bruno Retailleau",
@@ -19,10 +19,10 @@
   "Éric Zemmour"
  ],
  "scenario_size": 13,
- "polls_in_scenario": 2,
- "polls_aggregated": 3,
+ "polls_in_scenario": 3,
+ "polls_aggregated": 4,
  "core_mode": true,
- "polls_exact": 2,
+ "polls_exact": 3,
  "entrants_inclus": [
   "Natacha Polony"
  ],
@@ -39,7 +39,7 @@
    }
   }
  ],
- "noyau_total": 99.6,
+ "noyau_total": 99.8,
  "imports": 0,
  "window": 90,
  "agg_window": 180,
@@ -53,7 +53,8 @@
  "last": "2026-12-17",
  "instituts": [
   "Harris Interactive",
-  "IFOP"
+  "IFOP",
+  "OpinionWay"
  ],
  "polls_detail": [
   {
@@ -79,6 +80,17 @@
    "importe": false
   },
   {
+   "institut": "OpinionWay",
+   "commanditaire": "CNews",
+   "debut": "2026-12-14",
+   "fin": "2026-12-15",
+   "echantillon": 1032,
+   "population": "représentatif de la population française âgée de 18 ans et plus",
+   "marge": 3.32,
+   "fichier": "10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+   "importe": false
+  },
+  {
    "institut": "Harris Interactive",
    "commanditaire": "M6, RTL, L'Express",
    "debut": "2026-12-02",
@@ -90,176 +102,186 @@
    "importe": false
   }
  ],
- "total_intentions": 99.6,
+ "total_intentions": 99.8,
  "rows": [
   {
    "candidat": "Marine Le Pen",
    "parti": "Rassemblement National",
-   "intentions": 31.2,
-   "bas": 30.2,
-   "haut": 32.2,
-   "mini": 31.1,
-   "maxi": 31.4,
-   "amplitude": 0.3,
-   "n": 3,
-   "neff": 2.9,
+   "intentions": 31.4,
+   "bas": 30.4,
+   "haut": 32.4,
+   "mini": 31.2,
+   "maxi": 31.8,
+   "amplitude": 0.6,
+   "n": 4,
+   "neff": 3.9,
    "dernier": "2026-12-17",
    "instituts": [
     "Harris Interactive",
-    "IFOP"
+    "IFOP",
+    "OpinionWay"
    ]
   },
   {
    "candidat": "Jean-Luc Mélenchon",
    "parti": "La France Insoumise",
-   "intentions": 18.5,
-   "bas": 17.5,
-   "haut": 19.5,
+   "intentions": 18.6,
+   "bas": 17.6,
+   "haut": 19.6,
    "mini": 17.2,
    "maxi": 19.2,
    "amplitude": 2.0,
-   "n": 3,
-   "neff": 2.9,
+   "n": 4,
+   "neff": 3.9,
    "dernier": "2026-12-17",
    "instituts": [
     "Harris Interactive",
-    "IFOP"
+    "IFOP",
+    "OpinionWay"
    ]
   },
   {
    "candidat": "David Lisnard",
    "parti": "Nouvelle Énergie",
-   "intentions": 16.7,
-   "bas": 15.7,
-   "haut": 17.7,
-   "mini": 16.1,
-   "maxi": 17.1,
-   "amplitude": 1.0,
-   "n": 3,
-   "neff": 2.9,
+   "intentions": 17.1,
+   "bas": 16.1,
+   "haut": 18.1,
+   "mini": 16.3,
+   "maxi": 17.7,
+   "amplitude": 1.4,
+   "n": 4,
+   "neff": 3.9,
    "dernier": "2026-12-17",
    "instituts": [
     "Harris Interactive",
-    "IFOP"
+    "IFOP",
+    "OpinionWay"
    ]
   },
   {
    "candidat": "Raphaël Glucksmann",
    "parti": "Place Publique",
-   "intentions": 10.6,
-   "bas": 9.6,
-   "haut": 11.6,
-   "mini": 10.3,
-   "maxi": 11.2,
-   "amplitude": 0.9,
-   "n": 3,
-   "neff": 2.9,
+   "intentions": 10.9,
+   "bas": 9.9,
+   "haut": 11.9,
+   "mini": 10.5,
+   "maxi": 11.7,
+   "amplitude": 1.2,
+   "n": 4,
+   "neff": 3.9,
    "dernier": "2026-12-17",
    "instituts": [
     "Harris Interactive",
-    "IFOP"
+    "IFOP",
+    "OpinionWay"
    ]
   },
   {
    "candidat": "Édouard Philippe",
    "parti": "Horizon",
-   "intentions": 6.0,
-   "bas": 5.0,
-   "haut": 7.0,
-   "mini": 6.0,
-   "maxi": 6.0,
-   "amplitude": 0.0,
-   "n": 3,
-   "neff": 2.9,
+   "intentions": 6.3,
+   "bas": 5.3,
+   "haut": 7.3,
+   "mini": 6.1,
+   "maxi": 6.8,
+   "amplitude": 0.7,
+   "n": 4,
+   "neff": 3.9,
    "dernier": "2026-12-17",
    "instituts": [
     "Harris Interactive",
-    "IFOP"
+    "IFOP",
+    "OpinionWay"
    ]
   },
   {
    "candidat": "Gabriel Attal",
    "parti": "Renaissance",
-   "intentions": 4.2,
-   "bas": 3.2,
-   "haut": 5.2,
-   "mini": 3.4,
-   "maxi": 4.6,
-   "amplitude": 1.2,
-   "n": 3,
-   "neff": 2.9,
+   "intentions": 3.7,
+   "bas": 2.7,
+   "haut": 4.7,
+   "mini": 2.5,
+   "maxi": 4.3,
+   "amplitude": 1.8,
+   "n": 4,
+   "neff": 3.9,
    "dernier": "2026-12-17",
    "instituts": [
     "Harris Interactive",
-    "IFOP"
-   ]
-  },
-  {
-   "candidat": "Éric Zemmour",
-   "parti": "Reconquête",
-   "intentions": 3.3,
-   "bas": 2.3,
-   "haut": 4.3,
-   "mini": 2.7,
-   "maxi": 4.7,
-   "amplitude": 2.0,
-   "n": 3,
-   "neff": 2.9,
-   "dernier": "2026-12-17",
-   "instituts": [
-    "Harris Interactive",
-    "IFOP"
+    "IFOP",
+    "OpinionWay"
    ]
   },
   {
    "candidat": "Bruno Retailleau",
    "parti": "Les Républicains",
-   "intentions": 3.1,
-   "bas": 2.1,
-   "haut": 4.1,
+   "intentions": 3.0,
+   "bas": 2.0,
+   "haut": 4.0,
    "mini": 2.7,
    "maxi": 3.8,
    "amplitude": 1.1,
-   "n": 3,
-   "neff": 2.9,
+   "n": 4,
+   "neff": 3.9,
    "dernier": "2026-12-17",
    "instituts": [
     "Harris Interactive",
-    "IFOP"
+    "IFOP",
+    "OpinionWay"
+   ]
+  },
+  {
+   "candidat": "Éric Zemmour",
+   "parti": "Reconquête",
+   "intentions": 3.0,
+   "bas": 2.0,
+   "haut": 4.0,
+   "mini": 2.3,
+   "maxi": 4.6,
+   "amplitude": 2.2,
+   "n": 4,
+   "neff": 3.9,
+   "dernier": "2026-12-17",
+   "instituts": [
+    "Harris Interactive",
+    "IFOP",
+    "OpinionWay"
    ]
   },
   {
    "candidat": "Dominique de Villepin",
    "parti": "La France humaniste",
-   "intentions": 1.8,
-   "bas": 0.8,
-   "haut": 2.8,
+   "intentions": 1.9,
+   "bas": 0.9,
+   "haut": 2.9,
    "mini": 1.6,
-   "maxi": 1.9,
+   "maxi": 2.0,
    "amplitude": 0.3,
-   "n": 3,
-   "neff": 2.9,
+   "n": 4,
+   "neff": 3.9,
    "dernier": "2026-12-17",
    "instituts": [
     "Harris Interactive",
-    "IFOP"
+    "IFOP",
+    "OpinionWay"
    ]
   },
   {
    "candidat": "Fabien Roussel",
    "parti": "Parti Communiste Français",
-   "intentions": 1.4,
-   "bas": 0.4,
-   "haut": 2.4,
-   "mini": 1.2,
+   "intentions": 1.3,
+   "bas": 0.3,
+   "haut": 2.3,
+   "mini": 1.1,
    "maxi": 1.8,
-   "amplitude": 0.6,
-   "n": 3,
-   "neff": 2.9,
+   "amplitude": 0.7,
+   "n": 4,
+   "neff": 3.9,
    "dernier": "2026-12-17",
    "instituts": [
     "Harris Interactive",
-    "IFOP"
+    "IFOP",
+    "OpinionWay"
    ]
   },
   {
@@ -271,12 +293,13 @@
    "mini": 1.0,
    "maxi": 1.0,
    "amplitude": 0.0,
-   "n": 3,
-   "neff": 2.9,
+   "n": 4,
+   "neff": 3.9,
    "dernier": "2026-12-17",
    "instituts": [
     "Harris Interactive",
-    "IFOP"
+    "IFOP",
+    "OpinionWay"
    ]
   },
   {
@@ -288,47 +311,49 @@
    "mini": 1.0,
    "maxi": 1.0,
    "amplitude": 0.0,
-   "n": 3,
-   "neff": 2.9,
+   "n": 4,
+   "neff": 3.9,
    "dernier": "2026-12-17",
    "instituts": [
     "Harris Interactive",
-    "IFOP"
+    "IFOP",
+    "OpinionWay"
    ]
   },
   {
    "candidat": "Nathalie Arthaud",
    "parti": "Lutte Ouvrière",
-   "intentions": 0.8,
+   "intentions": 0.7,
    "bas": 0.0,
-   "haut": 1.8,
+   "haut": 1.7,
    "mini": 0.6,
    "maxi": 0.9,
    "amplitude": 0.3,
-   "n": 3,
-   "neff": 2.9,
+   "n": 4,
+   "neff": 3.9,
    "dernier": "2026-12-17",
    "instituts": [
     "Harris Interactive",
-    "IFOP"
+    "IFOP",
+    "OpinionWay"
    ]
   }
  ],
  "all_lists": {
-  "Nathalie Arthaud": 0.7,
-  "Jean-Luc Mélenchon": 18.1,
+  "Nathalie Arthaud": 0.8,
+  "Jean-Luc Mélenchon": 17.9,
   "Fabien Roussel": 2.1,
   "Marine Tondelier": 2.7,
-  "Raphaël Glucksmann": 12.1,
-  "Gabriel Attal": 6.6,
-  "Édouard Philippe": 11.6,
+  "Raphaël Glucksmann": 12.2,
+  "Gabriel Attal": 6.4,
+  "Édouard Philippe": 11.4,
   "Bruno Retailleau": 5.9,
-  "Nicolas Dupont-Aignan": 1.9,
-  "Marine Le Pen": 33.3,
+  "Nicolas Dupont-Aignan": 2.0,
+  "Marine Le Pen": 33.4,
   "Éric Zemmour": 3.6,
   "François Hollande": 7.7,
-  "David Lisnard": 14.3,
-  "Dominique de Villepin": 2.4,
+  "David Lisnard": 14.5,
+  "Dominique de Villepin": 2.5,
   "François Ruffin": 2.4,
   "Olivier Faure": 4.6,
   "Karim Bouamrane": 0.5,
@@ -338,85 +363,85 @@
  "imports_total": 0,
  "series": [
   {
-   "date": "2026-10-30",
+   "date": "2026-10-31",
    "weeks_ago": 8,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-06",
+   "date": "2026-11-07",
    "weeks_ago": 7,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-13",
+   "date": "2026-11-14",
    "weeks_ago": 6,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-20",
+   "date": "2026-11-21",
    "weeks_ago": 5,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "weeks_ago": 4,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "weeks_ago": 3,
    "polls": 1,
    "rows": {}
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "weeks_ago": 2,
    "polls": 1,
    "rows": {}
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "weeks_ago": 1,
-   "polls": 3,
+   "polls": 4,
    "rows": {
-    "Marine Le Pen": 31.2,
-    "Jean-Luc Mélenchon": 18.5,
-    "David Lisnard": 16.7,
-    "Raphaël Glucksmann": 10.6,
-    "Édouard Philippe": 6.0,
-    "Gabriel Attal": 4.2,
-    "Éric Zemmour": 3.3,
-    "Bruno Retailleau": 3.1,
-    "Dominique de Villepin": 1.8,
-    "Fabien Roussel": 1.4,
+    "Marine Le Pen": 31.4,
+    "Jean-Luc Mélenchon": 18.6,
+    "David Lisnard": 17.1,
+    "Raphaël Glucksmann": 10.9,
+    "Édouard Philippe": 6.3,
+    "Gabriel Attal": 3.7,
+    "Bruno Retailleau": 3.0,
+    "Éric Zemmour": 3.0,
+    "Dominique de Villepin": 1.9,
+    "Fabien Roussel": 1.3,
     "Nicolas Dupont-Aignan": 1.0,
     "Teddy Riner": 1.0,
-    "Nathalie Arthaud": 0.8
+    "Nathalie Arthaud": 0.7
    }
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "weeks_ago": 0,
-   "polls": 3,
+   "polls": 4,
    "rows": {
-    "Marine Le Pen": 31.2,
-    "Jean-Luc Mélenchon": 18.5,
-    "David Lisnard": 16.7,
-    "Raphaël Glucksmann": 10.6,
-    "Édouard Philippe": 6.0,
-    "Gabriel Attal": 4.2,
-    "Éric Zemmour": 3.3,
-    "Bruno Retailleau": 3.1,
-    "Dominique de Villepin": 1.8,
-    "Fabien Roussel": 1.4,
+    "Marine Le Pen": 31.4,
+    "Jean-Luc Mélenchon": 18.6,
+    "David Lisnard": 17.1,
+    "Raphaël Glucksmann": 10.9,
+    "Édouard Philippe": 6.3,
+    "Gabriel Attal": 3.7,
+    "Bruno Retailleau": 3.0,
+    "Éric Zemmour": 3.0,
+    "Dominique de Villepin": 1.9,
+    "Fabien Roussel": 1.3,
     "Nicolas Dupont-Aignan": 1.0,
     "Teddy Riner": 1.0,
-    "Nathalie Arthaud": 0.8
+    "Nathalie Arthaud": 0.7
    }
   }
  ]

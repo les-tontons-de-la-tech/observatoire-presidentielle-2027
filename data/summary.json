@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 18:00",
+ "generated": "2026-12-27 18:00",
  "total_polls_all": 526,
  "polls_in_window": 158,
  "scenario": "H150",
@@ -26,19 +26,7 @@
  "entrants_inclus": [
   "Natacha Polony"
  ],
- "entrants_detail": [
-  {
-   "institut": "IFOP",
-   "debut": "2026-12-14",
-   "fin": "2026-12-16",
-   "echantillon": 1703,
-   "valeurs": {
-    "Natacha Polony": [
-     1
-    ]
-   }
-  }
- ],
+ "entrants_detail": [],
  "noyau_total": 99.8,
  "imports": 0,
  "window": 90,
@@ -363,49 +351,49 @@
  "imports_total": 0,
  "series": [
   {
-   "date": "2026-10-31",
+   "date": "2026-11-01",
    "weeks_ago": 8,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-07",
+   "date": "2026-11-08",
    "weeks_ago": 7,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-14",
+   "date": "2026-11-15",
    "weeks_ago": 6,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-21",
+   "date": "2026-11-22",
    "weeks_ago": 5,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "weeks_ago": 4,
    "polls": 0,
    "rows": {}
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "weeks_ago": 3,
    "polls": 1,
    "rows": {}
   },
   {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "weeks_ago": 2,
    "polls": 1,
    "rows": {}
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "weeks_ago": 1,
    "polls": 4,
    "rows": {
@@ -425,7 +413,7 @@
    }
   },
   {
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "weeks_ago": 0,
    "polls": 4,
    "rows": {

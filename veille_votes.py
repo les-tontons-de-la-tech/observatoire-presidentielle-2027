@@ -190,8 +190,9 @@ def pager(page_courante, total, base):
 
 
 def page(titre, h1, lede, corps, chemin, fil=""):
-    robot = '<meta name="robots" content="noindex,nofollow">' if NOINDEX else ""
+    robot = '<meta name="robots" content="noindex,nofollow">' if NOINDEX else '<meta name="robots" content="index, follow">' 
     url = SITE_URL + chemin
+    ld_article = "" if NOINDEX else (V.G.ld_json("/observatoire/lois/", "fr") if chemin == "/observatoire/lois/" else "")
     nav = f"""<div class="topbar"><div class="wrap nav">
   <div class="brand"><a href="/observatoire/" style="text-decoration:none">Présidentielle 2027</a> <span>· veille législative</span></div>
   <div class="navlinks">
@@ -211,6 +212,8 @@ def page(titre, h1, lede, corps, chemin, fil=""):
 <meta name="description" content="{esc(lede)[:180]}">
 {robot}
 <link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="fr" href="{url}">
+<link rel="alternate" hreflang="x-default" href="{url}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Diléviathan">
 <meta property="og:locale" content="fr_FR">
@@ -219,6 +222,10 @@ def page(titre, h1, lede, corps, chemin, fil=""):
 <meta property="og:description" content="{esc(lede)[:200]}">
 <meta property="og:image" content="{SITE_URL}/images/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(titre)}">
+<meta name="twitter:description" content="{esc(lede)[:200]}">
+<meta name="twitter:image" content="{SITE_URL}/images/og.jpg">
+{ld_article}
 {V.G.matomo()}
 <script>try{{var c=localStorage.getItem("theme");if(c==="dark"||(!c&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)){{document.documentElement.setAttribute("data-theme","dark")}}}}catch(e){{}}</script>
 <style>{V.CSS}</style>

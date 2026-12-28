@@ -258,7 +258,7 @@ reverse proxy qui **conserve** le préfixe `/observatoire`.
 ```bash
 # reproduire ce qui est publié, en local
 python3 generate.py && python3 candidats.py && python3 backtest2022.py && \
-python3 backtest2017.py && python3 veille_lois.py && python3 workflow.py
+python3 backtest2017.py && python3 veille_votes.py && python3 workflow.py
 docker run -d --name observatoire -p 127.0.0.1:8090:80 \
   -v "$PWD/site:/usr/share/nginx/html/observatoire:ro" \
   -v "$PWD/nginx/default.conf:/etc/nginx/conf.d/default.conf:ro" nginx:alpine

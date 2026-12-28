@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<meta name="description" content="What Parliament votes on digital, data and surveillance: the public votes of the National Assembly, by bill and by political group.">
+<title>Legislative watch — tech bills voted</title>
+<link rel="canonical" href="https://dileviathan.fr/en/observatoire/lois/">
+<link rel="alternate" hreflang="fr" href="https://dileviathan.fr/observatoire/lois/">
+<link rel="alternate" hreflang="en" href="https://dileviathan.fr/en/observatoire/lois/">
+<link rel="alternate" hreflang="x-default" href="https://dileviathan.fr/observatoire/lois/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Diléviathan">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://dileviathan.fr/en/observatoire/lois/">
+<meta property="og:title" content="Legislative watch — technology and power bills">
+<meta property="og:description" content="What Parliament votes on digital, data and surveillance: the public votes of the National Assembly, by bill and by political group.">
+<meta property="og:image" content="https://dileviathan.fr/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Legislative watch — technology and power bills">
+<meta name="twitter:description" content="What Parliament votes on digital, data and surveillance: the public votes of the National Assembly, by bill and by political group.">
+<meta name="twitter:image" content="https://dileviathan.fr/images/og.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://dileviathan.fr/en/observatoire/lois/#page","url":"https://dileviathan.fr/en/observatoire/lois/","name":"Legislative watch — technology and power bills","description":"What Parliament votes on digital, data and surveillance: the public votes of the National Assembly, by bill and by political group.","inLanguage":"en-GB","dateModified":"2026-11-17","isPartOf":{"@id":"https://dileviathan.fr/#website"},"author":{"@id":"https://dileviathan.fr/#person"},"publisher":{"@id":"https://dileviathan.fr/#organization"}},{"@type":"WebSite","@id":"https://dileviathan.fr/#website","url":"https://dileviathan.fr","name":"Diléviathan","inLanguage":"fr-FR"},{"@type":"Person","@id":"https://dileviathan.fr/#person","name":"Christophe Wiest","url":"https://dileviathan.fr/fr/a-propos"},{"@type":"Organization","@id":"https://dileviathan.fr/#organization","name":"Flying Kujira","url":"https://dileviathan.fr"}]}</script>
+<script>
+(function(){
+  var u = 'https://analytics.dileviathan.fr/';
+  var id = (location.hostname.indexOf('dev.') === 0) ? 2 : 1;
+  window._paq = window._paq || [];
+  _paq.push(['setTrackerUrl', u + 'matomo.php']);
+  _paq.push(['setSiteId', id]);
+  _paq.push(['enableLinkTracking']);
+  // Sans cet ordre, Matomo ne compte AUCUNE vue : le script se charge, aucune requête
+  // vers matomo.php n'est émise, et rien ne le signale. Zéro vue silencieux, constaté
+  // du 14/09 au 07/10/2026. Ne pas le retirer.
+  _paq.push(['trackPageView']);
+  var g = document.createElement('script'); g.async = true; g.src = u + 'matomo.js';
+  document.head.appendChild(g);
+})();
+</script>
+<style>
+:root{--bg:#f3efe5;--paper:#fffdf8;--ink:#171713;--muted:#676459;--line:#d9d2c3;
+--red:#d73d2f;--red-text:#c53325;--green:#166b4e;--amber:#a05a0d;--blue:#245d8c;
+--track:#efe9dc;--topbar:rgba(248,244,234,.86);--bg-top:#f8f4ea;--excl-bg:#fff9ec}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);
+background-image:linear-gradient(180deg,var(--bg-top) 0%,var(--bg) 100%);color:var(--ink);
+font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+a{color:var(--red-text)}
+.wrap{width:min(1080px,calc(100% - 40px));margin:0 auto}
+.topbar{border-bottom:1px solid var(--line);background:var(--topbar);position:sticky;top:0;z-index:10}
+.nav{min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:850;letter-spacing:-.04em}
+.brand span{color:var(--red-text)}
+.navlinks{display:flex;gap:20px;font-size:.88rem;color:var(--muted);flex-wrap:wrap}
+.navlinks a{white-space:nowrap}
+@media(max-width:760px){
+  .nav{min-height:auto;flex-wrap:wrap;gap:4px;padding:10px 0 6px;position:relative}
+  .themebtn{position:absolute;right:0;top:8px}
+  .brand{width:100%}
+  .navlinks{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:16px;padding-bottom:4px;
+    scrollbar-width:none}
+  .navlinks::-webkit-scrollbar{display:none}
+}
+.hero{text-align:center;padding:38px 0 18px}
+.hero h1{font-size:1.8rem;font-weight:800;letter-spacing:-.04em;margin:0;line-height:1.25}
+.hero .lede{font-size:.95rem;color:var(--muted);max-width:40em;margin:10px auto 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px;
+  margin-top:16px}
+.card h2{margin:0 0 6px;font-size:1.05rem;font-weight:700;letter-spacing:-.02em}
+.card p{margin:6px 0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 16px}
+.chip{font-size:.72rem;padding:4px 11px;border-radius:999px;border:1px solid var(--line);
+  color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;font-size:.88rem}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+th.num{text-align:right;letter-spacing:normal}
+td.date{white-space:nowrap;color:var(--muted)}
+.small{font-size:.85rem}
+.muted{color:var(--muted)}
+.pill{display:inline-block;font-size:.7rem;padding:3px 10px;border-radius:999px;
+  border:1px solid var(--line);color:var(--muted);text-transform:uppercase;letter-spacing:.06em;
+  white-space:nowrap}
+.pill.adopte{background:color-mix(in srgb,var(--green) 12%,var(--paper));border-color:var(--green);color:var(--green)}
+.pill.rejete{background:color-mix(in srgb,var(--red) 12%,var(--paper));border-color:var(--red);color:var(--red)}
+.pill.pos-pour{background:color-mix(in srgb,var(--green) 14%,var(--paper));border-color:var(--green);color:var(--green)}
+.pill.pos-contre{background:color-mix(in srgb,var(--red) 14%,var(--paper));border-color:var(--red);color:var(--red)}
+.pill.pos-abst{background:color-mix(in srgb,var(--amber) 16%,var(--paper));border-color:var(--amber);color:var(--amber)}
+.pill.pos-nv{background:color-mix(in srgb,var(--muted) 10%,var(--paper));border-color:var(--line);color:var(--muted)}
+td.grp{border-left:4px solid var(--line);padding-left:10px}
+td.barcell{width:130px}
+.bar{display:flex;height:9px;border-radius:5px;overflow:hidden;background:var(--track);min-width:84px}
+.bar i{display:block;height:100%}
+.bar i.p{background:var(--green)}
+.bar i.c{background:var(--red)}
+.bar i.a{background:var(--amber)}
+.bar i.n{background:var(--blue)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0 0;max-width:none}
+.legend .sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;
+  vertical-align:middle}
+.legend .sw.p{background:var(--green)}
+.legend .sw.c{background:var(--red)}
+.legend .sw.a{background:var(--amber)}
+.legend .sw.n{background:var(--blue)}
+.legend .sw.abs{background:var(--track);border:1px solid var(--line)}
+details.gv{border-top:none;padding-top:0;margin-top:14px}
+details.gv summary{color:var(--ink);font-weight:600}
+@media(max-width:899px){.card{overflow-x:auto}}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+summary{cursor:pointer;font-size:.85rem;color:var(--muted);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸ ";color:var(--muted)}
+details[open] summary::before{content:"▾ "}
+summary:hover{color:var(--ink)}
+.stat{display:flex;gap:26px;flex-wrap:wrap;margin:4px 0 0}
+.stat div{font-size:.82rem;color:var(--muted)}
+.stat b{display:block;font-size:1.2rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.etat{background:var(--excl-bg);border:1px solid var(--line);border-left:4px solid var(--amber);
+  border-radius:12px;padding:14px 18px;margin:16px 0 0}
+.etat.ok{border-left-color:var(--green)}
+.etat>p{margin:0 0 8px;font-size:.9rem}
+.etat>p:last-child{margin-bottom:0}
+html[data-theme="dark"]{
+  --bg:#0a1024;--paper:#11183a;--ink:#edf0f8;--muted:#9ba4b8;--line:#2f3550;
+  --red:#e4584c;--red-text:#e4584c;--green:#4fbf95;--amber:#c8a84e;--blue:#6fa8dc;
+  --track:#1e2747;--topbar:rgba(17,24,58,.9);--bg-top:#0d1430;--excl-bg:#2a2415;
+}
+.themebtn{background:none;border:1px solid var(--line);border-radius:50%;width:34px;height:34px;
+  cursor:pointer;font-size:16px;color:var(--muted);display:flex;align-items:center;justify-content:center;
+  transition:color .2s,border-color .2s}
+.themebtn:hover{color:var(--ink);border-color:var(--muted)}
+.tag{display:inline-block;font-size:.72rem;color:var(--muted);border:1px solid var(--line);
+  border-radius:6px;padding:2px 7px;margin-right:6px}
+footer{padding:34px 0 60px;color:var(--muted);font-size:.84rem;text-align:right}
+</style>
+<script>(function(){try{var c=localStorage.getItem("theme");
+if(c==="dark"||(!c&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches))
+{document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script><script src="/observatoire/vendor/sentry-10.38.0.min.js" defer></script><script src="/observatoire/vendor/glitchtip-init.js" defer></script></head>
+<body>
+<div class="topbar"><div class="wrap nav">
+  <div class="brand"><a href="/en/observatoire/" style="text-decoration:none">2027 presidential election</a> <span>· legislative watch</span></div>
+  <div class="navlinks">
+    <a href="/en/observatoire/">Home</a>
+    <a href="/en/observatoire/sondages/">Aggregate</a>
+    <a href="/en/observatoire/candidats/">The candidates</a>
+    <a href="/en/observatoire/workflow/">Workflow</a>
+    <a href="/en/observatoire/backtest/">2022 backtest</a><a href="/en/observatoire/backtest2017/">2017 backtest</a>
+    <a href="/en/observatoire/lois/" style="font-weight:700;color:var(--ink)">Legislative watch</a>
+  </div><div class="barredroite"><span class="langsw" role="group" aria-label="Language"><a href="/observatoire/lois/" hreflang="fr">FR</a><span class="sep" aria-hidden="true">|</span><a href="/en/observatoire/lois/" hreflang="en" aria-current="true">EN</a></span><button type="button" class="themebtn" id="themebtn" aria-label="Changer le thème"
+  title="Passer en mode clair ou sombre">&#9681;</button></div>
+</div></div>
+
+<header class="wrap hero">
+  <h1>What Parliament votes on</h1>
+  <p class="lede">Bills touching digital affairs, artificial intelligence, data, surveillance and informational sovereignty — tracked in the open data of the National Assembly, public votes included.</p>
+</header>
+
+<main class="wrap">
+
+<section class="etat ok">
+  <p><b>Last vote published: 16/11/2026</b>.</p>
+  <p class="small muted">Open data from the National Assembly, checked on 17/11/2026.
+  The first vote after the recess will appear here automatically, with no intervention. Updated every Monday.</p>
+</section>
+<section class="card">
+  <h2>Current legislature (since July 2024)</h2>
+  <p class="small muted" style="max-width:none">Public votes of the 17th legislature falling within the scope below, grouped by bill.</p>
+  <div class="stat">
+    <div><b>8</b>bills tracked</div>
+    <div><b>148</b>public votes</div>
+    <div><b>9915</b>votes in total in the legislature</div>
+    <div><b>20/11/2024 → 17/11/2026</b>period covered</div>
+  </div>
+  <p class="small muted" style="max-width:none;margin-top:12px">
+  The period covered stops at the date of the last check of the source, not at the date of the last vote: it says how far the data has been verified. The date of the last published vote appears in the banner above — when Parliament is not sitting, the two do not coincide.</p>
+  <div class="chips" style="margin-top:14px"><span class="chip">Digital & platforms</span><span class="chip">Social media & protection of minors</span><span class="chip">AI & algorithms</span><span class="chip">Data & privacy</span><span class="chip">Surveillance & biometrics</span><span class="chip">Cyber & digital security</span><span class="chip">Media & informational sovereignty</span></div>
+</section>
+
+<section class="card">
+  <h2>proposition de loi visant à renforcer l'effectivité des droits voisins des éditeurs et des agences de presse</h2>
+  <div class="chips"><span class="chip">Media & informational sovereignty</span>
+    <span class="chip">3 votes</span></div>
+  <p style="margin:0"><span class="pill adopte">Adopted</span> <span class="small muted">final vote on 12/11/2026 — 59 for, 0 against</span></p>
+  
+  
+  <details open class="gv">
+    <summary>Vote by political group</summary>
+    <p class="small muted" style="max-width:none;margin:8px 0 6px">
+      vote on the whole bill, on 12/11/2026. Each MP in the group is counted once:
+      for + against + abstentions + non-voting + absent = membership.</p>
+    <table>
+      <tr><th>Group</th><th>Dominant position</th><th class="num">For</th>
+      <th class="num">Against</th><th class="num">Abst.</th><th class="num">Non-voting</th>
+      <th class="num">Absent</th><th class="num">Members</th><th>Breakdown</th></tr>
+      <tr><td class="grp" style="border-left-color:#313567"><b>RN</b> <span class="small muted">Rassemblement National</span></td><td><span class="pill pos-pour">For</span></td><td class="num">17</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">104</td><td class="num muted">121</td><td class="barcell"><span class="bar" title="17 for, 0 against, 0 abstentions, 0 non-voting, 104 absent"><i class="p" style="width:14.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#7B4591"><b>EPR</b> <span class="small muted">Ensemble pour la République</span></td><td><span class="pill pos-pour">For</span></td><td class="num">8</td><td class="num">—</td><td class="num">—</td><td class="num">1</td><td class="num">81</td><td class="num muted">90</td><td class="barcell"><span class="bar" title="8 for, 0 against, 0 abstentions, 1 non-voting, 81 absent"><i class="p" style="width:8.9%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:1.1%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#C00D0D"><b>LFI-NFP</b> <span class="small muted">La France insoumise - Nouveau Front Populaire</span></td><td><span class="pill pos-pour">For</span></td><td class="num">6</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">64</td><td class="num muted">70</td><td class="barcell"><span class="bar" title="6 for, 0 against, 0 abstentions, 0 non-voting, 64 absent"><i class="p" style="width:8.6%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F5B4CE"><b>SOC</b> <span class="small muted">Socialistes et apparentés</span></td><td><span class="pill pos-pour">For</span></td><td class="num">5</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">63</td><td class="num muted">68</td><td class="barcell"><span class="bar" title="5 for, 0 against, 0 abstentions, 0 non-voting, 63 absent"><i class="p" style="width:7.4%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8CB0DC"><b>DR</b> <span class="small muted">Droite Républicaine</span></td><td><span class="pill pos-pour">For</span></td><td class="num">4</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">42</td><td class="num muted">46</td><td class="barcell"><span class="bar" title="4 for, 0 against, 0 abstentions, 0 non-voting, 42 absent"><i class="p" style="width:8.7%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#77AA79"><b>EcoS</b> <span class="small muted">Écologiste et Social</span></td><td><span class="pill pos-pour">For</span></td><td class="num">4</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">34</td><td class="num muted">38</td><td class="barcell"><span class="bar" title="4 for, 0 against, 0 abstentions, 0 non-voting, 34 absent"><i class="p" style="width:10.5%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F07E26"><b>Dem</b> <span class="small muted">Les Démocrates</span></td><td><span class="pill pos-pour">For</span></td><td class="num">6</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">31</td><td class="num muted">37</td><td class="barcell"><span class="bar" title="6 for, 0 against, 0 abstentions, 0 non-voting, 31 absent"><i class="p" style="width:16.2%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#B5E2F9"><b>HOR</b> <span class="small muted">Horizons & Indépendants</span></td><td><span class="pill pos-pour">For</span></td><td class="num">4</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">31</td><td class="num muted">35</td><td class="barcell"><span class="bar" title="4 for, 0 against, 0 abstentions, 0 non-voting, 31 absent"><i class="p" style="width:11.4%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#FFD96F"><b>LIOT</b> <span class="small muted">Libertés, Indépendants, Outre-mer et Territoires</span></td><td><span class="pill pos-pour">For</span></td><td class="num">1</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">23</td><td class="num muted">24</td><td class="barcell"><span class="bar" title="1 for, 0 against, 0 abstentions, 0 non-voting, 23 absent"><i class="p" style="width:4.2%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#830E21"><b>GDR</b> <span class="small muted">Gauche Démocrate et Républicaine</span></td><td><span class="pill pos-pour">For</span></td><td class="num">2</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">15</td><td class="num muted">17</td><td class="barcell"><span class="bar" title="2 for, 0 against, 0 abstentions, 0 non-voting, 15 absent"><i class="p" style="width:11.8%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#3367A7"><b>UDR</b> <span class="small muted">Union des droites pour la République</span></td><td><span class="pill pos-pour">For</span></td><td class="num">1</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">16</td><td class="num muted">17</td><td class="barcell"><span class="bar" title="1 for, 0 against, 0 abstentions, 0 non-voting, 16 absent"><i class="p" style="width:5.9%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8D949A"><b>NI</b> <span class="small muted">Non inscrit</span></td><td><span class="pill pos-pour">For</span></td><td class="num">1</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">10</td><td class="num muted">11</td><td class="barcell"><span class="bar" title="1 for, 0 against, 0 abstentions, 0 non-voting, 10 absent"><i class="p" style="width:9.1%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+
+    </table>
+    <p class="legend small muted">
+      <span class="sw p"></span>for
+      <span class="sw c"></span>against
+      <span class="sw a"></span>abstention
+      <span class="sw n"></span>non-voting (present, no vote)
+      <span class="sw abs"></span>absent (in no tally of the vote)
+    </p>
+    <p class="small muted" style="max-width:none;margin-top:8px">
+      “Dominant position” is computed from the group's votes cast (split in case of a tie) — not taken from the “majority position” field published by the Assembly, which contradicts its own tallies. A group that splits therefore remains readable line by line. An MP who is absent, or present without voting, neither supports nor rejects the bill: do not read the “absent” and “non-voting” columns as a vote.</p>
+  </details>
+  <details>
+    <summary>See the 3 votes (26/03/2026 → 12/11/2026)</summary>
+    <table>
+      <tr><th>Date</th><th>Item voted</th><th>Outcome</th>
+      <th class="num">For</th><th class="num">Against</th><th class="num">Abst.</th></tr>
+      <tr><td class="date">12/11/2026</td><td><span class="tag">final vote</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9807">l'ensemble</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">59</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td class="date">26/03/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5830">l'amendement n° 13 de M. Balanant à l'article 1er bis</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">80</td><td class="num">29</td><td class="num">0</td></tr>
+<tr><td class="date">26/03/2026</td><td><span class="tag">final vote</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5831">l'ensemble</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">109</td><td class="num">0</td><td class="num">0</td></tr>
+
+    </table>
+  </details>
+</section>
+<section class="card">
+  <h2>projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité</h2>
+  <div class="chips"><span class="chip">Cyber & digital security</span>
+    <span class="chip">47 votes</span></div>
+  <p style="margin:0"><span class="small muted">no vote on the whole bill recorded</span></p>
+  
+  
+  <details open class="gv">
+    <summary>Vote by political group</summary>
+    <p class="small muted" style="max-width:none;margin:8px 0 6px">
+      latest recorded vote, on 10/11/2026. Each MP in the group is counted once:
+      for + against + abstentions + non-voting + absent = membership.</p>
+    <table>
+      <tr><th>Group</th><th>Dominant position</th><th class="num">For</th>
+      <th class="num">Against</th><th class="num">Abst.</th><th class="num">Non-voting</th>
+      <th class="num">Absent</th><th class="num">Members</th><th>Breakdown</th></tr>
+      <tr><td class="grp" style="border-left-color:#313567"><b>RN</b> <span class="small muted">Rassemblement National</span></td><td><span class="pill pos-pour">For</span></td><td class="num">17</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">104</td><td class="num muted">121</td><td class="barcell"><span class="bar" title="17 for, 0 against, 0 abstentions, 0 non-voting, 104 absent"><i class="p" style="width:14.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#7B4591"><b>EPR</b> <span class="small muted">Ensemble pour la République</span></td><td><span class="pill pos-pour">For</span></td><td class="num">17</td><td class="num">1</td><td class="num">—</td><td class="num">1</td><td class="num">71</td><td class="num muted">90</td><td class="barcell"><span class="bar" title="17 for, 1 against, 0 abstentions, 1 non-voting, 71 absent"><i class="p" style="width:18.9%"></i><i class="c" style="width:1.1%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:1.1%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#C00D0D"><b>LFI-NFP</b> <span class="small muted">La France insoumise - Nouveau Front Populaire</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">26</td><td class="num">—</td><td class="num">—</td><td class="num">44</td><td class="num muted">70</td><td class="barcell"><span class="bar" title="0 for, 26 against, 0 abstentions, 0 non-voting, 44 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:37.1%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F5B4CE"><b>SOC</b> <span class="small muted">Socialistes et apparentés</span></td><td><span class="pill pos-pour">For</span></td><td class="num">5</td><td class="num">—</td><td class="num">1</td><td class="num">—</td><td class="num">62</td><td class="num muted">68</td><td class="barcell"><span class="bar" title="5 for, 0 against, 1 abstentions, 0 non-voting, 62 absent"><i class="p" style="width:7.4%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:1.5%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8CB0DC"><b>DR</b> <span class="small muted">Droite Républicaine</span></td><td><span class="pill pos-pour">For</span></td><td class="num">8</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">38</td><td class="num muted">46</td><td class="barcell"><span class="bar" title="8 for, 0 against, 0 abstentions, 0 non-voting, 38 absent"><i class="p" style="width:17.4%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#77AA79"><b>EcoS</b> <span class="small muted">Écologiste et Social</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">10</td><td class="num">—</td><td class="num">—</td><td class="num">28</td><td class="num muted">38</td><td class="barcell"><span class="bar" title="0 for, 10 against, 0 abstentions, 0 non-voting, 28 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:26.3%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F07E26"><b>Dem</b> <span class="small muted">Les Démocrates</span></td><td><span class="pill pos-pour">For</span></td><td class="num">9</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">28</td><td class="num muted">37</td><td class="barcell"><span class="bar" title="9 for, 0 against, 0 abstentions, 0 non-voting, 28 absent"><i class="p" style="width:24.3%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#B5E2F9"><b>HOR</b> <span class="small muted">Horizons & Indépendants</span></td><td><span class="pill pos-pour">For</span></td><td class="num">8</td><td class="num">—</td><td class="num">—</td><td class="num">1</td><td class="num">26</td><td class="num muted">35</td><td class="barcell"><span class="bar" title="8 for, 0 against, 0 abstentions, 1 non-voting, 26 absent"><i class="p" style="width:22.9%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:2.9%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#FFD96F"><b>LIOT</b> <span class="small muted">Libertés, Indépendants, Outre-mer et Territoires</span></td><td><span class="pill pos-pour">For</span></td><td class="num">3</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">21</td><td class="num muted">24</td><td class="barcell"><span class="bar" title="3 for, 0 against, 0 abstentions, 0 non-voting, 21 absent"><i class="p" style="width:12.5%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#3367A7"><b>UDR</b> <span class="small muted">Union des droites pour la République</span></td><td><span class="pill pos-nv">—</span></td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">17</td><td class="num muted">17</td><td class="barcell"><span class="bar" title="0 for, 0 against, 0 abstentions, 0 non-voting, 17 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#830E21"><b>GDR</b> <span class="small muted">Gauche Démocrate et Républicaine</span></td><td><span class="pill pos-nv">—</span></td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">17</td><td class="num muted">17</td><td class="barcell"><span class="bar" title="0 for, 0 against, 0 abstentions, 0 non-voting, 17 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8D949A"><b>NI</b> <span class="small muted">Non inscrit</span></td><td><span class="pill pos-pour">For</span></td><td class="num">2</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">9</td><td class="num muted">11</td><td class="barcell"><span class="bar" title="2 for, 0 against, 0 abstentions, 0 non-voting, 9 absent"><i class="p" style="width:18.2%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+
+    </table>
+    <p class="legend small muted">
+      <span class="sw p"></span>for
+      <span class="sw c"></span>against
+      <span class="sw a"></span>abstention
+      <span class="sw n"></span>non-voting (present, no vote)
+      <span class="sw abs"></span>absent (in no tally of the vote)
+    </p>
+    <p class="small muted" style="max-width:none;margin-top:8px">
+      “Dominant position” is computed from the group's votes cast (split in case of a tie) — not taken from the “majority position” field published by the Assembly, which contradicts its own tallies. A group that splits therefore remains readable line by line. An MP who is absent, or present without voting, neither supports nor rejects the bill: do not read the “absent” and “non-voting” columns as a vote.</p>
+  </details>
+  <details>
+    <summary>See the 47 votes (09/11/2026 → 10/11/2026)</summary>
+    <table>
+      <tr><th>Date</th><th>Item voted</th><th>Outcome</th>
+      <th class="num">For</th><th class="num">Against</th><th class="num">Abst.</th></tr>
+      <tr><td class="date">10/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9794">l'amendement n° 358 du Gouvernement et les amendements identiques suivants de suppression de l'article 16 bis</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">69</td><td class="num">37</td><td class="num">1</td></tr>
+<tr><td class="date">10/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9799">l'amendement n° 85 de M. Le Gac à l'article 24</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">12</td><td class="num">16</td><td class="num">8</td></tr>
+<tr><td class="date">10/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9804">l'amendement n° 295 du Gouvernement et l'amendement identique suivant à l'article 45 bis</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">17</td><td class="num">14</td><td class="num">0</td></tr>
+<tr><td class="date">10/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9805">l'amendement n° 112 de M. Mickaël Bouloux après l'article 62 A</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">11</td><td class="num">13</td><td class="num">13</td></tr>
+<tr><td class="date">10/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9798">l'amendement n° 107 de M. Saint-Pasteur à l'article 24</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">14</td><td class="num">28</td><td class="num">3</td></tr>
+<tr><td class="date">10/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9800">l'amendement n° 383 de M. Bénard à l'article 31</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">15</td><td class="num">15</td><td class="num">15</td></tr>
+<tr><td class="date">10/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9801">l'amendement n° 167 de M. Latombe à l'article 36</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">23</td><td class="num">15</td><td class="num">0</td></tr>
+<tr><td class="date">10/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9797">l'amendement n° 45 de M. Pilato à l'article 20</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">12</td><td class="num">33</td><td class="num">4</td></tr>
+<tr><td class="date">10/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9803">l'amendement n° 169 de M. Latombe et l'amendement identique suivant après l'article 37 bis</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">23</td><td class="num">11</td><td class="num">1</td></tr>
+<tr><td class="date">10/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9796">l'amendement n° 6 (rect.) de Mme Duby-Muller à l'article 19</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">23</td><td class="num">26</td><td class="num">0</td></tr>
+<tr><td class="date">10/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9806">l'amendement n° 16 de M. Saint-Martin après l'article 64</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">9</td><td class="num">28</td><td class="num">1</td></tr>
+<tr><td class="date">10/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9802">l'amendement n° 82 de M. Saint-Pasteur à l'article 37</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">25</td><td class="num">12</td><td class="num">0</td></tr>
+<tr><td class="date">10/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9795">l'amendement n° 44 (rect.) de M. Pilato à l'article 19</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">21</td><td class="num">28</td><td class="num">1</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9771">l'amendement n° 74 de M. Salmon à l'article 5 bis</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">26</td><td class="num">35</td><td class="num">8</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">article</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9769">l'article premier</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">53</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9775">l'amendement n° 58 de M. Saint-Martin à l'article 5 bis</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">20</td><td class="num">60</td><td class="num">3</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9763">l'amendement n° 307 de M. Sabatou à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">15</td><td class="num">31</td><td class="num">0</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9779">l'amendement n° 24 de M. Saint-Martin à l'article 7</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">21</td><td class="num">41</td><td class="num">1</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9773">l'amendement n° 20 de M. Saint-Martin à l'article 5 bis</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">51</td><td class="num">32</td><td class="num">2</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">article</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9793">l'article 17</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">53</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9770">l'amendement n° 75 de M. Salmon à l'article 5 bis</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">25</td><td class="num">33</td><td class="num">9</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9774">l'amendement n° 73 de M. Salmon à l'article 5 bis</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">33</td><td class="num">33</td><td class="num">15</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9760">l'amendement n° 303 de M. Sabatou à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">17</td><td class="num">26</td><td class="num">0</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9768">l'amendement n° 17 de M. Saint-Martin à l'article premier</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">28</td><td class="num">18</td><td class="num">7</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">article</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9776">l'article 5 bis</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">76</td><td class="num">2</td><td class="num">2</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9777">l'amendement n° 22 de M. Pilato à l'article 7</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">21</td><td class="num">40</td><td class="num">1</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9785">l'amendement n° 35 de M. Pilato à l'article 11</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">22</td><td class="num">28</td><td class="num">20</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9765">l'amendement n° 79 de M. Saint-Pasteur à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">22</td><td class="num">23</td><td class="num">3</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9788">l'amendement n° 39 de M. Pilato à l'article 14</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">22</td><td class="num">43</td><td class="num">3</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9789">l'amendement n° 319 de M. Sabatou à l'article 14</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">24</td><td class="num">39</td><td class="num">2</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9784">l'amendement n° 32 de M. Saint-Martin à l'article 10</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">23</td><td class="num">28</td><td class="num">20</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9762">l'amendement n° 306 de M. Sabatou à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">14</td><td class="num">30</td><td class="num">1</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9766">l'amendement n° 9 de M. Saint-Martin à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">14</td><td class="num">22</td><td class="num">12</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9761">l'amendement n° 304 de M. Sabatou à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">14</td><td class="num">30</td><td class="num">0</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9787">l'amendement n° 40 de M. Saint-Martin à l'article 14</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">36</td><td class="num">29</td><td class="num">2</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9767">l'amendement n° 15 de M. Pilato à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">8</td><td class="num">30</td><td class="num">15</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9790">l'amendement n° 320 de M. Sabatou à l'article 14</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">23</td><td class="num">41</td><td class="num">2</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9791">le sous-amendement n° 405 de M. Latombe à l'amendement n° 379 de M. Bénard après l'article 14</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">36</td><td class="num">25</td><td class="num">1</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9780">l'amendement n° 25 de M. Saint-Martin à l'article 7</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">15</td><td class="num">31</td><td class="num">1</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">article</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9792">l'article 16</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">62</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9778">l'amendement n° 23 de M. Saint-Martin à l'article 7</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">23</td><td class="num">39</td><td class="num">1</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9786">l'amendement n° 140 de M. Latombe à l'article 14</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">45</td><td class="num">27</td><td class="num">0</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9781">l'amendement n° 21 de M. Saint-Martin à l'article 7</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">19</td><td class="num">36</td><td class="num">1</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9783">l'amendement n° 33 de M. Pilato à l'article 10</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">22</td><td class="num">25</td><td class="num">20</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9772">l'amendement n° 8 de Mme Bamana à l'article 5 bis</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">30</td><td class="num">35</td><td class="num">13</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9764">l'amendement n° 347 de M. Bothorel à l'article premier</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">28</td><td class="num">17</td><td class="num">0</td></tr>
+<tr><td class="date">09/11/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9782">l'amendement n° 34 de M. Saint-Martin à l'article 10</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">21</td><td class="num">26</td><td class="num">17</td></tr>
+
+    </table>
+  </details>
+</section>
+<section class="card">
+  <h2>projet de loi de finances pour 2027</h2>
+  <div class="chips"><span class="chip">Taxation of data</span>
+    <span class="chip">1 vote</span> <span class="chip">editorial watch</span></div>
+  <p style="margin:0"><span class="small muted">no vote on the whole bill recorded</span></p>
+  <p class="small muted" style="max-width:none">Amendment No. 1358 by Mr Lhardit (Socialists and allies) creating a tax of 5.5 cents per gigabyte transmitted to households, passed against the advice of the government and of the general rapporteur, as part of the finance bill for 2027. The bill has not been voted yet: the solemn vote on the first part is scheduled for 3 November 2026.</p>
+  
+  <details open class="gv">
+    <summary>Vote by political group</summary>
+    <p class="small muted" style="max-width:none;margin:8px 0 6px">
+      latest recorded vote, on 30/10/2026. Each MP in the group is counted once:
+      for + against + abstentions + non-voting + absent = membership.</p>
+    <table>
+      <tr><th>Group</th><th>Dominant position</th><th class="num">For</th>
+      <th class="num">Against</th><th class="num">Abst.</th><th class="num">Non-voting</th>
+      <th class="num">Absent</th><th class="num">Members</th><th>Breakdown</th></tr>
+      <tr><td class="grp" style="border-left-color:#313567"><b>RN</b> <span class="small muted">Rassemblement National</span></td><td><span class="pill pos-abst">Abstention</span></td><td class="num">—</td><td class="num">—</td><td class="num">10</td><td class="num">—</td><td class="num">111</td><td class="num muted">121</td><td class="barcell"><span class="bar" title="0 for, 0 against, 10 abstentions, 0 non-voting, 111 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:8.3%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#7B4591"><b>EPR</b> <span class="small muted">Ensemble pour la République</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">4</td><td class="num">—</td><td class="num">1</td><td class="num">85</td><td class="num muted">90</td><td class="barcell"><span class="bar" title="0 for, 4 against, 0 abstentions, 1 non-voting, 85 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:4.4%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:1.1%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#C00D0D"><b>LFI-NFP</b> <span class="small muted">La France insoumise - Nouveau Front Populaire</span></td><td><span class="pill pos-abst">Abstention</span></td><td class="num">2</td><td class="num">—</td><td class="num">4</td><td class="num">—</td><td class="num">64</td><td class="num muted">70</td><td class="barcell"><span class="bar" title="2 for, 0 against, 4 abstentions, 0 non-voting, 64 absent"><i class="p" style="width:2.9%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:5.7%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F5B4CE"><b>SOC</b> <span class="small muted">Socialistes et apparentés</span></td><td><span class="pill pos-pour">For</span></td><td class="num">5</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">63</td><td class="num muted">68</td><td class="barcell"><span class="bar" title="5 for, 0 against, 0 abstentions, 0 non-voting, 63 absent"><i class="p" style="width:7.4%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8CB0DC"><b>DR</b> <span class="small muted">Droite Républicaine</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">5</td><td class="num">—</td><td class="num">—</td><td class="num">42</td><td class="num muted">47</td><td class="barcell"><span class="bar" title="0 for, 5 against, 0 abstentions, 0 non-voting, 42 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:10.6%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#77AA79"><b>EcoS</b> <span class="small muted">Écologiste et Social</span></td><td><span class="pill pos-pour">For</span></td><td class="num">2</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">36</td><td class="num muted">38</td><td class="barcell"><span class="bar" title="2 for, 0 against, 0 abstentions, 0 non-voting, 36 absent"><i class="p" style="width:5.3%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F07E26"><b>Dem</b> <span class="small muted">Les Démocrates</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">1</td><td class="num">—</td><td class="num">—</td><td class="num">36</td><td class="num muted">37</td><td class="barcell"><span class="bar" title="0 for, 1 against, 0 abstentions, 0 non-voting, 36 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:2.7%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#B5E2F9"><b>HOR</b> <span class="small muted">Horizons & Indépendants</span></td><td><span class="pill pos-nv">—</span></td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">1</td><td class="num">34</td><td class="num muted">35</td><td class="barcell"><span class="bar" title="0 for, 0 against, 0 abstentions, 1 non-voting, 34 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:2.9%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#FFD96F"><b>LIOT</b> <span class="small muted">Libertés, Indépendants, Outre-mer et Territoires</span></td><td><span class="pill pos-nv">—</span></td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">23</td><td class="num muted">23</td><td class="barcell"><span class="bar" title="0 for, 0 against, 0 abstentions, 0 non-voting, 23 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#3367A7"><b>UDR</b> <span class="small muted">Union des droites pour la République</span></td><td><span class="pill pos-nv">—</span></td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">17</td><td class="num muted">17</td><td class="barcell"><span class="bar" title="0 for, 0 against, 0 abstentions, 0 non-voting, 17 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#830E21"><b>GDR</b> <span class="small muted">Gauche Démocrate et Républicaine</span></td><td><span class="pill pos-pour">For</span></td><td class="num">2</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">15</td><td class="num muted">17</td><td class="barcell"><span class="bar" title="2 for, 0 against, 0 abstentions, 0 non-voting, 15 absent"><i class="p" style="width:11.8%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8D949A"><b>NI</b> <span class="small muted">Non inscrit</span></td><td><span class="pill pos-nv">—</span></td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">11</td><td class="num muted">11</td><td class="barcell"><span class="bar" title="0 for, 0 against, 0 abstentions, 0 non-voting, 11 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+
+    </table>
+    <p class="legend small muted">
+      <span class="sw p"></span>for
+      <span class="sw c"></span>against
+      <span class="sw a"></span>abstention
+      <span class="sw n"></span>non-voting (present, no vote)
+      <span class="sw abs"></span>absent (in no tally of the vote)
+    </p>
+    <p class="small muted" style="max-width:none;margin-top:8px">
+      “Dominant position” is computed from the group's votes cast (split in case of a tie) — not taken from the “majority position” field published by the Assembly, which contradicts its own tallies. A group that splits therefore remains readable line by line. An MP who is absent, or present without voting, neither supports nor rejects the bill: do not read the “absent” and “non-voting” columns as a vote.</p>
+  </details>
+  <details>
+    <summary>See the 1 vote (30/10/2026 → 30/10/2026)</summary>
+    <table>
+      <tr><th>Date</th><th>Item voted</th><th>Outcome</th>
+      <th class="num">For</th><th class="num">Against</th><th class="num">Abst.</th></tr>
+      <tr><td class="date">30/10/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/9336">l'amendement n° 1358 de M. Lhardit après l'article 15 (examen prioritaire)</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">11</td><td class="num">10</td><td class="num">14</td></tr>
+
+    </table>
+  </details>
+</section>
+<section class="card">
+  <h2>proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux</h2>
+  <div class="chips"><span class="chip">Social media & protection of minors</span>
+    <span class="chip">38 votes</span></div>
+  <p style="margin:0"><span class="pill adopte">Adopted</span> <span class="small muted">final vote on 21/07/2026 — 279 for, 81 against</span></p>
+  
+  
+  <details open class="gv">
+    <summary>Vote by political group</summary>
+    <p class="small muted" style="max-width:none;margin:8px 0 6px">
+      vote on the whole bill, on 21/07/2026. Each MP in the group is counted once:
+      for + against + abstentions + non-voting + absent = membership.</p>
+    <table>
+      <tr><th>Group</th><th>Dominant position</th><th class="num">For</th>
+      <th class="num">Against</th><th class="num">Abst.</th><th class="num">Non-voting</th>
+      <th class="num">Absent</th><th class="num">Members</th><th>Breakdown</th></tr>
+      <tr><td class="grp" style="border-left-color:#313567"><b>RN</b> <span class="small muted">Rassemblement National</span></td><td><span class="pill pos-abst">Abstention</span></td><td class="num">—</td><td class="num">2</td><td class="num">14</td><td class="num">1</td><td class="num">105</td><td class="num muted">122</td><td class="barcell"><span class="bar" title="0 for, 2 against, 14 abstentions, 1 non-voting, 105 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:1.6%"></i><i class="a" style="width:11.5%"></i><i class="n" style="width:0.8%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#7B4591"><b>EPR</b> <span class="small muted">Ensemble pour la République</span></td><td><span class="pill pos-pour">For</span></td><td class="num">83</td><td class="num">—</td><td class="num">—</td><td class="num">1</td><td class="num">7</td><td class="num muted">91</td><td class="barcell"><span class="bar" title="83 for, 0 against, 0 abstentions, 1 non-voting, 7 absent"><i class="p" style="width:91.2%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:1.1%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#C00D0D"><b>LFI-NFP</b> <span class="small muted">La France insoumise - Nouveau Front Populaire</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">63</td><td class="num">—</td><td class="num">—</td><td class="num">8</td><td class="num muted">71</td><td class="barcell"><span class="bar" title="0 for, 63 against, 0 abstentions, 0 non-voting, 8 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:88.7%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F5B4CE"><b>SOC</b> <span class="small muted">Socialistes et apparentés</span></td><td><span class="pill pos-pour">For</span></td><td class="num">30</td><td class="num">—</td><td class="num">28</td><td class="num">—</td><td class="num">10</td><td class="num muted">68</td><td class="barcell"><span class="bar" title="30 for, 0 against, 28 abstentions, 0 non-voting, 10 absent"><i class="p" style="width:44.1%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:41.2%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8CB0DC"><b>DR</b> <span class="small muted">Droite Républicaine</span></td><td><span class="pill pos-pour">For</span></td><td class="num">40</td><td class="num">—</td><td class="num">3</td><td class="num">—</td><td class="num">5</td><td class="num muted">48</td><td class="barcell"><span class="bar" title="40 for, 0 against, 3 abstentions, 0 non-voting, 5 absent"><i class="p" style="width:83.3%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:6.2%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#77AA79"><b>EcoS</b> <span class="small muted">Écologiste et Social</span></td><td><span class="pill pos-pour">For</span></td><td class="num">19</td><td class="num">7</td><td class="num">7</td><td class="num">—</td><td class="num">5</td><td class="num muted">38</td><td class="barcell"><span class="bar" title="19 for, 7 against, 7 abstentions, 0 non-voting, 5 absent"><i class="p" style="width:50.0%"></i><i class="c" style="width:18.4%"></i><i class="a" style="width:18.4%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F07E26"><b>Dem</b> <span class="small muted">Les Démocrates</span></td><td><span class="pill pos-pour">For</span></td><td class="num">32</td><td class="num">1</td><td class="num">2</td><td class="num">—</td><td class="num">2</td><td class="num muted">37</td><td class="barcell"><span class="bar" title="32 for, 1 against, 2 abstentions, 0 non-voting, 2 absent"><i class="p" style="width:86.5%"></i><i class="c" style="width:2.7%"></i><i class="a" style="width:5.4%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#B5E2F9"><b>HOR</b> <span class="small muted">Horizons & Indépendants</span></td><td><span class="pill pos-pour">For</span></td><td class="num">33</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">2</td><td class="num muted">35</td><td class="barcell"><span class="bar" title="33 for, 0 against, 0 abstentions, 0 non-voting, 2 absent"><i class="p" style="width:94.3%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#FFD96F"><b>LIOT</b> <span class="small muted">Libertés, Indépendants, Outre-mer et Territoires</span></td><td><span class="pill pos-pour">For</span></td><td class="num">22</td><td class="num">—</td><td class="num">1</td><td class="num">—</td><td class="num">—</td><td class="num muted">23</td><td class="barcell"><span class="bar" title="22 for, 0 against, 1 abstentions, 0 non-voting, 0 absent"><i class="p" style="width:95.7%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:4.3%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#3367A7"><b>UDR</b> <span class="small muted">Union des droites pour la République</span></td><td><span class="pill pos-pour">For</span></td><td class="num">8</td><td class="num">5</td><td class="num">4</td><td class="num">—</td><td class="num">—</td><td class="num muted">17</td><td class="barcell"><span class="bar" title="8 for, 5 against, 4 abstentions, 0 non-voting, 0 absent"><i class="p" style="width:47.1%"></i><i class="c" style="width:29.4%"></i><i class="a" style="width:23.5%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#830E21"><b>GDR</b> <span class="small muted">Gauche Démocrate et Républicaine</span></td><td><span class="pill pos-pour">For</span></td><td class="num">6</td><td class="num">3</td><td class="num">5</td><td class="num">—</td><td class="num">3</td><td class="num muted">17</td><td class="barcell"><span class="bar" title="6 for, 3 against, 5 abstentions, 0 non-voting, 3 absent"><i class="p" style="width:35.3%"></i><i class="c" style="width:17.6%"></i><i class="a" style="width:29.4%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8D949A"><b>NI</b> <span class="small muted">Non inscrit</span></td><td><span class="pill pos-pour">For</span></td><td class="num">6</td><td class="num">—</td><td class="num">2</td><td class="num">—</td><td class="num">2</td><td class="num muted">10</td><td class="barcell"><span class="bar" title="6 for, 0 against, 2 abstentions, 0 non-voting, 2 absent"><i class="p" style="width:60.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:20.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+
+    </table>
+    <p class="legend small muted">
+      <span class="sw p"></span>for
+      <span class="sw c"></span>against
+      <span class="sw a"></span>abstention
+      <span class="sw n"></span>non-voting (present, no vote)
+      <span class="sw abs"></span>absent (in no tally of the vote)
+    </p>
+    <p class="small muted" style="max-width:none;margin-top:8px">
+      “Dominant position” is computed from the group's votes cast (split in case of a tie) — not taken from the “majority position” field published by the Assembly, which contradicts its own tallies. A group that splits therefore remains readable line by line. An MP who is absent, or present without voting, neither supports nor rejects the bill: do not read the “absent” and “non-voting” columns as a vote.</p>
+  </details>
+  <details>
+    <summary>See the 38 votes (26/01/2026 → 21/07/2026)</summary>
+    <table>
+      <tr><th>Date</th><th>Item voted</th><th>Outcome</th>
+      <th class="num">For</th><th class="num">Against</th><th class="num">Abst.</th></tr>
+      <tr><td class="date">21/07/2026</td><td><span class="tag">final vote</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/8431">l'ensemble</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">279</td><td class="num">81</td><td class="num">66</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5177">l'amendement n° 80 de Mme Belluco de rétablissement de l'article 2 (supprimé)</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">12</td><td class="num">149</td><td class="num">1</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5165">l'amendement n° 42 de M. Pérez à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">23</td><td class="num">122</td><td class="num">0</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5163">l'amendement n° 109 de Mme Hadizadeh à l'article premier</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">37</td><td class="num">31</td><td class="num">3</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5185">l'amendement n° 64 de M. Gustave après l'article 3 bis</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">41</td><td class="num">114</td><td class="num">2</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">article</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5167">l'article premier</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">116</td><td class="num">23</td><td class="num">8</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5159">le sous-amendement n° 122 de M. Delaporte et le sous-amendement identique suivant à l'amendement n° 46 du Gouvernement à l'article</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">19</td><td class="num">108</td><td class="num">3</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5157">l'amendement n° 7 de M. Saint-Martin à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">25</td><td class="num">95</td><td class="num">13</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5161">l'amendement n° 46 du Gouvernement et les amendements identiques suivants à l'article premier</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">98</td><td class="num">26</td><td class="num">9</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5160">le sous-amendement n° 123 de M. Delaporte et le sous-amendement identique suivant à l'amendement n° 46 du Gouvernement à l'article</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">19</td><td class="num">109</td><td class="num">2</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5162">l'amendement n° 108 de Mme Hadizadeh à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">38</td><td class="num">38</td><td class="num">18</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5184">l'amendement n° 66 de M. Gustave après l'article 3</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">44</td><td class="num">114</td><td class="num">0</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5191">l'amendement n° 83 de Mme Belluco après l'article 7</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">34</td><td class="num">116</td><td class="num">8</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5173">l'amendement n° 75 de M. Iordanoff après l'article premier</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">76</td><td class="num">75</td><td class="num">5</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5182">l'amendement n° 93 de Mme Belluco après l'article 3</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">44</td><td class="num">122</td><td class="num">0</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5178">l'amendement n° 14 de M. Arenas et les amendements identiques suivants de rétablissement de l'article 3 (supprimé)</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">42</td><td class="num">120</td><td class="num">3</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5164">l'amendement n° 13 de M. Saint-Martin et l'amendement identique suivant à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">37</td><td class="num">87</td><td class="num">0</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5189">l'amendement n° 9 de M. Saint-Martin et les amendements identiques suivants de suppression de l'article 6</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">38</td><td class="num">117</td><td class="num">0</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5166">l'amendement n° 43 de M. Pérez à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">21</td><td class="num">116</td><td class="num">1</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5190">l'amendement n° 101 de M. Delaporte à l'article 6</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">73</td><td class="num">74</td><td class="num">6</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5186">l'amendement n° 79 de Mme Belluco de rétablissement de l'article 4 (supprimé)</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">38</td><td class="num">110</td><td class="num">2</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5158">le sous-amendement n° 126 de M. Gustave à l'amendement n° 46 du Gouvernement à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">9</td><td class="num">117</td><td class="num">7</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5179">l'amendement n° 94 de Mme Belluco après l'article 3</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">50</td><td class="num">106</td><td class="num">0</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5171">l'amendement n° 68 de M. Gustave après l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">47</td><td class="num">83</td><td class="num">22</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5187">l'amendement n° 16 de M. Arenas de rétablissement de l'article 4 (supprimé)</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">31</td><td class="num">105</td><td class="num">4</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5170">l'amendement n° 61 de M. Gustave après l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">37</td><td class="num">89</td><td class="num">18</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5169">l'amendement n° 70 de M. Gustave après l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">36</td><td class="num">89</td><td class="num">22</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5183">l'amendement n° 65 de M. Gustave après l'article 3</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">111</td><td class="num">46</td><td class="num">2</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5188">l'amendement n° 112 de Mme Genetet de suppression de l'article 4 bis</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">86</td><td class="num">62</td><td class="num">6</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5172">l'amendement n° 74 de M. Iordanoff après l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">76</td><td class="num">77</td><td class="num">1</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5180">l'amendement n° 115 de M. Portier après l'article 3</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">79</td><td class="num">72</td><td class="num">6</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5175">l'amendement n° 67 de M. Gustave après l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">50</td><td class="num">88</td><td class="num">25</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5181">l'amendement n° 98 de Mme Belluco après l'article 3</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">41</td><td class="num">118</td><td class="num">2</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">final vote</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5192">l'ensemble</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">130</td><td class="num">21</td><td class="num">6</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5176">l'amendement n° 86 de M. Terlier après l'article premier</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">85</td><td class="num">59</td><td class="num">8</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">vote</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5156">sur la motion de rejet préalable, déposée par Mme Mathilde Panot,</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">25</td><td class="num">109</td><td class="num">2</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5168">l'amendement n° 57 de M. Bothorel après l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">59</td><td class="num">83</td><td class="num">6</td></tr>
+<tr><td class="date">26/01/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5174">l'amendement n° 69 de M. Gustave après l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">72</td><td class="num">87</td><td class="num">0</td></tr>
+
+    </table>
+  </details>
+</section>
+<section class="card">
+  <h2>proposition de loi visant à améliorer la protection des commerçants grâce à l'usage d'outils numériques</h2>
+  <div class="chips"><span class="chip">Digital & platforms</span>
+    <span class="chip">21 votes</span></div>
+  <p style="margin:0"><span class="pill adopte">Adopted</span> <span class="small muted">final vote on 16/02/2026 — 60 for, 13 against</span></p>
+  
+  
+  <details open class="gv">
+    <summary>Vote by political group</summary>
+    <p class="small muted" style="max-width:none;margin:8px 0 6px">
+      vote on the whole bill, on 16/02/2026. Each MP in the group is counted once:
+      for + against + abstentions + non-voting + absent = membership.</p>
+    <table>
+      <tr><th>Group</th><th>Dominant position</th><th class="num">For</th>
+      <th class="num">Against</th><th class="num">Abst.</th><th class="num">Non-voting</th>
+      <th class="num">Absent</th><th class="num">Members</th><th>Breakdown</th></tr>
+      <tr><td class="grp" style="border-left-color:#313567"><b>RN</b> <span class="small muted">Rassemblement National</span></td><td><span class="pill pos-pour">For</span></td><td class="num">16</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">106</td><td class="num muted">122</td><td class="barcell"><span class="bar" title="16 for, 0 against, 0 abstentions, 0 non-voting, 106 absent"><i class="p" style="width:13.1%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#7B4591"><b>EPR</b> <span class="small muted">Ensemble pour la République</span></td><td><span class="pill pos-pour">For</span></td><td class="num">35</td><td class="num">—</td><td class="num">—</td><td class="num">2</td><td class="num">55</td><td class="num muted">92</td><td class="barcell"><span class="bar" title="35 for, 0 against, 0 abstentions, 2 non-voting, 55 absent"><i class="p" style="width:38.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:2.2%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#C00D0D"><b>LFI-NFP</b> <span class="small muted">La France insoumise - Nouveau Front Populaire</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">7</td><td class="num">—</td><td class="num">—</td><td class="num">64</td><td class="num muted">71</td><td class="barcell"><span class="bar" title="0 for, 7 against, 0 abstentions, 0 non-voting, 64 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:9.9%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F5B4CE"><b>SOC</b> <span class="small muted">Socialistes et apparentés</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">4</td><td class="num">2</td><td class="num">—</td><td class="num">63</td><td class="num muted">69</td><td class="barcell"><span class="bar" title="0 for, 4 against, 2 abstentions, 0 non-voting, 63 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:5.8%"></i><i class="a" style="width:2.9%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8CB0DC"><b>DR</b> <span class="small muted">Droite Républicaine</span></td><td><span class="pill pos-pour">For</span></td><td class="num">2</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">47</td><td class="num muted">49</td><td class="barcell"><span class="bar" title="2 for, 0 against, 0 abstentions, 0 non-voting, 47 absent"><i class="p" style="width:4.1%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#77AA79"><b>EcoS</b> <span class="small muted">Écologiste et Social</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">1</td><td class="num">—</td><td class="num">—</td><td class="num">37</td><td class="num muted">38</td><td class="barcell"><span class="bar" title="0 for, 1 against, 0 abstentions, 0 non-voting, 37 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:2.6%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F07E26"><b>Dem</b> <span class="small muted">Les Démocrates</span></td><td><span class="pill pos-abst">Abstention</span></td><td class="num">—</td><td class="num">—</td><td class="num">3</td><td class="num">—</td><td class="num">33</td><td class="num muted">36</td><td class="barcell"><span class="bar" title="0 for, 0 against, 3 abstentions, 0 non-voting, 33 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:8.3%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#B5E2F9"><b>HOR</b> <span class="small muted">Horizons & Indépendants</span></td><td><span class="pill pos-pour">For</span></td><td class="num">4</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">30</td><td class="num muted">34</td><td class="barcell"><span class="bar" title="4 for, 0 against, 0 abstentions, 0 non-voting, 30 absent"><i class="p" style="width:11.8%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#FFD96F"><b>LIOT</b> <span class="small muted">Libertés, Indépendants, Outre-mer et Territoires</span></td><td><span class="pill pos-pour">For</span></td><td class="num">1</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">21</td><td class="num muted">22</td><td class="barcell"><span class="bar" title="1 for, 0 against, 0 abstentions, 0 non-voting, 21 absent"><i class="p" style="width:4.5%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#3367A7"><b>UDR</b> <span class="small muted">Union des droites pour la République</span></td><td><span class="pill pos-pour">For</span></td><td class="num">1</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">16</td><td class="num muted">17</td><td class="barcell"><span class="bar" title="1 for, 0 against, 0 abstentions, 0 non-voting, 16 absent"><i class="p" style="width:5.9%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#830E21"><b>GDR</b> <span class="small muted">Gauche Démocrate et Républicaine</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">1</td><td class="num">—</td><td class="num">—</td><td class="num">16</td><td class="num muted">17</td><td class="barcell"><span class="bar" title="0 for, 1 against, 0 abstentions, 0 non-voting, 16 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:5.9%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8D949A"><b>NI</b> <span class="small muted">Non inscrit</span></td><td><span class="pill pos-pour">For</span></td><td class="num">1</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">9</td><td class="num muted">10</td><td class="barcell"><span class="bar" title="1 for, 0 against, 0 abstentions, 0 non-voting, 9 absent"><i class="p" style="width:10.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+
+    </table>
+    <p class="legend small muted">
+      <span class="sw p"></span>for
+      <span class="sw c"></span>against
+      <span class="sw a"></span>abstention
+      <span class="sw n"></span>non-voting (present, no vote)
+      <span class="sw abs"></span>absent (in no tally of the vote)
+    </p>
+    <p class="small muted" style="max-width:none;margin-top:8px">
+      “Dominant position” is computed from the group's votes cast (split in case of a tie) — not taken from the “majority position” field published by the Assembly, which contradicts its own tallies. A group that splits therefore remains readable line by line. An MP who is absent, or present without voting, neither supports nor rejects the bill: do not read the “absent” and “non-voting” columns as a vote.</p>
+  </details>
+  <details>
+    <summary>See the 21 votes (02/02/2026 → 16/02/2026)</summary>
+    <table>
+      <tr><th>Date</th><th>Item voted</th><th>Outcome</th>
+      <th class="num">For</th><th class="num">Against</th><th class="num">Abst.</th></tr>
+      <tr><td class="date">16/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5421">l'amendement n° 40 (rect.) de M. Midy à l'article unique</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">45</td><td class="num">7</td><td class="num">2</td></tr>
+<tr><td class="date">16/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5426">l'amendement n° 14 de M. Rancoule à l'article unique</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">17</td><td class="num">49</td><td class="num">2</td></tr>
+<tr><td class="date">16/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5417">l'amendement n° 35 de M. Midy à l'article unique</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">44</td><td class="num">5</td><td class="num">2</td></tr>
+<tr><td class="date">16/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5416">l'amendement n° 34 de M. Midy à l'article unique</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">41</td><td class="num">4</td><td class="num">5</td></tr>
+<tr><td class="date">16/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5425">l'amendement n° 13 de M. Rancoule à l'article unique</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">18</td><td class="num">50</td><td class="num">2</td></tr>
+<tr><td class="date">16/02/2026</td><td><span class="tag">final vote</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5427">l'ensemble</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">60</td><td class="num">13</td><td class="num">5</td></tr>
+<tr><td class="date">16/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5423">l'amendement n° 43 de M. Midy à l'article unique</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">52</td><td class="num">8</td><td class="num">5</td></tr>
+<tr><td class="date">16/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5419">l'amendement n° 37 (rect.) de M. Midy à l'article unique</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">46</td><td class="num">5</td><td class="num">2</td></tr>
+<tr><td class="date">16/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5418">l'amendement n° 36 de M. Midy à l'article unique</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">46</td><td class="num">5</td><td class="num">2</td></tr>
+<tr><td class="date">16/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5422">l'amendement n° 42 (rect.) de M. Midy à l'article unique</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">45</td><td class="num">7</td><td class="num">2</td></tr>
+<tr><td class="date">16/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5420">l'amendement n° 38 de M. Midy à l'article unique</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">48</td><td class="num">5</td><td class="num">1</td></tr>
+<tr><td class="date">16/02/2026</td><td><span class="tag">article</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5424">l'article unique</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">50</td><td class="num">11</td><td class="num">5</td></tr>
+<tr><td class="date">02/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5293">l'amendement n° 15 de M. Rancoule à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">21</td><td class="num">75</td><td class="num">1</td></tr>
+<tr><td class="date">02/02/2026</td><td><span class="tag">motion</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5286">la motion de rejet préalable, déposée par Mme Mathilde Panot,</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">24</td><td class="num">62</td><td class="num">1</td></tr>
+<tr><td class="date">02/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5288">l'amendement n° 2 de Mme Élisa Martin à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">31</td><td class="num">83</td><td class="num">0</td></tr>
+<tr><td class="date">02/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5287">l'amendement n° 1 de M. Coulomme et les amendements identiques suivants de suppression de l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">30</td><td class="num">83</td><td class="num">0</td></tr>
+<tr><td class="date">02/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5289">l'amendement n° 27 de M. Boudié à l'article premier</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">65</td><td class="num">17</td><td class="num">26</td></tr>
+<tr><td class="date">02/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5291">l'amendement n° 32 de M. Midy et l'amendement identique suivant à l'article premier</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">51</td><td class="num">35</td><td class="num">6</td></tr>
+<tr><td class="date">02/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5290">l'amendement n° 8 de Mme Chatelain à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">15</td><td class="num">66</td><td class="num">1</td></tr>
+<tr><td class="date">02/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5292">l'amendement n° 31 de M. Midy et l'amendement identique suivant à l'article premier</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">48</td><td class="num">35</td><td class="num">10</td></tr>
+<tr><td class="date">02/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5294">l'amendement n° 9 de Mme Chatelain à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">18</td><td class="num">73</td><td class="num">0</td></tr>
+
+    </table>
+  </details>
+</section>
+<section class="card">
+  <h2>proposition de loi visant à empêcher la constitution de monopoles économiques dans le secteur des médias d'information</h2>
+  <div class="chips"><span class="chip">Media & informational sovereignty</span>
+    <span class="chip">31 votes</span></div>
+  <p style="margin:0"><span class="small muted">no vote on the whole bill recorded</span></p>
+  
+  
+  <details open class="gv">
+    <summary>Vote by political group</summary>
+    <p class="small muted" style="max-width:none;margin:8px 0 6px">
+      latest recorded vote, on 12/02/2026. Each MP in the group is counted once:
+      for + against + abstentions + non-voting + absent = membership.</p>
+    <table>
+      <tr><th>Group</th><th>Dominant position</th><th class="num">For</th>
+      <th class="num">Against</th><th class="num">Abst.</th><th class="num">Non-voting</th>
+      <th class="num">Absent</th><th class="num">Members</th><th>Breakdown</th></tr>
+      <tr><td class="grp" style="border-left-color:#313567"><b>RN</b> <span class="small muted">Rassemblement National</span></td><td><span class="pill pos-pour">For</span></td><td class="num">38</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">84</td><td class="num muted">122</td><td class="barcell"><span class="bar" title="38 for, 0 against, 0 abstentions, 0 non-voting, 84 absent"><i class="p" style="width:31.1%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#7B4591"><b>EPR</b> <span class="small muted">Ensemble pour la République</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">4</td><td class="num">—</td><td class="num">2</td><td class="num">86</td><td class="num muted">92</td><td class="barcell"><span class="bar" title="0 for, 4 against, 0 abstentions, 2 non-voting, 86 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:4.3%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:2.2%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#C00D0D"><b>LFI-NFP</b> <span class="small muted">La France insoumise - Nouveau Front Populaire</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">19</td><td class="num">—</td><td class="num">—</td><td class="num">52</td><td class="num muted">71</td><td class="barcell"><span class="bar" title="0 for, 19 against, 0 abstentions, 0 non-voting, 52 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:26.8%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F5B4CE"><b>SOC</b> <span class="small muted">Socialistes et apparentés</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">11</td><td class="num">—</td><td class="num">—</td><td class="num">58</td><td class="num muted">69</td><td class="barcell"><span class="bar" title="0 for, 11 against, 0 abstentions, 0 non-voting, 58 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:15.9%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8CB0DC"><b>DR</b> <span class="small muted">Droite Républicaine</span></td><td><span class="pill pos-pour">For</span></td><td class="num">12</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">37</td><td class="num muted">49</td><td class="barcell"><span class="bar" title="12 for, 0 against, 0 abstentions, 0 non-voting, 37 absent"><i class="p" style="width:24.5%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#77AA79"><b>EcoS</b> <span class="small muted">Écologiste et Social</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">31</td><td class="num">—</td><td class="num">—</td><td class="num">7</td><td class="num muted">38</td><td class="barcell"><span class="bar" title="0 for, 31 against, 0 abstentions, 0 non-voting, 7 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:81.6%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F07E26"><b>Dem</b> <span class="small muted">Les Démocrates</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">4</td><td class="num">—</td><td class="num">—</td><td class="num">32</td><td class="num muted">36</td><td class="barcell"><span class="bar" title="0 for, 4 against, 0 abstentions, 0 non-voting, 32 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:11.1%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#B5E2F9"><b>HOR</b> <span class="small muted">Horizons & Indépendants</span></td><td><span class="pill pos-abst">Abstention</span></td><td class="num">1</td><td class="num">—</td><td class="num">2</td><td class="num">—</td><td class="num">31</td><td class="num muted">34</td><td class="barcell"><span class="bar" title="1 for, 0 against, 2 abstentions, 0 non-voting, 31 absent"><i class="p" style="width:2.9%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:5.9%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#FFD96F"><b>LIOT</b> <span class="small muted">Libertés, Indépendants, Outre-mer et Territoires</span></td><td><span class="pill pos-nv">—</span></td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">22</td><td class="num muted">22</td><td class="barcell"><span class="bar" title="0 for, 0 against, 0 abstentions, 0 non-voting, 22 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#3367A7"><b>UDR</b> <span class="small muted">Union des droites pour la République</span></td><td><span class="pill pos-pour">For</span></td><td class="num">3</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">14</td><td class="num muted">17</td><td class="barcell"><span class="bar" title="3 for, 0 against, 0 abstentions, 0 non-voting, 14 absent"><i class="p" style="width:17.6%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#830E21"><b>GDR</b> <span class="small muted">Gauche Démocrate et Républicaine</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">2</td><td class="num">—</td><td class="num">—</td><td class="num">15</td><td class="num muted">17</td><td class="barcell"><span class="bar" title="0 for, 2 against, 0 abstentions, 0 non-voting, 15 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:11.8%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8D949A"><b>NI</b> <span class="small muted">Non inscrit</span></td><td><span class="pill pos-nv">—</span></td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">10</td><td class="num muted">10</td><td class="barcell"><span class="bar" title="0 for, 0 against, 0 abstentions, 0 non-voting, 10 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+
+    </table>
+    <p class="legend small muted">
+      <span class="sw p"></span>for
+      <span class="sw c"></span>against
+      <span class="sw a"></span>abstention
+      <span class="sw n"></span>non-voting (present, no vote)
+      <span class="sw abs"></span>absent (in no tally of the vote)
+    </p>
+    <p class="small muted" style="max-width:none;margin-top:8px">
+      “Dominant position” is computed from the group's votes cast (split in case of a tie) — not taken from the “majority position” field published by the Assembly, which contradicts its own tallies. A group that splits therefore remains readable line by line. An MP who is absent, or present without voting, neither supports nor rejects the bill: do not read the “absent” and “non-voting” columns as a vote.</p>
+  </details>
+  <details>
+    <summary>See the 31 votes (12/02/2026 → 12/02/2026)</summary>
+    <table>
+      <tr><th>Date</th><th>Item voted</th><th>Outcome</th>
+      <th class="num">For</th><th class="num">Against</th><th class="num">Abst.</th></tr>
+      <tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5396">l'amendement n° 23 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">54</td><td class="num">71</td><td class="num">2</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5411">l'amendement n° 67 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">62</td><td class="num">91</td><td class="num">3</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5386">l'amendement n° 16 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">63</td><td class="num">89</td><td class="num">0</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5392">l'amendement n° 21 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">52</td><td class="num">84</td><td class="num">0</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5404">l'amendement n° 28 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">62</td><td class="num">92</td><td class="num">3</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5405">l'amendement n° 29 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">65</td><td class="num">95</td><td class="num">2</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5407">l'amendement n° 31 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">68</td><td class="num">95</td><td class="num">3</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5409">l'amendement n° 69 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">64</td><td class="num">95</td><td class="num">4</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5390">l'amendement n° 19 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">60</td><td class="num">88</td><td class="num">0</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5408">l'amendement n° 32 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">67</td><td class="num">94</td><td class="num">2</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5384">l'amendement n° 8 de M. Ballard et les amendements identiques suivants de suppression de l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">66</td><td class="num">91</td><td class="num">0</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5400">l'amendement n° 24 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">67</td><td class="num">83</td><td class="num">1</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5397">l'amendement n° 64 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">62</td><td class="num">85</td><td class="num">2</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">article</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5412">l'article premier</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">89</td><td class="num">62</td><td class="num">4</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5391">l'amendement n° 20 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">53</td><td class="num">87</td><td class="num">0</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5387">l'amendement n° 17 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">60</td><td class="num">92</td><td class="num">2</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5414">l'amendement n° 7 de M. Ballard après l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">50</td><td class="num">87</td><td class="num">4</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5406">l'amendement n° 30 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">69</td><td class="num">98</td><td class="num">2</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5401">l'amendement n° 25 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">66</td><td class="num">89</td><td class="num">2</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5402">l'amendement n° 26 (rect.) de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">68</td><td class="num">92</td><td class="num">2</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5395">l'amendement n° 62 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">53</td><td class="num">67</td><td class="num">1</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5399">l'amendement n° 66 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">64</td><td class="num">90</td><td class="num">2</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5394">l'amendement n° 55 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">51</td><td class="num">66</td><td class="num">1</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5410">l'amendement n° 68 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">61</td><td class="num">96</td><td class="num">3</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5403">l'amendement n° 27 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">65</td><td class="num">90</td><td class="num">3</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5413">l'amendement n° 3 de Mme Stambach-Terrenoir après l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">20</td><td class="num">120</td><td class="num">5</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5398">l'amendement n° 65 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">62</td><td class="num">85</td><td class="num">2</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5388">l'amendement n° 58 (rect.) de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">61</td><td class="num">69</td><td class="num">3</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5393">l'amendement n° 22 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">39</td><td class="num">50</td><td class="num">1</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5389">l'amendement n° 18 de M. Tryzna à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">60</td><td class="num">89</td><td class="num">0</td></tr>
+<tr><td class="date">12/02/2026</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/5385">l'amendement n° 9 de M. Ballard à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">60</td><td class="num">90</td><td class="num">2</td></tr>
+
+    </table>
+  </details>
+</section>
+<section class="card">
+  <h2>proposition de loi relative à la réforme de l'audiovisuel public et à la souveraineté audiovisuelle</h2>
+  <div class="chips"><span class="chip">Media & informational sovereignty</span>
+    <span class="chip">1 vote</span></div>
+  <p style="margin:0"><span class="small muted">no vote on the whole bill recorded</span></p>
+  
+  
+  <details open class="gv">
+    <summary>Vote by political group</summary>
+    <p class="small muted" style="max-width:none;margin:8px 0 6px">
+      latest recorded vote, on 30/06/2025. Each MP in the group is counted once:
+      for + against + abstentions + non-voting + absent = membership.</p>
+    <table>
+      <tr><th>Group</th><th>Dominant position</th><th class="num">For</th>
+      <th class="num">Against</th><th class="num">Abst.</th><th class="num">Non-voting</th>
+      <th class="num">Absent</th><th class="num">Members</th><th>Breakdown</th></tr>
+      <tr><td class="grp" style="border-left-color:#313567"><b>RN</b> <span class="small muted">Rassemblement National</span></td><td><span class="pill pos-pour">For</span></td><td class="num">16</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">107</td><td class="num muted">123</td><td class="barcell"><span class="bar" title="16 for, 0 against, 0 abstentions, 0 non-voting, 107 absent"><i class="p" style="width:13.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#7B4591"><b>EPR</b> <span class="small muted">Ensemble pour la République</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">22</td><td class="num">—</td><td class="num">1</td><td class="num">70</td><td class="num muted">93</td><td class="barcell"><span class="bar" title="0 for, 22 against, 0 abstentions, 1 non-voting, 70 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:23.7%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:1.1%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#C00D0D"><b>LFI-NFP</b> <span class="small muted">La France insoumise - Nouveau Front Populaire</span></td><td><span class="pill pos-pour">For</span></td><td class="num">37</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">34</td><td class="num muted">71</td><td class="barcell"><span class="bar" title="37 for, 0 against, 0 abstentions, 0 non-voting, 34 absent"><i class="p" style="width:52.1%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F5B4CE"><b>SOC</b> <span class="small muted">Socialistes et apparentés</span></td><td><span class="pill pos-pour">For</span></td><td class="num">14</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">52</td><td class="num muted">66</td><td class="barcell"><span class="bar" title="14 for, 0 against, 0 abstentions, 0 non-voting, 52 absent"><i class="p" style="width:21.2%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8CB0DC"><b>DR</b> <span class="small muted">Droite Républicaine</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">6</td><td class="num">—</td><td class="num">—</td><td class="num">43</td><td class="num muted">49</td><td class="barcell"><span class="bar" title="0 for, 6 against, 0 abstentions, 0 non-voting, 43 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:12.2%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#77AA79"><b>EcoS</b> <span class="small muted">Écologiste et Social</span></td><td><span class="pill pos-pour">For</span></td><td class="num">22</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">16</td><td class="num muted">38</td><td class="barcell"><span class="bar" title="22 for, 0 against, 0 abstentions, 0 non-voting, 16 absent"><i class="p" style="width:57.9%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F07E26"><b>Dem</b> <span class="small muted">Les Démocrates</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">4</td><td class="num">—</td><td class="num">—</td><td class="num">32</td><td class="num muted">36</td><td class="barcell"><span class="bar" title="0 for, 4 against, 0 abstentions, 0 non-voting, 32 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:11.1%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#B5E2F9"><b>HOR</b> <span class="small muted">Horizons & Indépendants</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">5</td><td class="num">—</td><td class="num">—</td><td class="num">29</td><td class="num muted">34</td><td class="barcell"><span class="bar" title="0 for, 5 against, 0 abstentions, 0 non-voting, 29 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:14.7%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#FFD96F"><b>LIOT</b> <span class="small muted">Libertés, Indépendants, Outre-mer et Territoires</span></td><td><span class="pill pos-pour">For</span></td><td class="num">2</td><td class="num">1</td><td class="num">—</td><td class="num">—</td><td class="num">20</td><td class="num muted">23</td><td class="barcell"><span class="bar" title="2 for, 1 against, 0 abstentions, 0 non-voting, 20 absent"><i class="p" style="width:8.7%"></i><i class="c" style="width:4.3%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#830E21"><b>GDR</b> <span class="small muted">Gauche Démocrate et Républicaine</span></td><td><span class="pill pos-pour">For</span></td><td class="num">2</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">15</td><td class="num muted">17</td><td class="barcell"><span class="bar" title="2 for, 0 against, 0 abstentions, 0 non-voting, 15 absent"><i class="p" style="width:11.8%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#3367A7"><b>UDR</b> <span class="small muted">Union des droites pour la République</span></td><td><span class="pill pos-nv">—</span></td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">16</td><td class="num muted">16</td><td class="barcell"><span class="bar" title="0 for, 0 against, 0 abstentions, 0 non-voting, 16 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8D949A"><b>NI</b> <span class="small muted">Non inscrit</span></td><td><span class="pill pos-pour">For</span></td><td class="num">1</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">10</td><td class="num muted">11</td><td class="barcell"><span class="bar" title="1 for, 0 against, 0 abstentions, 0 non-voting, 10 absent"><i class="p" style="width:9.1%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+
+    </table>
+    <p class="legend small muted">
+      <span class="sw p"></span>for
+      <span class="sw c"></span>against
+      <span class="sw a"></span>abstention
+      <span class="sw n"></span>non-voting (present, no vote)
+      <span class="sw abs"></span>absent (in no tally of the vote)
+    </p>
+    <p class="small muted" style="max-width:none;margin-top:8px">
+      “Dominant position” is computed from the group's votes cast (split in case of a tie) — not taken from the “majority position” field published by the Assembly, which contradicts its own tallies. A group that splits therefore remains readable line by line. An MP who is absent, or present without voting, neither supports nor rejects the bill: do not read the “absent” and “non-voting” columns as a vote.</p>
+  </details>
+  <details>
+    <summary>See the 1 vote (30/06/2025 → 30/06/2025)</summary>
+    <table>
+      <tr><th>Date</th><th>Item voted</th><th>Outcome</th>
+      <th class="num">For</th><th class="num">Against</th><th class="num">Abst.</th></tr>
+      <tr><td class="date">30/06/2025</td><td><span class="tag">motion</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/2873">la motion de rejet préalable, déposée par Mme Cyrielle Chatelain,</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">94</td><td class="num">38</td><td class="num">0</td></tr>
+
+    </table>
+  </details>
+</section>
+<section class="card">
+  <h2>proposition de loi organique portant réforme du financement de l'audiovisuel public</h2>
+  <div class="chips"><span class="chip">Media & informational sovereignty</span>
+    <span class="chip">6 votes</span></div>
+  <p style="margin:0"><span class="pill adopte">Adopted</span> <span class="small muted">final vote on 20/11/2024 — 119 for, 6 against</span></p>
+  
+  
+  <details open class="gv">
+    <summary>Vote by political group</summary>
+    <p class="small muted" style="max-width:none;margin:8px 0 6px">
+      vote on the whole bill, on 20/11/2024. Each MP in the group is counted once:
+      for + against + abstentions + non-voting + absent = membership.</p>
+    <table>
+      <tr><th>Group</th><th>Dominant position</th><th class="num">For</th>
+      <th class="num">Against</th><th class="num">Abst.</th><th class="num">Non-voting</th>
+      <th class="num">Absent</th><th class="num">Members</th><th>Breakdown</th></tr>
+      <tr><td class="grp" style="border-left-color:#313567"><b>RN</b> <span class="small muted">Rassemblement National</span></td><td><span class="pill pos-abst">Abstention</span></td><td class="num">—</td><td class="num">—</td><td class="num">52</td><td class="num">—</td><td class="num">72</td><td class="num muted">124</td><td class="barcell"><span class="bar" title="0 for, 0 against, 52 abstentions, 0 non-voting, 72 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:41.9%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#7B4591"><b>EPR</b> <span class="small muted">Ensemble pour la République</span></td><td><span class="pill pos-pour">For</span></td><td class="num">28</td><td class="num">—</td><td class="num">—</td><td class="num">1</td><td class="num">65</td><td class="num muted">94</td><td class="barcell"><span class="bar" title="28 for, 0 against, 0 abstentions, 1 non-voting, 65 absent"><i class="p" style="width:29.8%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:1.1%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#C00D0D"><b>LFI-NFP</b> <span class="small muted">La France insoumise - Nouveau Front Populaire</span></td><td><span class="pill pos-abst">Abstention</span></td><td class="num">—</td><td class="num">—</td><td class="num">11</td><td class="num">—</td><td class="num">60</td><td class="num muted">71</td><td class="barcell"><span class="bar" title="0 for, 0 against, 11 abstentions, 0 non-voting, 60 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:15.5%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F5B4CE"><b>SOC</b> <span class="small muted">Socialistes et apparentés</span></td><td><span class="pill pos-pour">For</span></td><td class="num">24</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">42</td><td class="num muted">66</td><td class="barcell"><span class="bar" title="24 for, 0 against, 0 abstentions, 0 non-voting, 42 absent"><i class="p" style="width:36.4%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8CB0DC"><b>DR</b> <span class="small muted">Droite Républicaine</span></td><td><span class="pill pos-pour">For</span></td><td class="num">17</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">30</td><td class="num muted">47</td><td class="barcell"><span class="bar" title="17 for, 0 against, 0 abstentions, 0 non-voting, 30 absent"><i class="p" style="width:36.2%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#77AA79"><b>EcoS</b> <span class="small muted">Écologiste et Social</span></td><td><span class="pill pos-pour">For</span></td><td class="num">14</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">24</td><td class="num muted">38</td><td class="barcell"><span class="bar" title="14 for, 0 against, 0 abstentions, 0 non-voting, 24 absent"><i class="p" style="width:36.8%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#F07E26"><b>Dem</b> <span class="small muted">Les Démocrates</span></td><td><span class="pill pos-pour">For</span></td><td class="num">16</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">20</td><td class="num muted">36</td><td class="barcell"><span class="bar" title="16 for, 0 against, 0 abstentions, 0 non-voting, 20 absent"><i class="p" style="width:44.4%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#B5E2F9"><b>HOR</b> <span class="small muted">Horizons & Indépendants</span></td><td><span class="pill pos-pour">For</span></td><td class="num">12</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">22</td><td class="num muted">34</td><td class="barcell"><span class="bar" title="12 for, 0 against, 0 abstentions, 0 non-voting, 22 absent"><i class="p" style="width:35.3%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#FFD96F"><b>LIOT</b> <span class="small muted">Libertés, Indépendants, Outre-mer et Territoires</span></td><td><span class="pill pos-pour">For</span></td><td class="num">3</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">20</td><td class="num muted">23</td><td class="barcell"><span class="bar" title="3 for, 0 against, 0 abstentions, 0 non-voting, 20 absent"><i class="p" style="width:13.0%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#830E21"><b>GDR</b> <span class="small muted">Gauche Démocrate et Républicaine</span></td><td><span class="pill pos-pour">For</span></td><td class="num">4</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">13</td><td class="num muted">17</td><td class="barcell"><span class="bar" title="4 for, 0 against, 0 abstentions, 0 non-voting, 13 absent"><i class="p" style="width:23.5%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#3367A7"><b>UDR</b> <span class="small muted">Union des droites pour la République</span></td><td><span class="pill pos-contre">Against</span></td><td class="num">—</td><td class="num">6</td><td class="num">1</td><td class="num">—</td><td class="num">9</td><td class="num muted">16</td><td class="barcell"><span class="bar" title="0 for, 6 against, 1 abstentions, 0 non-voting, 9 absent"><i class="p" style="width:0.0%"></i><i class="c" style="width:37.5%"></i><i class="a" style="width:6.2%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+<tr><td class="grp" style="border-left-color:#8D949A"><b>NI</b> <span class="small muted">Non inscrit</span></td><td><span class="pill pos-pour">For</span></td><td class="num">1</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">8</td><td class="num muted">9</td><td class="barcell"><span class="bar" title="1 for, 0 against, 0 abstentions, 0 non-voting, 8 absent"><i class="p" style="width:11.1%"></i><i class="c" style="width:0.0%"></i><i class="a" style="width:0.0%"></i><i class="n" style="width:0.0%"></i></span></td></tr>
+
+    </table>
+    <p class="legend small muted">
+      <span class="sw p"></span>for
+      <span class="sw c"></span>against
+      <span class="sw a"></span>abstention
+      <span class="sw n"></span>non-voting (present, no vote)
+      <span class="sw abs"></span>absent (in no tally of the vote)
+    </p>
+    <p class="small muted" style="max-width:none;margin-top:8px">
+      “Dominant position” is computed from the group's votes cast (split in case of a tie) — not taken from the “majority position” field published by the Assembly, which contradicts its own tallies. A group that splits therefore remains readable line by line. An MP who is absent, or present without voting, neither supports nor rejects the bill: do not read the “absent” and “non-voting” columns as a vote.</p>
+  </details>
+  <details>
+    <summary>See the 6 votes (20/11/2024 → 20/11/2024)</summary>
+    <table>
+      <tr><th>Date</th><th>Item voted</th><th>Outcome</th>
+      <th class="num">For</th><th class="num">Against</th><th class="num">Abst.</th></tr>
+      <tr><td class="date">20/11/2024</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/447">l'amendement n° 4 de M. Saintoul après l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">6</td><td class="num">130</td><td class="num">2</td></tr>
+<tr><td class="date">20/11/2024</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/446">l'amendement de rédaction globale n° 5 de M. Boyard à l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">7</td><td class="num">107</td><td class="num">2</td></tr>
+<tr><td class="date">20/11/2024</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/449">l'amendement n° 7 de M. Boyard après l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">8</td><td class="num">131</td><td class="num">1</td></tr>
+<tr><td class="date">20/11/2024</td><td><span class="tag">final vote</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/451">l'ensemble</a></td><td><span class="pill adopte">Adopted</span></td><td class="num">119</td><td class="num">6</td><td class="num">64</td></tr>
+<tr><td class="date">20/11/2024</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/448">l'amendement n° 6 de M. Saintoul après l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">7</td><td class="num">129</td><td class="num">1</td></tr>
+<tr><td class="date">20/11/2024</td><td><span class="tag">amendment</span><a href="https://www.assemblee-nationale.fr/dyn/17/scrutins/450">l'amendement n° 8 de M. Saintoul après l'article premier</a></td><td><span class="pill rejete">Rejected</span></td><td class="num">8</td><td class="num">150</td><td class="num">2</td></tr>
+
+    </table>
+  </details>
+</section>
+
+<section class="card">
+  <h2>Reference bills from the previous legislature</h2>
+  <p class="small muted" style="max-width:none">The votes of the 16th legislature (2022-2024) are no longer at the centre of this watch, but two bills continue to shape digital law: they remain listed here for the record.</p>
+  <table>
+    <tr><th>Bill</th><th class="num">Votes</th><th>Final vote</th></tr>
+    <tr><td>projet de loi visant à sécuriser et réguler l'espace numérique<br><span class="small muted">Digital & platforms</span></td><td class="num">124</td><td><span class="pill adopte">Adopted</span> <span class="small muted">final vote on 17/10/2023 — 360 for, 77 against</span></td></tr>
+<tr><td>proposition de loi visant à lutter contre les arnaques et les dérives des influenceurs sur les réseaux sociaux<br><span class="small muted">Social media & protection of minors</span></td><td class="num">20</td><td><span class="pill adopte">Adopted</span> <span class="small muted">final vote on 30/03/2023 — 49 for, 0 against</span></td></tr>
+<tr><td>proposition de loi visant à instaurer une majorité numérique et à lutter contre la haine en ligne<br><span class="small muted">Digital & platforms</span></td><td class="num">4</td><td><span class="pill adopte">Adopted</span> <span class="small muted">final vote on 28/06/2023 — 191 for, 0 against</span></td></tr>
+<tr><td>proposition de loi visant à encadrer l'influence commerciale et à lutter contre les dérives des influenceurs sur les réseaux sociaux<br><span class="small muted">Social media & protection of minors</span></td><td class="num">1</td><td><span class="pill adopte">Adopted</span> <span class="small muted">final vote on 31/05/2023 — 194 for, 0 against</span></td></tr>
+<tr><td>proposition de loi portant diverses dispositions d'adaptation au droit de l'Union européenne en matière de prévention de la diffusion de contenus à caractère terroriste en ligne<br><span class="small muted">Digital & platforms</span></td><td class="num">1</td><td><span class="pill adopte">Adopted</span> <span class="small muted">final vote on 27/07/2022 — 175 for, 23 against</span></td></tr>
+
+  </table>
+</section>
+
+<section class="card" id="methode">
+  <h2>Method</h2>
+  <p class="small muted" style="max-width:none">
+  Single source: the public votes published as open data by the National Assembly
+  (<a href="https://data.assemblee-nationale.fr">data.assemblee-nationale.fr</a>, Etalab licence).
+  Each vote is attached to the bill it amends; bills outside the tech-policy scope are excluded. No figure is taken from a secondary source.<br>
+  Thematic selection, applied to the title of each bill: digital affairs and platforms, social media and protection of minors, artificial intelligence and algorithms, data and privacy, surveillance and biometrics, cybersecurity, media and informational sovereignty.<br>
+  <strong>Assumed limit:</strong> a bill whose title says nothing about digital affairs may contain provisions that concern it — it then escapes this watch. The filter applies to the title, not to the content article by article.<br>
+  <strong>Votes by group:</strong> they come from the roll-call tallies of the vote, cross-checked with the Assembly's register of bodies (official names and colours of the groups). The position shown for each group is recomputed from its votes cast: the “majority position” field published by the Assembly was set aside after checking, as it contradicts its own roll-call tallies.<br>
+  Page regenerated automatically every week.</p>
+</section>
+</main>
+
+<footer class="wrap">
+  <p><a href="/fr/mentions-legales">Legal notice</a></p>
+</footer>
+<script>(function(){var b=document.getElementById("themebtn");if(!b)return;
+b.addEventListener("click",function(){var r=document.documentElement;
+var sombre=r.getAttribute("data-theme")==="dark";
+if(sombre){r.removeAttribute("data-theme");}else{r.setAttribute("data-theme","dark");}
+try{localStorage.setItem("theme",sombre?"light":"dark");}catch(e){}
+b.setAttribute("title",sombre?"Switch to dark mode":"Switch to light mode");});})();</script></body>
+</html>

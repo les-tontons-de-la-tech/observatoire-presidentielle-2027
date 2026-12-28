@@ -3,6 +3,12 @@
  "maj": "2026-12-24",
  "changelog": [
   {
+   "date": "2026-12-28",
+   "nature": "correction",
+   "titre": "Veille législative : métadonnées restaurées, page anglaise figée retirée",
+   "texte": "La page française des lois votées avait perdu, au passage à veille_votes.py le 2 novembre, son hreflang, son JSON-LD, ses balises Twitter complètes et son robots d'indexation ; sa jumelle anglaise, plus régénérée depuis le 17 novembre, servait des chiffres périmés. Le head de la page française est complet (hreflang fr + x-default, Open Graph et Twitter, Article JSON-LD), la page anglaise est archivée et redirigée en 301 vers /observatoire/lois/, et le sitemap du site ne la déclare plus. Aucun chiffre ne change."
+  },
+  {
    "date": "2026-12-24",
    "nature": "chiffres",
    "titre": "Scrutin avancé d'une semaine : premier tour le 11 avril 2027, second tour le 25 avril 2027",

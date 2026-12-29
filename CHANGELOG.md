@@ -9,6 +9,17 @@ chiffre qu'on ne peut plus citer.
 
 ---
 
+## 29 décembre 2026
+
+**DONNÉES — Veille législative : le jeu de données `donnees.json` publié.**
+La page `/observatoire/lois/` n'offrait qu'un document HTML de 397 Ko ; elle publie désormais
+`/observatoire/lois/donnees.json` (272 textes, 10 275 scrutins de la 17e législature) : vote sur
+l'ensemble avec la ventilation par groupe (pour, contre, abstentions, non-votants, absents,
+effectif), puis tous les scrutins d'un texte avec date, objet, sort, décompte et lien vers la page
+officielle de l'Assemblée. La ventilation par groupe n'est portée que par le vote décisif de chaque
+texte — la répéter sur 10 000 amendements faisait 35 Mo. Le lien est déclaré dans le head de la page
+(`alternate application/json`) et affiché sur la page. Aucun chiffre ne change.
+
 ## 28 décembre 2026
 
 **CORRECTION — Veille législative : métadonnées restaurées, page anglaise figée retirée.**

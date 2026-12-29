@@ -24,6 +24,7 @@ import os
 import re
 import sys
 import unicodedata
+import datetime
 from collections import Counter, defaultdict
 
 sys.path.insert(0, "/root/presidentielle2027")
@@ -193,6 +194,8 @@ def page(titre, h1, lede, corps, chemin, fil=""):
     robot = '<meta name="robots" content="noindex,nofollow">' if NOINDEX else '<meta name="robots" content="index, follow">' 
     url = SITE_URL + chemin
     ld_article = "" if NOINDEX else (V.G.ld_json("/observatoire/lois/", "fr") if chemin == "/observatoire/lois/" else "")
+    alt_json = (f'<link rel="alternate" type="application/json" href="{SITE_URL}/observatoire/lois/donnees.json">'
+                if chemin == "/observatoire/lois/" else "")
     nav = f"""<div class="topbar"><div class="wrap nav">
   <div class="brand"><a href="/observatoire/" style="text-decoration:none">Présidentielle 2027</a> <span>· veille législative</span></div>
   <div class="navlinks">
@@ -212,6 +215,7 @@ def page(titre, h1, lede, corps, chemin, fil=""):
 <meta name="description" content="{esc(lede)[:180]}">
 {robot}
 <link rel="canonical" href="{url}">
+{alt_json}
 <link rel="alternate" hreflang="fr" href="{url}">
 <link rel="alternate" hreflang="x-default" href="{url}">
 <meta property="og:type" content="article">
@@ -251,6 +255,64 @@ var sombre=r.getAttribute("data-theme")==="dark";
 if(sombre){{r.removeAttribute("data-theme");localStorage.setItem("theme","light")}}
 else{{r.setAttribute("data-theme","dark");localStorage.setItem("theme","dark")}}}})}})();</script>
 </body></html>"""
+
+
+def ecrire_dataset(textes, gmap, dernier, n_scrutins):
+    """Les scrutins de l'observatoire en JSON (29/12/2026, suite au dataset des candidats).
+
+    Une page de 400 Ko n'est pas une donnée : ce fichier porte, texte par texte, le vote
+    sur l'ensemble, tous les scrutins et la ventilation par groupe telle qu'affichée.
+    """
+    def groupe(g):
+        info = gmap.get(g["ref"]) or V.ALIAS_GROUPES.get(g["ref"]) or {}
+        return {
+            "groupe": info.get("nom") or g["ref"],
+            "sigle": info.get("sigle") or g["ref"],
+            "position": POS.get(g["dominante"], ("pos-nv", "—"))[1],
+            "pour": g["pour"], "contre": g["contre"], "abstentions": g["abst"],
+            "non_votants": g["nv"], "absents": g["absents"], "effectif": g["membres"],
+        }
+
+    def scrutin(v, groupes=False):
+        # La ventilation par groupe n'est publiée que pour le vote décisif (ensemble, ou le
+        # dernier scrutin à défaut) : la répéter sur 10 000 amendements faisait 35 Mo.
+        return {
+            "date": v["date"],
+            "numero": v.get("numero"),
+            "objet": v.get("objet"),
+            "type": v.get("kind"),
+            "sort": v.get("code"),
+            "pour": v["pour"], "contre": v["contre"], "abstentions": v["abst"],
+            "url": URL_SCRUTIN.format(leg=LEG, num=v.get("numero")),
+            **({"groupes": [groupe(g) for g in v.get("groupes") or []]} if groupes else {}),
+        }
+
+    doc = {
+        "genere_le": datetime.date.today().isoformat(),
+        "page_html": f"{SITE_URL}/observatoire/lois/",
+        "methode_url": f"{SITE_URL}/observatoire/workflow/",
+        "source": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
+        "licence": "Etalab 2.0",
+        "legislature": LEG,
+        "dernier_scrutin": dernier,
+        "unites": "voix (nombre de députés) ; position = Pour, Contre, Abstention ou Partagé, "
+                  "calculée sur les voix exprimées du groupe ; abstentions et non_votants "
+                  "sont les champs publiés par l'Assemblée, jamais additionnés",
+        "textes": [
+            {
+                "titre": t["titre"],
+                "themes": t["themes"],
+                "debut": t["debut"], "fin": t["fin"],
+                "vote_ensemble": scrutin(t["ensemble"], groupes=True) if t["ensemble"] else None,
+                "scrutins": [scrutin(v) for v in t["votes"]],
+            }
+            for t in textes
+        ],
+    }
+    chemin = os.path.join(SITE, "donnees.json")
+    with open(chemin, "w", encoding="utf-8") as f:
+        json.dump(doc, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"  -> {chemin} ({len(doc['textes'])} textes, {n_scrutins} scrutins)")
 
 
 def main():
@@ -477,6 +539,9 @@ def main():
     <div><b>{rejetes}</b>rejetés</div>
     <div><b>{V.fr_date(min(t['debut'] for t in textes))} → {V.fr_date(dernier)}</b>période couverte</div></div>
   <div class="chips" style="margin-top:16px">{cartes}</div>
+  <p class="small muted" style="max-width:none;margin-top:14px">Données :
+  <a href="{BASE}/donnees.json">donnees.json</a> — les {len(textes)} textes, leurs scrutins et la
+  ventilation par groupe, en JSON.</p>
 </section>
 {''.join(carte(t) for t in textes[0:PAR_PAGE])}
 {pager(1, n_pages_accueil, BASE)}"""
@@ -530,6 +595,7 @@ def main():
             fil=f'<a href="{BASE}/">Tous les thèmes</a>'))
 
     n = sum(len(f) for _, _, f in os.walk(SITE))
+    ecrire_dataset(textes, gmap, dernier, n_scrutins)
     print(f"  {n} pages · dernier scrutin {dernier} · thèmes : "
           + ", ".join(f"{k} {len(v)}" for k, v in sorted(par_theme.items(), key=lambda x: -len(x[1]))[:8]))
     print(f"  → {SITE}")
